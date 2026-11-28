@@ -6195,6 +6195,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-11-28T17:30:51Z"
+    },
+    {
+      "guid": "https://www.siliconera.com/?p=1126942",
+      "hash": "565eabd09f0c1b1c7d0abcdd890e9a8dea3430820949883ed030387aa67b54b3",
+      "story_key": null,
+      "title": "On and Off: Work-Life Imbalance 4 Brings Up the Relationship Question",
+      "link": "https://siliconera.com/on-and-off-work-life-imbalance-4-brings-up-the-relationship-question",
+      "summary": "On and Off: Work-Life Imbalance remains a manga focused on acceptance, and that continues even as possible relationships appear.",
+      "source": "Siliconera",
+      "source_name": "Siliconera",
+      "tier": 1,
+      "pubDate": "2026-11-28T20:00:00+00:00",
+      "category": "مانگا و اقتباس",
+      "category_score": 1,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-11-28T20:00:50Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
