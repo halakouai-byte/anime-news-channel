@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 8956,
+    "duplicates_total": 9006,
     "hold_total": 50,
     "posts_today": 0,
     "posts_today_date": "2026-11-29",
     "posts_total": 107,
-    "rejected_total": 2189
+    "rejected_total": 2199
   },
-  "last_fetch_utc": "2026-11-28T20:35:11Z",
+  "last_fetch_utc": "2026-11-28T23:00:54Z",
   "last_publish_utc": "2026-11-28T16:32:54Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -235,47 +235,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "yen press licenses [oshi no ko] étude for two, bungo stray dogs: the untold origins of the detective agency, more manga/novels",
-      "words": [
-        "[oshi",
-        "agency,",
-        "bungo",
-        "detective",
-        "dogs:",
-        "for",
-        "ko]",
-        "licenses",
-        "manga/novels",
-        "more",
-        "no",
-        "of",
-        "origins",
-        "press",
-        "stray",
-        "the",
-        "two,",
-        "untold",
-        "yen",
-        "étude"
-      ],
-      "posted_utc": "2026-11-21T21:24:22Z"
-    },
-    {
-      "title_norm": "bang dream! yume∞mita series confirms new anime in production",
-      "words": [
-        "anime",
-        "bang",
-        "confirms",
-        "dream!",
-        "in",
-        "new",
-        "production",
-        "series",
-        "yume∞mita"
-      ],
-      "posted_utc": "2026-11-21T21:39:22Z"
-    },
     {
       "title_norm": "bang dream! yume∞mita gets new anime series",
       "words": [
