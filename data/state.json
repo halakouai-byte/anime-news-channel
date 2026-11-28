@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 8700,
+    "duplicates_total": 8752,
     "hold_total": 49,
-    "posts_today": 10,
+    "posts_today": 11,
     "posts_today_date": "2026-11-28",
-    "posts_total": 105,
-    "rejected_total": 2138
+    "posts_total": 106,
+    "rejected_total": 2149
   },
-  "last_fetch_utc": "2026-11-28T15:02:53Z",
-  "last_publish_utc": "2026-11-28T14:00:55Z",
+  "last_fetch_utc": "2026-11-28T15:17:12Z",
+  "last_publish_utc": "2026-11-28T15:17:16Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -120,7 +120,8 @@
     "e11893dc6d6b756c62edf33aef01594889157db6cf14f052d22e4e0f098478d6": 110,
     "8dd8b95d2d838dc0eadee4efda229d81d53d708f26d0a368a9a0be6267910b19": 111,
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b": 112,
-    "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49": 113
+    "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49": 113,
+    "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9": 114
   },
   "posted_message_ids": [
     6,
@@ -227,7 +228,8 @@
     110,
     111,
     112,
-    113
+    113,
+    114
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -2053,6 +2055,20 @@
         "year"
       ],
       "posted_utc": "2026-11-28T14:00:55Z"
+    },
+    {
+      "title_norm": "'free fire daybreak' unveils main cast, fourth promo",
+      "words": [
+        "'free",
+        "cast,",
+        "daybreak'",
+        "fire",
+        "fourth",
+        "main",
+        "promo",
+        "unveils"
+      ],
+      "posted_utc": "2026-11-28T15:17:16Z"
     }
   ],
   "seen_at": {
@@ -2319,7 +2335,9 @@
     "157552adaecb39aa437277bc7d2fb002732d3bcad2baab26ab6cebc5d5f1414f": "2026-11-28T12:00:52Z",
     "28f1fb579e929b7bfe5511b691338256a530c7fdd95c2ecda31e7ace5f626c23": "2026-11-28T12:39:03Z",
     "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49": "2026-11-28T14:00:52Z",
-    "f13e33b372530afbe23a93e64d9a4d96db259ba64b7751f8437dbb86b94d4740": "2026-11-28T15:02:52Z"
+    "f13e33b372530afbe23a93e64d9a4d96db259ba64b7751f8437dbb86b94d4740": "2026-11-28T15:02:52Z",
+    "5d790924cba1bf0d28c581ffb7f911e66896fcd911b1484e29fd6f8d290ffab1": "2026-11-28T15:17:12Z",
+    "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9": "2026-11-28T15:17:12Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2421,6 +2439,7 @@
     "5d1f0e59a777b35c85938873bfdc1be3cf7485e2d0bca454730921ee5fd0f118",
     "5d2bef217e451b99415ea1f29744a95d408b49725f010032dd1d0ad326496e8e",
     "5d49ff92f644e290774c24819fb2202c5fbe92c4c1fb91ed575d0c2c49a42bb5",
+    "5d790924cba1bf0d28c581ffb7f911e66896fcd911b1484e29fd6f8d290ffab1",
     "5ee8c06f1bbc2c9ee2d1965becd22e5fb1e93c123c707201cfcf72c2fcd700dc",
     "5f4a7f60fd8d4431d720ec69cf7d750401dbf15570dc256cbf3a5e5a842aa05e",
     "5fc86a4782b348d71ecf4fb8fb59d1087dc5e719c61db1d957803abe0d860e91",
@@ -2540,6 +2559,7 @@
     "ce1c890641c95f6dac534cb17e95236e8a8e08a630da793f96c4e5fea4b5e9b9",
     "cec56704dbf9033b4ebbc882a2cf6c6dfa7d697e7eae20f95a3b653fdc1811db",
     "cf14563117ebe2af48206988149ae2f29c818f495e4352b32f31ec74524472a9",
+    "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9",
     "cf62bd184c7f1dde07959a2341254e8751711e4b00ae94ab5e293dbd57350b35",
     "d0f7ef66a57b80c358ba89e2a933111b187d04cd88ccf16b12ddcbfafa222900",
     "d1f97386545b57ce3d07a18c58297b0f9d9d5fcd2a3f731efe11661763fb03df",
@@ -2775,7 +2795,8 @@
       "2026-11-28T10:51:59Z",
       "2026-11-28T11:07:01Z",
       "2026-11-28T11:22:41Z",
-      "2026-11-28T14:00:55Z"
+      "2026-11-28T14:00:55Z",
+      "2026-11-28T15:17:16Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2882,7 +2903,8 @@
       "2026-11-28T10:51:59Z",
       "2026-11-28T11:07:01Z",
       "2026-11-28T11:22:41Z",
-      "2026-11-28T14:00:55Z"
+      "2026-11-28T14:00:55Z",
+      "2026-11-28T15:17:16Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2989,7 +3011,8 @@
       "2026-11-28T10:51:59Z",
       "2026-11-28T11:07:01Z",
       "2026-11-28T11:22:41Z",
-      "2026-11-28T14:00:55Z"
+      "2026-11-28T14:00:55Z",
+      "2026-11-28T15:17:16Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3096,7 +3119,8 @@
       "2026-11-28T10:51:59Z",
       "2026-11-28T11:07:01Z",
       "2026-11-28T11:22:41Z",
-      "2026-11-28T14:00:55Z"
+      "2026-11-28T14:00:55Z",
+      "2026-11-28T15:17:16Z"
     ]
   },
   "version": 2
