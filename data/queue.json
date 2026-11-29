@@ -6676,6 +6676,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-11-29T21:02:20Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51617",
+      "hash": "3296e665e30c2de205e06ed36e12864d933b8e9842be706c90e12374e12bae1b",
+      "story_key": null,
+      "title": "The Eminence in Shadow: Lost Echoes Anime Film Reveals New Trailer and May 2027 Release Date",
+      "link": "https://animetv-jp.net/the-eminence-in-shadow-lost-echoes-anime-film-reveals-new-trailer-and-may-2027-release-date",
+      "summary": "KADOKAWA has revealed a new trailer and a May 2027 release date for The Eminence in Shadow: Lost Echoes, the first movie in the The Eminence in Shadow anime franchise. HIDIVE will handle the film’s international distribution next year. The movie is a direct sequel to the TV anime’s second season, which aired in 2023. […] L’article The Eminence in Shadow: Lost Echoes Anime Film Reveals New Trailer and May 2027 Release Date est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-11-29T21:34:50+00:00",
+      "category": "فیلم",
+      "category_score": 6,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:numbers_dates",
+      "created_utc": "2026-11-29T21:36:56Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
