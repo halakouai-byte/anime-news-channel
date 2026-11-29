@@ -196,3 +196,4 @@
 - 2026-11-29T14:00:52Z UTC (2026-11-29 تهران): fetched=270 queued=1 held=0 rejected=8 duplicates=37 digest=0 stale=224 breaking=0 reasons={'R9-duplicate-L1': 37, 'stale-48h': 224, 'R5-reject': 4, 'R15-non-anime': 4}
 - 2026-11-29T18:06:15Z UTC (2026-11-29 تهران): fetched=270 queued=0 held=2 rejected=5 duplicates=38 digest=0 stale=225 breaking=0 reasons={'R9-duplicate-L1': 38, 'stale-48h': 225, 'R5-reject': 3, 'R15-non-anime': 2}
 - 2026-11-29T18:54:51Z UTC (2026-11-29 تهران): fetched=270 queued=1 held=0 rejected=5 duplicates=40 digest=0 stale=224 breaking=0 reasons={'R9-duplicate-L1': 40, 'stale-48h': 224, 'R5-reject': 3, 'R15-non-anime': 2}
+- 2026-11-29T19:02:55Z UTC (2026-11-29 تهران): fetched=270 queued=1 held=0 rejected=4 duplicates=41 digest=0 stale=224 breaking=0 reasons={'R9-duplicate-L1': 41, 'stale-48h': 224, 'R5-reject': 2, 'R15-non-anime': 2}
