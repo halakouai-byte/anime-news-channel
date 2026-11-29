@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 9765,
+    "duplicates_total": 9854,
     "hold_total": 55,
-    "posts_today": 5,
-    "posts_today_date": "2026-11-29",
-    "posts_total": 112,
-    "rejected_total": 2343
+    "posts_today": 0,
+    "posts_today_date": "2026-11-30",
+    "posts_total": 113,
+    "rejected_total": 2350
   },
-  "last_fetch_utc": "2026-11-29T20:00:53Z",
-  "last_publish_utc": "2026-11-29T19:42:52Z",
+  "last_fetch_utc": "2026-11-29T21:02:21Z",
+  "last_publish_utc": "2026-11-29T20:46:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -127,7 +127,8 @@
     "f0a74d2a4937969a8e1930a026b6df19bd1bdc3c2a1e10e647120791915392b6": 117,
     "2af526cbdaa7540985c503136fcb44f3ab38cd147d8e38d6ba2d236d92cac85a": 118,
     "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0": 119,
-    "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659": 120
+    "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659": 120,
+    "ef30b5ff777c033b480f1c4461fbcb2119ef22b879683e7d82312c8eafba2a48": 121
   },
   "posted_message_ids": [
     6,
@@ -241,7 +242,8 @@
     117,
     118,
     119,
-    120
+    120,
+    121
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1868,6 +1870,25 @@
         "tv"
       ],
       "posted_utc": "2026-11-29T19:42:52Z"
+    },
+    {
+      "title_norm": "welcome to demon school! iruma-kun: irumafia edition anime announces gero’s new song “angura”",
+      "words": [
+        "anime",
+        "announces",
+        "demon",
+        "edition",
+        "gero’s",
+        "iruma-kun:",
+        "irumafia",
+        "new",
+        "school!",
+        "song",
+        "to",
+        "welcome",
+        "“angura”"
+      ],
+      "posted_utc": "2026-11-29T20:46:56Z"
     }
   ],
   "seen_at": {
@@ -2157,7 +2178,9 @@
     "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0": "2026-11-29T19:02:55Z",
     "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659": "2026-11-29T19:42:49Z",
     "a32905d4a2fd80e98d6d6cfff5f623a197fecf3ea2390c165b0664820e094aa0": "2026-11-29T19:42:49Z",
-    "180ebcb0e22af9766350615a495e6bf1ee9a55450f87bca5184a8290e6952715": "2026-11-29T20:00:53Z"
+    "180ebcb0e22af9766350615a495e6bf1ee9a55450f87bca5184a8290e6952715": "2026-11-29T20:00:53Z",
+    "ef30b5ff777c033b480f1c4461fbcb2119ef22b879683e7d82312c8eafba2a48": "2026-11-29T20:46:54Z",
+    "2b6c382035cb97f29c90e37beeb8a5d1b38352924c0637bbd843b6b021a5680e": "2026-11-29T21:02:20Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2208,6 +2231,7 @@
     "2b1fbd28a6121ae94f5c2433668f3dac5cf776dd14c074b69c645344a930ac84",
     "2b29b15ac73486e51672d08f9e1dafc81040ef83b756d0b16ebde24b46d59bbc",
     "2b2b9cfe3757a922b488e684317bd024a5dfc5edb2e9134c7b16e2796fd07780",
+    "2b6c382035cb97f29c90e37beeb8a5d1b38352924c0637bbd843b6b021a5680e",
     "2b9db5ec6359c6fb50543bf06f2be3ef4900360dd2f2b7383e877a002b66cf0e",
     "2cefe640231d450efb026bf70cbc6467780dea74dee6c15cbee92bde85fbac6c",
     "2df34036c5d4472fe4f08aa72282ec8a45dc160f458fbbde5a9c3aa279ea4a6b",
@@ -2425,6 +2449,7 @@
     "ea63d84e962072c152c6c61a28d853f1f088acdb6d46673429f0f847a93cc96a",
     "ecdf12bcf1bbb6a2cda331c9378d1ef18b808510f97662a811cf86992f3dc170",
     "eef3ca68c798d0bc0eba6c7ce1f0c43dc9a26fb37f509dbe1cc95e26749edf13",
+    "ef30b5ff777c033b480f1c4461fbcb2119ef22b879683e7d82312c8eafba2a48",
     "efe543922641f43d8a76a5f8047a3370feb3f81ac08098b7d1cac866a5948c48",
     "f0a74d2a4937969a8e1930a026b6df19bd1bdc3c2a1e10e647120791915392b6",
     "f13e33b372530afbe23a93e64d9a4d96db259ba64b7751f8437dbb86b94d4740",
@@ -2651,7 +2676,8 @@
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
-      "2026-11-29T19:42:52Z"
+      "2026-11-29T19:42:52Z",
+      "2026-11-29T20:46:56Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2765,7 +2791,8 @@
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
-      "2026-11-29T19:42:52Z"
+      "2026-11-29T19:42:52Z",
+      "2026-11-29T20:46:56Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2879,7 +2906,8 @@
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
-      "2026-11-29T19:42:52Z"
+      "2026-11-29T19:42:52Z",
+      "2026-11-29T20:46:56Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2993,7 +3021,8 @@
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
-      "2026-11-29T19:42:52Z"
+      "2026-11-29T19:42:52Z",
+      "2026-11-29T20:46:56Z"
     ]
   },
   "version": 2
