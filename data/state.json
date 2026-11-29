@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 9488,
+    "duplicates_total": 9524,
     "hold_total": 52,
     "posts_today": 3,
     "posts_today_date": "2026-11-29",
     "posts_total": 110,
-    "rejected_total": 2305
+    "rejected_total": 2313
   },
-  "last_fetch_utc": "2026-11-29T11:36:55Z",
+  "last_fetch_utc": "2026-11-29T12:32:53Z",
   "last_publish_utc": "2026-11-29T11:36:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -241,39 +241,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "chiruran manga gets new stage play by all-female troupe o'clock kumamoto revue",
-      "words": [
-        "all-female",
-        "by",
-        "chiruran",
-        "gets",
-        "kumamoto",
-        "manga",
-        "new",
-        "o'clock",
-        "play",
-        "revue",
-        "stage",
-        "troupe"
-      ],
-      "posted_utc": "2026-11-22T12:03:07Z"
-    },
-    {
-      "title_norm": "'please put them on, takamine-san' manga ends in january",
-      "words": [
-        "'please",
-        "ends",
-        "in",
-        "january",
-        "manga",
-        "on,",
-        "put",
-        "takamine-san'",
-        "them"
-      ],
-      "posted_utc": "2026-11-22T12:18:08Z"
-    },
     {
       "title_norm": "witch on the holy night film expands 981 cuts for screenx release",
       "words": [
@@ -2157,7 +2124,8 @@
     "0b5642a1469854d7b99109c6b204e842ff310c21d8a6b79ae2346369946ded6e": "2026-11-29T09:52:22Z",
     "f0a74d2a4937969a8e1930a026b6df19bd1bdc3c2a1e10e647120791915392b6": "2026-11-29T09:56:51Z",
     "915cc82204161b055414eaf6b5a0d2ce69270069dab961b23aa634e99e210636": "2026-11-29T11:36:55Z",
-    "2af526cbdaa7540985c503136fcb44f3ab38cd147d8e38d6ba2d236d92cac85a": "2026-11-29T11:36:55Z"
+    "2af526cbdaa7540985c503136fcb44f3ab38cd147d8e38d6ba2d236d92cac85a": "2026-11-29T11:36:55Z",
+    "67623f0e59ade1240a7888f236f71ef673d433dbfc7ad0440ec4e0d10b00eef9": "2026-11-29T12:32:52Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2277,6 +2245,7 @@
     "659466f9ab04d82fa96858dc1bbb47012515a14ebcb0b32112bf8e6cfbf8503c",
     "65c3a01149fef3d1ebad659f140a7e80c1bab3d95432d528a189a8bc92c2f3e8",
     "6740671fc64b06eb3d565220757c9d814bf0fa36910f924df81282fa9ada03bd",
+    "67623f0e59ade1240a7888f236f71ef673d433dbfc7ad0440ec4e0d10b00eef9",
     "681f06194321104f1efdba59d73ce54344e226107feea4c0c511ab8ec62f3cf4",
     "68cc24e35bff654a05cd0825a9129fe996a5ef31f62a86e68811b559309077e0",
     "68e1c6dc5827ae5e3302f6b1d77feda7a14e64422085af3c32f41a391d28b9da",
