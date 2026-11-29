@@ -5122,7 +5122,7 @@
       "franchise_en": null,
       "priority_score": 55,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-11-27T03:05:56Z"
     },
@@ -6217,6 +6217,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-11-28T20:00:50Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244274",
+      "hash": "6d5834f18c87f4c3b12c4453a11e8f4cbcd857e780e354e487b8c57f1834b97b",
+      "story_key": null,
+      "title": "The Eminence in Shadow: Phantom Echoes Game to Launch on May 13",
+      "link": "https://animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274",
+      "summary": "Game to run on PS5, Switch 2, PC",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-11-29T00:45:45+00:00",
+      "category": "رویداد",
+      "category_score": 0,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 45,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-11-29T01:40:01Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
