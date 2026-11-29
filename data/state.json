@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 9680,
+    "duplicates_total": 9722,
     "hold_total": 54,
-    "posts_today": 4,
+    "posts_today": 5,
     "posts_today_date": "2026-11-29",
-    "posts_total": 111,
-    "rejected_total": 2335
+    "posts_total": 112,
+    "rejected_total": 2339
   },
-  "last_fetch_utc": "2026-11-29T19:02:55Z",
-  "last_publish_utc": "2026-11-29T19:02:58Z",
+  "last_fetch_utc": "2026-11-29T19:42:50Z",
+  "last_publish_utc": "2026-11-29T19:42:52Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -126,7 +126,8 @@
     "cceb8cf49cd9d95778f15b06e7ff2bbf4a788e9d922da8729afdb0380dc73405": 116,
     "f0a74d2a4937969a8e1930a026b6df19bd1bdc3c2a1e10e647120791915392b6": 117,
     "2af526cbdaa7540985c503136fcb44f3ab38cd147d8e38d6ba2d236d92cac85a": 118,
-    "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0": 119
+    "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0": 119,
+    "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659": 120
   },
   "posted_message_ids": [
     6,
@@ -239,7 +240,8 @@
     116,
     117,
     118,
-    119
+    119,
+    120
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1848,6 +1850,24 @@
         "wazamonogatari:"
       ],
       "posted_utc": "2026-11-29T19:02:58Z"
+    },
+    {
+      "title_norm": "new oishinbo tv anime releases new trailer featuring opening and ending theme songs",
+      "words": [
+        "and",
+        "anime",
+        "ending",
+        "featuring",
+        "new",
+        "oishinbo",
+        "opening",
+        "releases",
+        "songs",
+        "theme",
+        "trailer",
+        "tv"
+      ],
+      "posted_utc": "2026-11-29T19:42:52Z"
     }
   ],
   "seen_at": {
@@ -2134,7 +2154,9 @@
     "1a117869df0b464e62e655915465d8d68f8671b185a14a90dc21b15ce3b663cd": "2026-11-29T18:06:15Z",
     "68c57ddeb41cc9d3cbf47ecf0ec2755654ef644879ef81b235ea2b3fcf576343": "2026-11-29T18:06:15Z",
     "f3e065dcc911971c6a5e1fc66618f5d012b343d7aa07c9c463a539768f4ab88f": "2026-11-29T18:54:50Z",
-    "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0": "2026-11-29T19:02:55Z"
+    "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0": "2026-11-29T19:02:55Z",
+    "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659": "2026-11-29T19:42:49Z",
+    "a32905d4a2fd80e98d6d6cfff5f623a197fecf3ea2390c165b0664820e094aa0": "2026-11-29T19:42:49Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2323,6 +2345,7 @@
     "9fee23ad5f009e1becfcb09973d2da94eaab44efde898d07a882efa524a9be7c",
     "a0124da77253aeb4ba4868a8959365b9a387ef4c5320e849339af6567467aee8",
     "a2a43b4d6c104dff96af192215549bbf008dea99d6cf88b8d36e5470029526f5",
+    "a32905d4a2fd80e98d6d6cfff5f623a197fecf3ea2390c165b0664820e094aa0",
     "a3573d12e3077f9ed99f078c59b9f3de052c68e7d537f37c997af8a32f901eb0",
     "a36974e59e523b901511448b8699ae5db50e7de14152252b543065bef6ea00a9",
     "a4d5993827f3abbb9050d391f198deca6721cb20ef25d5968ca5c98a1826e738",
@@ -2380,6 +2403,7 @@
     "d38622bb4143e2ad1fc8c6e1b1ce32dff234fca343e04f7b53095e07ecfb2606",
     "d7cffbd8f4db9006c0ce0f24accab434b25cad19114c7978a3959d1822ddd3ed",
     "d8f2a753661e6c1d82b8db93d83333716391a4f9002c0d540d6b1de1ff6877ec",
+    "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659",
     "dac2cb5c9c78bcb8e8134c31dfef13884e8ece52333ffa833b0aaaa607ab1a2e",
     "dad983e09befa42f41860e6bf23ec54476347f1bdaa54109043e0e55d0c8b6ec",
     "db2239f3c1edf7f65839462bb6fc37b9ddf4360ee53e641d6e67b1bb4f525ceb",
@@ -2506,6 +2530,10 @@
     "jujutsu kaisen|trailer|10393": {
       "message_id": 118,
       "posted_utc": "2026-11-29T11:36:56Z"
+    },
+    "oishinbo|trailer|10393": {
+      "message_id": 120,
+      "posted_utc": "2026-11-29T19:42:52Z"
     }
   },
   "template_usage_7d": {
@@ -2620,7 +2648,8 @@
       "2026-11-29T09:36:57Z",
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
-      "2026-11-29T19:02:58Z"
+      "2026-11-29T19:02:58Z",
+      "2026-11-29T19:42:52Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2733,7 +2762,8 @@
       "2026-11-29T09:36:57Z",
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
-      "2026-11-29T19:02:58Z"
+      "2026-11-29T19:02:58Z",
+      "2026-11-29T19:42:52Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2846,7 +2876,8 @@
       "2026-11-29T09:36:57Z",
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
-      "2026-11-29T19:02:58Z"
+      "2026-11-29T19:02:58Z",
+      "2026-11-29T19:42:52Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2959,7 +2990,8 @@
       "2026-11-29T09:36:57Z",
       "2026-11-29T09:56:54Z",
       "2026-11-29T11:36:56Z",
-      "2026-11-29T19:02:58Z"
+      "2026-11-29T19:02:58Z",
+      "2026-11-29T19:42:52Z"
     ]
   },
   "version": 2

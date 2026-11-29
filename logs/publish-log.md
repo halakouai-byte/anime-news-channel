@@ -104,3 +104,4 @@
 - 2026-11-29T09:56:54Z UTC (8 آذر 1405، تهران): posted message_id=117 guid=https://myanimelist.net/news/74996152?_location=rss category=فصل جدید score=45 breaking=False latency_min=0.7
 - 2026-11-29T11:36:56Z UTC (8 آذر 1405، تهران): posted message_id=118 guid=https://myanimelist.net/news/74996342?_location=rss category=فصل جدید score=80 breaking=True latency_min=3.1
 - 2026-11-29T19:02:58Z UTC (8 آذر 1405، تهران): posted message_id=119 guid=https://animetv-jp.net/?p=51592 category=فصل جدید score=50 breaking=False latency_min=2.4
+- 2026-11-29T19:42:52Z UTC (8 آذر 1405، تهران): posted message_id=120 guid=https://animetv-jp.net/?p=51606 category=فصل جدید score=70 breaking=False latency_min=1.7
