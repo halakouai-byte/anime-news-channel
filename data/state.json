@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 9006,
+    "duplicates_total": 9055,
     "hold_total": 50,
     "posts_today": 0,
     "posts_today_date": "2026-11-29",
     "posts_total": 107,
-    "rejected_total": 2199
+    "rejected_total": 2209
   },
-  "last_fetch_utc": "2026-11-28T23:00:54Z",
+  "last_fetch_utc": "2026-11-29T01:37:59Z",
   "last_publish_utc": "2026-11-28T16:32:54Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -235,19 +235,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "bang dream! yume∞mita gets new anime series",
-      "words": [
-        "anime",
-        "bang",
-        "dream!",
-        "gets",
-        "new",
-        "series",
-        "yume∞mita"
-      ],
-      "posted_utc": "2026-11-22T01:28:48Z"
-    },
     {
       "title_norm": "bang dream! yume∞mita announces new anime project",
       "words": [
