@@ -6698,6 +6698,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:numbers_dates",
       "created_utc": "2026-11-29T21:36:56Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51621",
+      "hash": "b3e45d8866b4a7b8d0fd17afd441fea7b3dab917be580ec5fbae6fdd1132b633",
+      "story_key": null,
+      "title": "Maiden Blood Anime to Premiere First Episode at Anime Frontier 2026",
+      "link": "https://animetv-jp.net/maiden-blood-anime-to-premiere-first-episode-at-anime-frontier-2026",
+      "summary": "The dark fantasy anime Maiden Blood will make its world premiere at Anime Frontier 2026 in Fort Worth, Texas. The first episode will be screened on Saturday, December 5, ahead of the anime’s broadcast and streaming debut in 2027. Director Seiji Kishi and producer Toshiya Kitabayashi will attend a special panel to introduce the series. […] L’article Maiden Blood Anime to Premiere First Episode at Anime Frontier 2026 est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-11-29T21:51:35+00:00",
+      "category": "فصل جدید",
+      "category_score": 2,
+      "category_source": "keyword",
+      "event_type": "date",
+      "franchise_en": null,
+      "priority_score": 55,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-11-29T21:52:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
