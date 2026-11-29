@@ -6446,6 +6446,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:event_consistency",
       "created_utc": "2026-11-29T12:32:52Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244297",
+      "hash": "4bd6fba917ecdca5a7cb30acd8e9299cf7b257cac8c6afdf942dcb6fc3a99a68",
+      "story_key": null,
+      "title": "Umineko - When They Cry Visual Novel Gets New Anime",
+      "link": "https://animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297",
+      "summary": "Announced at franchise's event with teaser on Sunday",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-11-29T12:09:49+00:00",
+      "category": "فصل جدید",
+      "category_score": 4,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-11-29T14:00:52Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
