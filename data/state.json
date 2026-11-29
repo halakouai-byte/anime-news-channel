@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 9410,
+    "duplicates_total": 9453,
     "hold_total": 52,
     "posts_today": 2,
     "posts_today_date": "2026-11-29",
     "posts_total": 109,
-    "rejected_total": 2289
+    "rejected_total": 2297
   },
-  "last_fetch_utc": "2026-11-29T09:56:52Z",
+  "last_fetch_utc": "2026-11-29T10:33:56Z",
   "last_publish_utc": "2026-11-29T09:56:54Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -239,21 +239,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'tougen anki: nikko kegon no taki-hen' unveils additional cast",
-      "words": [
-        "'tougen",
-        "additional",
-        "anki:",
-        "cast",
-        "kegon",
-        "nikko",
-        "no",
-        "taki-hen'",
-        "unveils"
-      ],
-      "posted_utc": "2026-11-22T10:16:55Z"
-    },
     {
       "title_norm": "crunchyroll streams my hero academia the movie: world heroes' mission anime",
       "words": [
