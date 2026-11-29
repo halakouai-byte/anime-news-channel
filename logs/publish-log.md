@@ -100,3 +100,4 @@
 - 2026-11-28T14:00:55Z UTC (7 آذر 1405، تهران): posted message_id=113 guid=https://www.animenewsnetwork.com/cms/.244076 category=رویداد score=50 breaking=False latency_min=30.9
 - 2026-11-28T15:17:16Z UTC (7 آذر 1405، تهران): posted message_id=114 guid=https://myanimelist.net/news/74992690?_location=rss category=فصل جدید score=45 breaking=False latency_min=6.3
 - 2026-11-28T16:32:54Z UTC (7 آذر 1405، تهران): posted message_id=115 guid=https://www.animenewsnetwork.com/cms/.244083 category=مانگا و اقتباس score=45 breaking=False latency_min=2.9
+- 2026-11-29T09:36:57Z UTC (8 آذر 1405، تهران): posted message_id=116 guid=https://myanimelist.net/news/74996119?_location=rss category=فصل جدید score=45 breaking=False latency_min=6.2

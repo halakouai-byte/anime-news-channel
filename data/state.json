@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 9281,
+    "duplicates_total": 9366,
     "hold_total": 52,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-11-29",
-    "posts_total": 107,
-    "rejected_total": 2259
+    "posts_total": 108,
+    "rejected_total": 2279
   },
-  "last_fetch_utc": "2026-11-29T09:27:49Z",
-  "last_publish_utc": "2026-11-28T16:32:54Z",
+  "last_fetch_utc": "2026-11-29T09:52:22Z",
+  "last_publish_utc": "2026-11-29T09:36:57Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -122,7 +122,8 @@
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b": 112,
     "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49": 113,
     "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9": 114,
-    "200c2c17a8776db4a2dcb4b3d151d76c7f8b494db2c1aa5c2d4482adf9eea43b": 115
+    "200c2c17a8776db4a2dcb4b3d151d76c7f8b494db2c1aa5c2d4482adf9eea43b": 115,
+    "cceb8cf49cd9d95778f15b06e7ff2bbf4a788e9d922da8729afdb0380dc73405": 116
   },
   "posted_message_ids": [
     6,
@@ -231,7 +232,8 @@
     112,
     113,
     114,
-    115
+    115,
+    116
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1931,6 +1933,26 @@
         "the"
       ],
       "posted_utc": "2026-11-28T16:32:54Z"
+    },
+    {
+      "title_norm": "'yozakura-san chi no daisakusen 2nd season part 2' reveals supporting cast pair, character promo",
+      "words": [
+        "'yozakura-san",
+        "2'",
+        "2nd",
+        "cast",
+        "character",
+        "chi",
+        "daisakusen",
+        "no",
+        "pair,",
+        "part",
+        "promo",
+        "reveals",
+        "season",
+        "supporting"
+      ],
+      "posted_utc": "2026-11-29T09:36:57Z"
     }
   ],
   "seen_at": {
@@ -2206,7 +2228,9 @@
     "6d5834f18c87f4c3b12c4453a11e8f4cbcd857e780e354e487b8c57f1834b97b": "2026-11-29T01:40:01Z",
     "39e4b19dbae0e5a99afeba24f592637b241f871803d335e3e45eeab1cbfa3fbf": "2026-11-29T03:40:55Z",
     "f36d571c8a3fb567585281e6621cd606f157f3e37b387e5c33004000d97c0fee": "2026-11-29T09:23:04Z",
-    "bedcaeae956f1b12014f0731795465350b3fc4ebbd94e65c2c41183cd438a9e3": "2026-11-29T09:23:04Z"
+    "bedcaeae956f1b12014f0731795465350b3fc4ebbd94e65c2c41183cd438a9e3": "2026-11-29T09:23:04Z",
+    "cceb8cf49cd9d95778f15b06e7ff2bbf4a788e9d922da8729afdb0380dc73405": "2026-11-29T09:36:52Z",
+    "0b5642a1469854d7b99109c6b204e842ff310c21d8a6b79ae2346369946ded6e": "2026-11-29T09:52:22Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2218,6 +2242,7 @@
     "09328e96bc3bd05e4772826b0503542425ee0810171664c5a5ab78f15f03f6e6",
     "0a270000483bab68a04815dd2e2efa62225dd1e5ac87cf4622a0dde97fefdb8b",
     "0a7c98d8d45a4b88366aa8e431287c5bb23941e936afec6bdd2dd55262a69520",
+    "0b5642a1469854d7b99109c6b204e842ff310c21d8a6b79ae2346369946ded6e",
     "0b91bb1c46256e8ff3115ce44f09960b59d401da4066dbfd4512ae0ec825c53e",
     "0bc30a47b713e30fb41716367218d03dcf671214797ecf5f9bb66276b6f7a344",
     "0c17143dbeb1ae8f735e3689c6b3e0b16bddfc2e1ef589ee863835dbb72486bf",
@@ -2427,6 +2452,7 @@
     "cb9e0b6df25f607b3c549e4b7be427cdb78e334422e10d71dcb2d9db3945416c",
     "cc1c3e500795e12e078bebf091ce33bc1de3faf4a9a77094642d172928fe44e8",
     "cc72b106851a485772057e8fce87604eca0dc521aadd6e5df8c3698a5a02fe26",
+    "cceb8cf49cd9d95778f15b06e7ff2bbf4a788e9d922da8729afdb0380dc73405",
     "cd7bd357f69b875122f0a42218c5e9633a911b56912afded310f153af55fcbc9",
     "cdb7246d188653bccc9e224daac0754b6db856d3fb9b8d69eefbf935b1981046",
     "cdcba4330038d599a4e729ed47d6eeeb270e55965d89ec0b1fad66d3310a98f5",
@@ -2673,7 +2699,8 @@
       "2026-11-28T11:22:41Z",
       "2026-11-28T14:00:55Z",
       "2026-11-28T15:17:16Z",
-      "2026-11-28T16:32:54Z"
+      "2026-11-28T16:32:54Z",
+      "2026-11-29T09:36:57Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2782,7 +2809,8 @@
       "2026-11-28T11:22:41Z",
       "2026-11-28T14:00:55Z",
       "2026-11-28T15:17:16Z",
-      "2026-11-28T16:32:54Z"
+      "2026-11-28T16:32:54Z",
+      "2026-11-29T09:36:57Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2891,7 +2919,8 @@
       "2026-11-28T11:22:41Z",
       "2026-11-28T14:00:55Z",
       "2026-11-28T15:17:16Z",
-      "2026-11-28T16:32:54Z"
+      "2026-11-28T16:32:54Z",
+      "2026-11-29T09:36:57Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3000,7 +3029,8 @@
       "2026-11-28T11:22:41Z",
       "2026-11-28T14:00:55Z",
       "2026-11-28T15:17:16Z",
-      "2026-11-28T16:32:54Z"
+      "2026-11-28T16:32:54Z",
+      "2026-11-29T09:36:57Z"
     ]
   },
   "version": 2
