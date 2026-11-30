@@ -111,3 +111,5 @@
 - 2026-11-30T03:40:53Z UTC (9 آذر 1405، تهران): posted message_id=124 guid=https://animecorner.me/the-level-of-enthusiasm-is-just-crazy-kagurabachi-anime-shares-production-details-at-afa-singapore-bangkok-world-tour-stop-announced/ category=فصل جدید score=55 breaking=False latency_min=1.3
 - 2026-11-30T08:13:05Z UTC (9 آذر 1405، تهران): posted message_id=125 guid=https://www.animenewsnetwork.com/cms/.244312 category=تریلر score=50 breaking=False latency_min=257.1
 - 2026-11-30T11:38:54Z UTC (9 آذر 1405، تهران): posted message_id=126 guid=https://myanimelist.net/news/75001330?_location=rss category=فصل جدید score=50 breaking=False latency_min=11.0
+- 2026-11-30T13:20:59Z UTC (9 آذر 1405، تهران): posted message_id=127 guid=https://animetv-jp.net/?p=51676 category=فصل جدید score=50 breaking=False latency_min=0.9
+- 2026-11-30T13:36:01Z UTC (9 آذر 1405، تهران): posted message_id=128 guid=https://www.animenewsnetwork.com/cms/.244331 category=فیلم score=45 breaking=False latency_min=63.6
