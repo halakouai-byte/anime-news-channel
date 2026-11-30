@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 10803,
+    "duplicates_total": 10847,
     "hold_total": 59,
-    "posts_today": 7,
+    "posts_today": 8,
     "posts_today_date": "2026-11-30",
-    "posts_total": 120,
-    "rejected_total": 2413
+    "posts_total": 121,
+    "rejected_total": 2416
   },
-  "last_fetch_utc": "2026-11-30T13:20:56Z",
-  "last_publish_utc": "2026-11-30T13:36:01Z",
+  "last_fetch_utc": "2026-11-30T13:38:53Z",
+  "last_publish_utc": "2026-11-30T13:51:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -135,7 +135,8 @@
     "fa83722d5898387f910304d3a67771c62af4f4a23961cb68e63cd49d08d4153f": 125,
     "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc": 126,
     "1df9d864e2134cfb4345661c123a738825b6dca3f254edbbf7a80e962bdcd6fe": 127,
-    "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59": 128
+    "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59": 128,
+    "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37": 129
   },
   "posted_message_ids": [
     6,
@@ -257,7 +258,8 @@
     125,
     126,
     127,
-    128
+    128,
+    129
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1866,6 +1868,25 @@
         "worldwide"
       ],
       "posted_utc": "2026-11-30T13:36:01Z"
+    },
+    {
+      "title_norm": "manga '30-sai made doutei dato mahoutsukai ni nareru rashii' concludes with 17th volume",
+      "words": [
+        "'30-sai",
+        "17th",
+        "concludes",
+        "dato",
+        "doutei",
+        "made",
+        "mahoutsukai",
+        "manga",
+        "nareru",
+        "ni",
+        "rashii'",
+        "volume",
+        "with"
+      ],
+      "posted_utc": "2026-11-30T13:51:02Z"
     }
   ],
   "seen_at": {
@@ -2185,7 +2206,8 @@
     "2a1ed6b19f4ab25db9462ec334b30ef826e1e4553abd6f4cf0702fa9eaf58c6c": "2026-11-30T13:20:56Z",
     "7668898df350a382ed72d0086998e3885d67379deb2695a2200bfc3515f10cc6": "2026-11-30T13:20:56Z",
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59": "2026-11-30T13:20:56Z",
-    "1df9d864e2134cfb4345661c123a738825b6dca3f254edbbf7a80e962bdcd6fe": "2026-11-30T13:20:56Z"
+    "1df9d864e2134cfb4345661c123a738825b6dca3f254edbbf7a80e962bdcd6fe": "2026-11-30T13:20:56Z",
+    "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37": "2026-11-30T13:38:52Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2393,6 +2415,7 @@
     "a32905d4a2fd80e98d6d6cfff5f623a197fecf3ea2390c165b0664820e094aa0",
     "a3573d12e3077f9ed99f078c59b9f3de052c68e7d537f37c997af8a32f901eb0",
     "a36974e59e523b901511448b8699ae5db50e7de14152252b543065bef6ea00a9",
+    "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37",
     "a4d5993827f3abbb9050d391f198deca6721cb20ef25d5968ca5c98a1826e738",
     "a56ab8dd96bccd0208213aa1b1d4f628e8efa076d296635b82e544f0e21b4940",
     "a6b2f0f8a070ee79587074f72dc265c6c17721234d00313a340f519c88ad0125",
@@ -2717,7 +2740,8 @@
       "2026-11-30T08:13:05Z",
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
-      "2026-11-30T13:36:01Z"
+      "2026-11-30T13:36:01Z",
+      "2026-11-30T13:51:02Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2839,7 +2863,8 @@
       "2026-11-30T08:13:05Z",
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
-      "2026-11-30T13:36:01Z"
+      "2026-11-30T13:36:01Z",
+      "2026-11-30T13:51:02Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2961,7 +2986,8 @@
       "2026-11-30T08:13:05Z",
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
-      "2026-11-30T13:36:01Z"
+      "2026-11-30T13:36:01Z",
+      "2026-11-30T13:51:02Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3083,7 +3109,8 @@
       "2026-11-30T08:13:05Z",
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
-      "2026-11-30T13:36:01Z"
+      "2026-11-30T13:36:01Z",
+      "2026-11-30T13:51:02Z"
     ]
   },
   "version": 2
