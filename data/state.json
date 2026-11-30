@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 9995,
+    "duplicates_total": 10042,
     "hold_total": 56,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-11-30",
-    "posts_total": 113,
-    "rejected_total": 2359
+    "posts_total": 114,
+    "rejected_total": 2362
   },
-  "last_fetch_utc": "2026-11-30T00:08:31Z",
-  "last_publish_utc": "2026-11-29T20:46:56Z",
+  "last_fetch_utc": "2026-11-30T01:00:53Z",
+  "last_publish_utc": "2026-11-30T01:00:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -128,7 +128,8 @@
     "2af526cbdaa7540985c503136fcb44f3ab38cd147d8e38d6ba2d236d92cac85a": 118,
     "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0": 119,
     "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659": 120,
-    "ef30b5ff777c033b480f1c4461fbcb2119ef22b879683e7d82312c8eafba2a48": 121
+    "ef30b5ff777c033b480f1c4461fbcb2119ef22b879683e7d82312c8eafba2a48": 121,
+    "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405": 122
   },
   "posted_message_ids": [
     6,
@@ -243,7 +244,8 @@
     118,
     119,
     120,
-    121
+    121,
+    122
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1889,6 +1891,25 @@
         "“angura”"
       ],
       "posted_utc": "2026-11-29T20:46:56Z"
+    },
+    {
+      "title_norm": "mobile suit gundam seed freedom zero anime releases main trailer and key visual",
+      "words": [
+        "and",
+        "anime",
+        "freedom",
+        "gundam",
+        "key",
+        "main",
+        "mobile",
+        "releases",
+        "seed",
+        "suit",
+        "trailer",
+        "visual",
+        "zero"
+      ],
+      "posted_utc": "2026-11-30T01:00:56Z"
     }
   ],
   "seen_at": {
@@ -2182,7 +2203,8 @@
     "ef30b5ff777c033b480f1c4461fbcb2119ef22b879683e7d82312c8eafba2a48": "2026-11-29T20:46:54Z",
     "2b6c382035cb97f29c90e37beeb8a5d1b38352924c0637bbd843b6b021a5680e": "2026-11-29T21:02:20Z",
     "3296e665e30c2de205e06ed36e12864d933b8e9842be706c90e12374e12bae1b": "2026-11-29T21:36:56Z",
-    "b3e45d8866b4a7b8d0fd17afd441fea7b3dab917be580ec5fbae6fdd1132b633": "2026-11-29T21:52:54Z"
+    "b3e45d8866b4a7b8d0fd17afd441fea7b3dab917be580ec5fbae6fdd1132b633": "2026-11-29T21:52:54Z",
+    "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405": "2026-11-30T01:00:53Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2334,6 +2356,7 @@
     "7bb5702f82cd19f7de3bcd36dd339520f9d917a460602b74e90bf82da44d944b",
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b",
     "7c24bca63d41ba9fc0ca79709a52f33970b7366ec86e2e1d2cf3b1114f1586a4",
+    "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405",
     "7f920cf9d4b7083c7228a9e11b53cd315da8b705b390ea06897beca885e0edc9",
     "7fd88509d070aab6bbfc92d6eadefa91ed8914be803ae5a73c4f0c53deb097ff",
     "810bc8f763383b1bf116c8b44c504bd217380e9da8f0f605dfbc3602781104c7",
@@ -2681,7 +2704,8 @@
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
       "2026-11-29T19:42:52Z",
-      "2026-11-29T20:46:56Z"
+      "2026-11-29T20:46:56Z",
+      "2026-11-30T01:00:56Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2796,7 +2820,8 @@
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
       "2026-11-29T19:42:52Z",
-      "2026-11-29T20:46:56Z"
+      "2026-11-29T20:46:56Z",
+      "2026-11-30T01:00:56Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2911,7 +2936,8 @@
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
       "2026-11-29T19:42:52Z",
-      "2026-11-29T20:46:56Z"
+      "2026-11-29T20:46:56Z",
+      "2026-11-30T01:00:56Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3026,7 +3052,8 @@
       "2026-11-29T11:36:56Z",
       "2026-11-29T19:02:58Z",
       "2026-11-29T19:42:52Z",
-      "2026-11-29T20:46:56Z"
+      "2026-11-29T20:46:56Z",
+      "2026-11-30T01:00:56Z"
     ]
   },
   "version": 2

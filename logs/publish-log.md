@@ -106,3 +106,4 @@
 - 2026-11-29T19:02:58Z UTC (8 آذر 1405، تهران): posted message_id=119 guid=https://animetv-jp.net/?p=51592 category=فصل جدید score=50 breaking=False latency_min=2.4
 - 2026-11-29T19:42:52Z UTC (8 آذر 1405، تهران): posted message_id=120 guid=https://animetv-jp.net/?p=51606 category=فصل جدید score=70 breaking=False latency_min=1.7
 - 2026-11-29T20:46:57Z UTC (9 آذر 1405، تهران): posted message_id=121 guid=https://animetv-jp.net/?p=51609 category=فصل جدید score=55 breaking=False latency_min=1.4
+- 2026-11-30T01:00:56Z UTC (9 آذر 1405، تهران): posted message_id=122 guid=https://animetv-jp.net/?p=51626 category=تریلر score=50 breaking=False latency_min=2.3
