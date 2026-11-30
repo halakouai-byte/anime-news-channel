@@ -5894,7 +5894,7 @@
       "franchise_en": null,
       "priority_score": 55,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-11-28T10:52:22Z"
     },
