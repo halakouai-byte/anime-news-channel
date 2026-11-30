@@ -6811,8 +6811,8 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-11-30T03:40:51Z"
     },
     {
