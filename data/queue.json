@@ -5727,7 +5727,7 @@
       "franchise_en": "Re:Zero",
       "priority_score": 80,
       "is_breaking": true,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-11-28T09:16:15Z"
     },
@@ -6908,6 +6908,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-11-30T08:28:31Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244320",
+      "hash": "b76f0050a51a216862c7385d272e8a38a47ea22faea1ca7f07021b2299c3a4da",
+      "story_key": null,
+      "title": "KLab Announces Entry to AI-Generated Vertical Short-Form Animation Production With 1st Title Magic thief RAN",
+      "link": "https://animenewsnetwork.com/news/2026-11-30/klab-announces-entry-to-ai-generated-vertical-short-form-animation-production-with-1st-title-magic-/.244320",
+      "summary": "Magic thief RAN short scheduled for release between 2026, 2027 in over 100 countries worldwide",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-11-30T08:20:46+00:00",
+      "category": "رویداد",
+      "category_score": 1,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 55,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-11-30T09:20:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
