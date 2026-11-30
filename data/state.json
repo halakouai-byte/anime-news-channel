@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 10938,
+    "duplicates_total": 10981,
     "hold_total": 59,
     "posts_today": 8,
     "posts_today_date": "2026-11-30",
     "posts_total": 121,
-    "rejected_total": 2420
+    "rejected_total": 2423
   },
-  "last_fetch_utc": "2026-11-30T14:19:54Z",
+  "last_fetch_utc": "2026-11-30T15:20:55Z",
   "last_publish_utc": "2026-11-30T13:51:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -263,42 +263,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "blue box season 2 releases special pv to celebrate episode 7",
-      "words": [
-        "2",
-        "7",
-        "blue",
-        "box",
-        "celebrate",
-        "episode",
-        "pv",
-        "releases",
-        "season",
-        "special",
-        "to"
-      ],
-      "posted_utc": "2026-11-23T15:01:00Z"
-    },
-    {
-      "title_norm": "the detective is already dead season 2 reveals new chapter visual and pv",
-      "words": [
-        "2",
-        "already",
-        "and",
-        "chapter",
-        "dead",
-        "detective",
-        "is",
-        "new",
-        "pv",
-        "reveals",
-        "season",
-        "the",
-        "visual"
-      ],
-      "posted_utc": "2026-11-23T15:16:01Z"
-    },
     {
       "title_norm": "shiboyugi: playing death games to put food on the table anime sequel announced with new teaser visual",
       "words": [
@@ -2208,7 +2172,9 @@
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59": "2026-11-30T13:20:56Z",
     "1df9d864e2134cfb4345661c123a738825b6dca3f254edbbf7a80e962bdcd6fe": "2026-11-30T13:20:56Z",
     "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37": "2026-11-30T13:38:52Z",
-    "f6dfb9cc64835cf2ecc4cc1e14dc3a56ddf765f2cee670e147b2a13cb2c03b62": "2026-11-30T14:06:29Z"
+    "f6dfb9cc64835cf2ecc4cc1e14dc3a56ddf765f2cee670e147b2a13cb2c03b62": "2026-11-30T14:06:29Z",
+    "d8be569bf2a884a6616fa60d82df147af17bd29419fb5108341c998ef60fb238": "2026-11-30T15:20:54Z",
+    "eb276ddbd04f199b6486708a8be036980489245f0b51c6f07b58b4efdf0c81d6": "2026-11-30T15:20:54Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2480,6 +2446,7 @@
     "d3242b4c403b4f91251add7094f35bf9c503abd80e60b2ebfe18b3de2ea981e6",
     "d38622bb4143e2ad1fc8c6e1b1ce32dff234fca343e04f7b53095e07ecfb2606",
     "d7cffbd8f4db9006c0ce0f24accab434b25cad19114c7978a3959d1822ddd3ed",
+    "d8be569bf2a884a6616fa60d82df147af17bd29419fb5108341c998ef60fb238",
     "d8f2a753661e6c1d82b8db93d83333716391a4f9002c0d540d6b1de1ff6877ec",
     "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659",
     "dac2cb5c9c78bcb8e8134c31dfef13884e8ece52333ffa833b0aaaa607ab1a2e",
@@ -2500,6 +2467,7 @@
     "e9a67c8e81c829691653f58aece6a74cf1a4e8bd0ec7cd630b05746a5f36d99e",
     "ea17ea35b8459b92ec49c8d19979ca586653617635513cf4805cf54d14b3dfd8",
     "ea63d84e962072c152c6c61a28d853f1f088acdb6d46673429f0f847a93cc96a",
+    "eb276ddbd04f199b6486708a8be036980489245f0b51c6f07b58b4efdf0c81d6",
     "ecdf12bcf1bbb6a2cda331c9378d1ef18b808510f97662a811cf86992f3dc170",
     "eef3ca68c798d0bc0eba6c7ce1f0c43dc9a26fb37f509dbe1cc95e26749edf13",
     "ef30b5ff777c033b480f1c4461fbcb2119ef22b879683e7d82312c8eafba2a48",
