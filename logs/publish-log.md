@@ -109,3 +109,4 @@
 - 2026-11-30T01:00:56Z UTC (9 آذر 1405، تهران): posted message_id=122 guid=https://animetv-jp.net/?p=51626 category=تریلر score=50 breaking=False latency_min=2.3
 - 2026-11-30T01:30:54Z UTC (9 آذر 1405، تهران): posted message_id=123 guid=https://animetv-jp.net/?p=51630 category=استودیو score=45 breaking=False latency_min=1.9
 - 2026-11-30T03:40:53Z UTC (9 آذر 1405، تهران): posted message_id=124 guid=https://animecorner.me/the-level-of-enthusiasm-is-just-crazy-kagurabachi-anime-shares-production-details-at-afa-singapore-bangkok-world-tour-stop-announced/ category=فصل جدید score=55 breaking=False latency_min=1.3
+- 2026-11-30T08:13:05Z UTC (9 آذر 1405، تهران): posted message_id=125 guid=https://www.animenewsnetwork.com/cms/.244312 category=تریلر score=50 breaking=False latency_min=257.1
