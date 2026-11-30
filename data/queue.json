@@ -7175,6 +7175,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-11-30T13:02:54Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51647",
+      "hash": "42d41affbf32eb800324c97536188d81e28e5b279809a64b0237d38a501cf42c",
+      "story_key": null,
+      "title": "Medaka Kuroiwa is Impervious to My Charms Season 2 Reveals New Trailer and Theme Songs",
+      "link": "https://animetv-jp.net/medaka-kuroiwa-is-impervious-to-my-charms-season-2-reveals-new-trailer-and-theme-songs",
+      "summary": "The second season of Medaka Kuroiwa is Impervious to My Charms has revealed a new key visual, trailer, and theme songs ahead of its premiere on January 5, 2027. Crunchyroll streams the anime. The opening theme song, “Mechachu!!”, is performed by Himehina, while Straight Angeli performs the ending theme, “Hatsukoi no Distortion.” The second season […] L’article Medaka Kuroiwa is Impervious to My Charms Season 2 Reveals New Trailer and Theme Songs est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-11-30T13:02:56+00:00",
+      "category": "فصل جدید",
+      "category_score": 6,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-11-30T13:04:53Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
