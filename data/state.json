@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11026,
+    "duplicates_total": 11072,
     "hold_total": 60,
     "posts_today": 8,
     "posts_today_date": "2026-11-30",
     "posts_total": 121,
-    "rejected_total": 2426
+    "rejected_total": 2429
   },
-  "last_fetch_utc": "2026-11-30T16:00:53Z",
+  "last_fetch_utc": "2026-11-30T16:17:57Z",
   "last_publish_utc": "2026-11-30T13:51:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -263,23 +263,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "bride of the barrier master tv anime reveals january 6 premiere",
-      "words": [
-        "6",
-        "anime",
-        "barrier",
-        "bride",
-        "january",
-        "master",
-        "of",
-        "premiere",
-        "reveals",
-        "the",
-        "tv"
-      ],
-      "posted_utc": "2026-11-23T16:15:57Z"
-    },
     {
       "title_norm": "'psyren' announces supporting cast",
       "words": [
@@ -2152,7 +2135,8 @@
     "f6dfb9cc64835cf2ecc4cc1e14dc3a56ddf765f2cee670e147b2a13cb2c03b62": "2026-11-30T14:06:29Z",
     "d8be569bf2a884a6616fa60d82df147af17bd29419fb5108341c998ef60fb238": "2026-11-30T15:20:54Z",
     "eb276ddbd04f199b6486708a8be036980489245f0b51c6f07b58b4efdf0c81d6": "2026-11-30T15:20:54Z",
-    "917095b3d719692789738879e4133a3a29af7c4c0d39fe7aed5eb2b44d07f89f": "2026-11-30T16:00:53Z"
+    "917095b3d719692789738879e4133a3a29af7c4c0d39fe7aed5eb2b44d07f89f": "2026-11-30T16:00:53Z",
+    "89010d0f206ccf30923a766733c60ffd164467f1d7b19f2ab975afa7e1dfea4a": "2026-11-30T16:17:56Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2326,6 +2310,7 @@
     "87ea51c86096fb79b30b2645a8a5c42348352949d06e4ef8028551c44f345ac9",
     "881fb8fc654efe08a9d382f2ba6556d31749c510d432f6aafb7afab24c3d3e20",
     "8895d524dc6c339b1d0c562b46ccb59f81423f0f6101af625e8ed7d2845fede6",
+    "89010d0f206ccf30923a766733c60ffd164467f1d7b19f2ab975afa7e1dfea4a",
     "898beb39810532ae05abdd12cdf9870c0879fc819c901d475b2a168a870a1ab8",
     "89f5bcdfb4952f0f287ea178270f2c27a1efe70e1621e366ef89305d3e92b92e",
     "8a26053904b5b222246ea0a7982bcc497c30f34a584da8502040e7026a4b99c8",
