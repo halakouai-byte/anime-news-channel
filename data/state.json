@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 10479,
+    "duplicates_total": 10520,
     "hold_total": 58,
-    "posts_today": 4,
+    "posts_today": 5,
     "posts_today_date": "2026-11-30",
-    "posts_total": 117,
-    "rejected_total": 2389
+    "posts_total": 118,
+    "rejected_total": 2392
   },
-  "last_fetch_utc": "2026-11-30T11:19:51Z",
-  "last_publish_utc": "2026-11-30T08:13:05Z",
+  "last_fetch_utc": "2026-11-30T11:38:52Z",
+  "last_publish_utc": "2026-11-30T11:38:54Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -132,7 +132,8 @@
     "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405": 122,
     "c454c34869dc0d63d963dc221c00c8761bbcbb58eb080e559215cfb10868ae17": 123,
     "efdb2161f49b6add5ff66cee4882f8249f1057b4fa5f2455a9a68f3f6b309c91": 124,
-    "fa83722d5898387f910304d3a67771c62af4f4a23961cb68e63cd49d08d4153f": 125
+    "fa83722d5898387f910304d3a67771c62af4f4a23961cb68e63cd49d08d4153f": 125,
+    "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc": 126
   },
   "posted_message_ids": [
     6,
@@ -251,52 +252,11 @@
     122,
     123,
     124,
-    125
+    125,
+    126
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "as a reincarnated aristocrat season 3 reveals new trailer and three additional cast members",
-      "words": [
-        "3",
-        "a",
-        "additional",
-        "and",
-        "aristocrat",
-        "as",
-        "cast",
-        "members",
-        "new",
-        "reincarnated",
-        "reveals",
-        "season",
-        "three",
-        "trailer"
-      ],
-      "posted_utc": "2026-11-23T11:30:00Z"
-    },
-    {
-      "title_norm": "shozen anime reveals second pv, new key visual, and additional cast ahead of april 2027 premiere",
-      "words": [
-        "2027",
-        "additional",
-        "ahead",
-        "and",
-        "anime",
-        "april",
-        "cast",
-        "key",
-        "new",
-        "of",
-        "premiere",
-        "pv,",
-        "reveals",
-        "second",
-        "shozen",
-        "visual,"
-      ],
-      "posted_utc": "2026-11-23T11:45:01Z"
-    },
     {
       "title_norm": "aria the scarlet ammo corto short anime reveals key visual, cast, and april 2027 streaming debut",
       "words": [
@@ -1869,6 +1829,27 @@
         "unveils"
       ],
       "posted_utc": "2026-11-30T08:13:05Z"
+    },
+    {
+      "title_norm": "'bai ri cheng wang' reveals japanese dub cast, main staff, teaser promo for winter 2027",
+      "words": [
+        "'bai",
+        "2027",
+        "cast,",
+        "cheng",
+        "dub",
+        "for",
+        "japanese",
+        "main",
+        "promo",
+        "reveals",
+        "ri",
+        "staff,",
+        "teaser",
+        "wang'",
+        "winter"
+      ],
+      "posted_utc": "2026-11-30T11:38:54Z"
     }
   ],
   "seen_at": {
@@ -2171,7 +2152,10 @@
     "fa83722d5898387f910304d3a67771c62af4f4a23961cb68e63cd49d08d4153f": "2026-11-30T08:13:01Z",
     "a8d25be0a955912609f4ff234e44aa5a0eedff463e21e8de3ac46491f99ca0a5": "2026-11-30T08:13:02Z",
     "2a18a0129359d1c5f5b2bfb84f600caefbc67224754a1cb7af15d72904cbcd5a": "2026-11-30T08:28:31Z",
-    "b76f0050a51a216862c7385d272e8a38a47ea22faea1ca7f07021b2299c3a4da": "2026-11-30T09:20:54Z"
+    "b76f0050a51a216862c7385d272e8a38a47ea22faea1ca7f07021b2299c3a4da": "2026-11-30T09:20:54Z",
+    "c8bff113fba8a0586c558121b8ed6af8e2d0c21cc56c376d9db54f7be267aa3c": "2026-11-30T11:38:51Z",
+    "fb6a8153e8c338e1126f23890ce59bbb1c3354d868eff15549c4b742e657e3c3": "2026-11-30T11:38:51Z",
+    "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc": "2026-11-30T11:38:51Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2407,6 +2391,7 @@
     "c659337c14358c946f860553c3a0fa35692980d4cf7c509e2d6db71390eaad7c",
     "c6fc9f91d2127dd072ddcc31ee9d89241630f91e27d89353637345b11de730eb",
     "c787674791e3243040eacf353aa505fe1a7e4d3b55275c37fa6d1d68f69fd057",
+    "c8bff113fba8a0586c558121b8ed6af8e2d0c21cc56c376d9db54f7be267aa3c",
     "cb36ae53f87989b0a51432aafaf02b971914f5c97b7e5c2041c804f0a236f20e",
     "cb9e0b6df25f607b3c549e4b7be427cdb78e334422e10d71dcb2d9db3945416c",
     "cc1c3e500795e12e078bebf091ce33bc1de3faf4a9a77094642d172928fe44e8",
@@ -2421,6 +2406,7 @@
     "cf14563117ebe2af48206988149ae2f29c818f495e4352b32f31ec74524472a9",
     "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9",
     "cf62bd184c7f1dde07959a2341254e8751711e4b00ae94ab5e293dbd57350b35",
+    "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc",
     "d0f7ef66a57b80c358ba89e2a933111b187d04cd88ccf16b12ddcbfafa222900",
     "d1f97386545b57ce3d07a18c58297b0f9d9d5fcd2a3f731efe11661763fb03df",
     "d232aeb252ea89472166c208f66d6be358f331d8ee8c54154da138f889e93d8a",
@@ -2471,6 +2457,7 @@
     "fa83722d5898387f910304d3a67771c62af4f4a23961cb68e63cd49d08d4153f",
     "fb0a31e76fe9ae902153b92d07f0c50fcae98896bb063cae97bfc8211fc9ec70",
     "fb35b4917d2203143fb1c2a72e768db900d5f31bd9e319ca7b278fb5977cb6dc",
+    "fb6a8153e8c338e1126f23890ce59bbb1c3354d868eff15549c4b742e657e3c3",
     "fc603049f06795e18f39862edfbcda751e05d9f3adaaafd41c1894c71a45753b",
     "ff11c0dabdaff6e7607dbecbe93c8b03c34937379144a5ae0a0609c8b29d86d9",
     "ffe1e37546026883c90487492592078b2fbb58b714d111dea8c3dc986a87b396"
@@ -2683,7 +2670,8 @@
       "2026-11-30T01:00:56Z",
       "2026-11-30T01:30:54Z",
       "2026-11-30T03:40:53Z",
-      "2026-11-30T08:13:05Z"
+      "2026-11-30T08:13:05Z",
+      "2026-11-30T11:38:54Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2802,7 +2790,8 @@
       "2026-11-30T01:00:56Z",
       "2026-11-30T01:30:54Z",
       "2026-11-30T03:40:53Z",
-      "2026-11-30T08:13:05Z"
+      "2026-11-30T08:13:05Z",
+      "2026-11-30T11:38:54Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2921,7 +2910,8 @@
       "2026-11-30T01:00:56Z",
       "2026-11-30T01:30:54Z",
       "2026-11-30T03:40:53Z",
-      "2026-11-30T08:13:05Z"
+      "2026-11-30T08:13:05Z",
+      "2026-11-30T11:38:54Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3040,7 +3030,8 @@
       "2026-11-30T01:00:56Z",
       "2026-11-30T01:30:54Z",
       "2026-11-30T03:40:53Z",
-      "2026-11-30T08:13:05Z"
+      "2026-11-30T08:13:05Z",
+      "2026-11-30T11:38:54Z"
     ]
   },
   "version": 2
