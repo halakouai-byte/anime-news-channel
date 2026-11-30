@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11259,
+    "duplicates_total": 11307,
     "hold_total": 61,
     "posts_today": 10,
     "posts_today_date": "2026-11-30",
     "posts_total": 123,
-    "rejected_total": 2444
+    "rejected_total": 2449
   },
-  "last_fetch_utc": "2026-11-30T18:02:57Z",
+  "last_fetch_utc": "2026-11-30T19:00:57Z",
   "last_publish_utc": "2026-11-30T17:21:55Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -267,23 +267,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "cardfight!! vanguard veil lift tv anime sets january 9, 2027 premiere",
-      "words": [
-        "2027",
-        "9,",
-        "anime",
-        "cardfight!!",
-        "january",
-        "lift",
-        "premiere",
-        "sets",
-        "tv",
-        "vanguard",
-        "veil"
-      ],
-      "posted_utc": "2026-11-23T18:16:08Z"
-    },
     {
       "title_norm": "mission: yozakura family season 2 anime's 2nd part casts shinichirō miki",
       "words": [
