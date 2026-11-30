@@ -6192,7 +6192,7 @@
       "franchise_en": null,
       "priority_score": 60,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-11-28T17:30:51Z"
     },
@@ -7498,6 +7498,28 @@
       "message_id": 131,
       "posted_utc": "2026-11-30T17:21:55Z",
       "caption": "I Sell One-Night Dreams, So Why Does the Hero Want Forever? | لایسنس ت\n\nدر میان خبرهای امروز، خبر I Sell One-Night Dreams, So Why Does the Hero Want Forever? را هم داریم: لایسنس تازه اثر تایید شد.\n\nبرای طرفدارانی که I Sell One-Night Dreams, So Why Does the Hero Want Forever? را دنبال می‌کنند، همین اعلام یعنی تصویر آینده اثر روشن‌تر شد؛ حالا نوبت جزئیات بیشتر است که در روزهای آینده از راه برسد و تکلیف بقیه بخش‌ها هم مشخص شود.\n\nچرا مهم است؟ چون لایسنس I Sell One-Night Dreams, So Why Does the Hero Want Forever? یعنی این اثر رسماً به دست خواننده‌های تازه می‌رسد و راهش به بازار جهانی باز می‌شود.\n\nمنبع: Anime News Network\nhttps://animenewsnetwork.com/news/2026-11-30/cross-infinite-world-licenses-i-sell-one-night-dreams-so-why-does-the-hero-want-forever-3-more-/.244332\n\n#انیمه #ISellOneNightDreamsSoWhyDoesTheHeroWantForever #مانگا"
+    },
+    {
+      "guid": "https://www.siliconera.com/?p=1127928",
+      "hash": "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944",
+      "story_key": null,
+      "title": "Rebuild of Evangelion Movies Will Stream on Netflix Next Month",
+      "link": "https://siliconera.com/rebuild-of-evangelion-movies-will-stream-on-netflix-next-month",
+      "summary": "The four Rebuild of Evangelion movies will show up on Netflix so people can stream them alongside the original anime.",
+      "source": "Siliconera",
+      "source_name": "Siliconera",
+      "tier": 1,
+      "pubDate": "2026-11-30T18:00:00+00:00",
+      "category": "فیلم",
+      "category_score": 2,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-11-30T18:02:57Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",

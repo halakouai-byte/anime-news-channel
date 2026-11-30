@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11212,
-    "hold_total": 60,
+    "duplicates_total": 11259,
+    "hold_total": 61,
     "posts_today": 10,
     "posts_today_date": "2026-11-30",
     "posts_total": 123,
-    "rejected_total": 2440
+    "rejected_total": 2444
   },
-  "last_fetch_utc": "2026-11-30T17:21:53Z",
+  "last_fetch_utc": "2026-11-30T18:02:57Z",
   "last_publish_utc": "2026-11-30T17:21:55Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -267,45 +267,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "the detective is already dead anime's 2nd season reveals trailer, visual for new arc",
-      "words": [
-        "2nd",
-        "already",
-        "anime's",
-        "arc",
-        "dead",
-        "detective",
-        "for",
-        "is",
-        "new",
-        "reveals",
-        "season",
-        "the",
-        "trailer,",
-        "visual"
-      ],
-      "posted_utc": "2026-11-23T17:46:04Z"
-    },
-    {
-      "title_norm": "shiboyugi: playing death games to put food on the table anime announces sequel",
-      "words": [
-        "anime",
-        "announces",
-        "death",
-        "food",
-        "games",
-        "on",
-        "playing",
-        "put",
-        "sequel",
-        "shiboyugi:",
-        "table",
-        "the",
-        "to"
-      ],
-      "posted_utc": "2026-11-23T18:01:06Z"
-    },
     {
       "title_norm": "cardfight!! vanguard veil lift tv anime sets january 9, 2027 premiere",
       "words": [
@@ -2110,7 +2071,8 @@
     "917095b3d719692789738879e4133a3a29af7c4c0d39fe7aed5eb2b44d07f89f": "2026-11-30T16:00:53Z",
     "89010d0f206ccf30923a766733c60ffd164467f1d7b19f2ab975afa7e1dfea4a": "2026-11-30T16:17:56Z",
     "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5": "2026-11-30T16:48:55Z",
-    "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": "2026-11-30T17:21:53Z"
+    "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": "2026-11-30T17:21:53Z",
+    "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944": "2026-11-30T18:02:57Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2129,6 +2091,7 @@
     "0e50b7047253f8901a7629c1d742ee9d4aff9cce5f4eb4ed2fc580a6ee038a0b",
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59",
     "10f45aaeda9786487c7797e9279fae883e409c40add4f84be115dc3e5756dc21",
+    "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944",
     "1363becc96a7ee82036dc9792d9ed703f2918e0e8c4698add3c00dfb1d0b9361",
     "157552adaecb39aa437277bc7d2fb002732d3bcad2baab26ab6cebc5d5f1414f",
     "16043adcefa9b61a19cf2c77876104afaa74f95e1ebb327db72b90961d86d2ef",
