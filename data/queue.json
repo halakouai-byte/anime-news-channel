@@ -7520,6 +7520,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-11-30T18:02:57Z"
+    },
+    {
+      "guid": "https://www.siliconera.com/?p=1127939",
+      "hash": "392e615670a9bd62e440c6ef33c9c88915c7fbb3eb9e589b7a3a16edf8863dd7",
+      "story_key": null,
+      "title": "“Evergreen” Music Video Shows New and Old Pokemon",
+      "link": "https://siliconera.com/evergreen-music-video-shows-new-and-old-pokemon",
+      "summary": "An OFFICIAL HIGE DANDISM Pokemon song with music video by Madhouse shows old characters and starters from Winds and Waves.",
+      "source": "Siliconera",
+      "source_name": "Siliconera",
+      "tier": 1,
+      "pubDate": "2026-11-30T20:00:00+00:00",
+      "category": "رویداد",
+      "category_score": 0,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-11-30T20:01:02Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
