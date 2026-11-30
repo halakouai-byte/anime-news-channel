@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11072,
+    "duplicates_total": 11165,
     "hold_total": 60,
-    "posts_today": 8,
+    "posts_today": 9,
     "posts_today_date": "2026-11-30",
-    "posts_total": 121,
-    "rejected_total": 2429
+    "posts_total": 122,
+    "rejected_total": 2436
   },
-  "last_fetch_utc": "2026-11-30T16:17:57Z",
-  "last_publish_utc": "2026-11-30T13:51:02Z",
+  "last_fetch_utc": "2026-11-30T17:04:31Z",
+  "last_publish_utc": "2026-11-30T16:48:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -136,7 +136,8 @@
     "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc": 126,
     "1df9d864e2134cfb4345661c123a738825b6dca3f254edbbf7a80e962bdcd6fe": 127,
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59": 128,
-    "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37": 129
+    "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37": 129,
+    "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5": 130
   },
   "posted_message_ids": [
     6,
@@ -259,56 +260,11 @@
     126,
     127,
     128,
-    129
+    129,
+    130
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'psyren' announces supporting cast",
-      "words": [
-        "'psyren'",
-        "announces",
-        "cast",
-        "supporting"
-      ],
-      "posted_utc": "2026-11-23T16:30:58Z"
-    },
-    {
-      "title_norm": "live-action the remarried empress series drives surge in original webtoon, web novel readership",
-      "words": [
-        "drives",
-        "empress",
-        "in",
-        "live-action",
-        "novel",
-        "original",
-        "readership",
-        "remarried",
-        "series",
-        "surge",
-        "the",
-        "web",
-        "webtoon,"
-      ],
-      "posted_utc": "2026-11-23T16:45:59Z"
-    },
-    {
-      "title_norm": "light novel 'sono mono. nochi ni…' gets tv anime in 2027",
-      "words": [
-        "'sono",
-        "2027",
-        "anime",
-        "gets",
-        "in",
-        "light",
-        "mono.",
-        "ni…'",
-        "nochi",
-        "novel",
-        "tv"
-      ],
-      "posted_utc": "2026-11-23T17:01:00Z"
-    },
     {
       "title_norm": "shōzen tv anime unveils new trailer, key visual, cast",
       "words": [
@@ -1811,6 +1767,23 @@
         "with"
       ],
       "posted_utc": "2026-11-30T13:51:02Z"
+    },
+    {
+      "title_norm": "'gegege no kitarou' 5th season gets sequel short in fall 2027",
+      "words": [
+        "'gegege",
+        "2027",
+        "5th",
+        "fall",
+        "gets",
+        "in",
+        "kitarou'",
+        "no",
+        "season",
+        "sequel",
+        "short"
+      ],
+      "posted_utc": "2026-11-30T16:48:59Z"
     }
   ],
   "seen_at": {
@@ -2136,7 +2109,8 @@
     "d8be569bf2a884a6616fa60d82df147af17bd29419fb5108341c998ef60fb238": "2026-11-30T15:20:54Z",
     "eb276ddbd04f199b6486708a8be036980489245f0b51c6f07b58b4efdf0c81d6": "2026-11-30T15:20:54Z",
     "917095b3d719692789738879e4133a3a29af7c4c0d39fe7aed5eb2b44d07f89f": "2026-11-30T16:00:53Z",
-    "89010d0f206ccf30923a766733c60ffd164467f1d7b19f2ab975afa7e1dfea4a": "2026-11-30T16:17:56Z"
+    "89010d0f206ccf30923a766733c60ffd164467f1d7b19f2ab975afa7e1dfea4a": "2026-11-30T16:17:56Z",
+    "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5": "2026-11-30T16:48:55Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2334,6 +2308,7 @@
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914",
     "97abd302f462de3216b394522b2f2d2cae00375499fb2e31b6a279ffb7883fdc",
     "9a215cb7cc6970adbf787da2166b8d5164ef7ad471b593fe0da50306ece6a8a0",
+    "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5",
     "9d6c79dec859769a93ae560aa84b36b4ea938cf8956879c2d68113f197c3354c",
     "9dc5b6296405b249fa7aa05812b7a22c475d57082136b075cc77325aa9d723bc",
     "9e32bd6d31b6af7cf44e0cf6e24c2ab3ec49419750b4d16f47baf2afd780c1bc",
@@ -2675,7 +2650,8 @@
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
       "2026-11-30T13:36:01Z",
-      "2026-11-30T13:51:02Z"
+      "2026-11-30T13:51:02Z",
+      "2026-11-30T16:48:59Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2798,7 +2774,8 @@
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
       "2026-11-30T13:36:01Z",
-      "2026-11-30T13:51:02Z"
+      "2026-11-30T13:51:02Z",
+      "2026-11-30T16:48:59Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2921,7 +2898,8 @@
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
       "2026-11-30T13:36:01Z",
-      "2026-11-30T13:51:02Z"
+      "2026-11-30T13:51:02Z",
+      "2026-11-30T16:48:59Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3044,7 +3022,8 @@
       "2026-11-30T11:38:54Z",
       "2026-11-30T13:20:59Z",
       "2026-11-30T13:36:01Z",
-      "2026-11-30T13:51:02Z"
+      "2026-11-30T13:51:02Z",
+      "2026-11-30T16:48:59Z"
     ]
   },
   "version": 2
