@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11354,
+    "duplicates_total": 11402,
     "hold_total": 62,
-    "posts_today": 10,
-    "posts_today_date": "2026-11-30",
+    "posts_today": 0,
+    "posts_today_date": "2026-12-01",
     "posts_total": 123,
-    "rejected_total": 2454
+    "rejected_total": 2460
   },
-  "last_fetch_utc": "2026-11-30T20:01:03Z",
+  "last_fetch_utc": "2026-11-30T21:00:56Z",
   "last_publish_utc": "2026-11-30T17:21:55Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -267,66 +267,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'kekkaishi no ichirinka' reveals additional cast, staff, opening theme, first promo",
-      "words": [
-        "'kekkaishi",
-        "additional",
-        "cast,",
-        "first",
-        "ichirinka'",
-        "no",
-        "opening",
-        "promo",
-        "reveals",
-        "staff,",
-        "theme,"
-      ],
-      "posted_utc": "2026-11-23T20:16:05Z"
-    },
-    {
-      "title_norm": "hidive announces 'never-before-announced new simulcasts' to be revealed at anime frontier in schedule unveil",
-      "words": [
-        "'never-before-announced",
-        "anime",
-        "announces",
-        "at",
-        "be",
-        "frontier",
-        "hidive",
-        "in",
-        "new",
-        "revealed",
-        "schedule",
-        "simulcasts'",
-        "to",
-        "unveil"
-      ],
-      "posted_utc": "2026-11-23T20:31:16Z"
-    },
-    {
-      "title_norm": "bride of the barrier master tv anime reveals 1-hour debut on january 6, more cast in video",
-      "words": [
-        "1-hour",
-        "6,",
-        "anime",
-        "barrier",
-        "bride",
-        "cast",
-        "debut",
-        "in",
-        "january",
-        "master",
-        "more",
-        "of",
-        "on",
-        "reveals",
-        "the",
-        "tv",
-        "video"
-      ],
-      "posted_utc": "2026-11-23T20:46:18Z"
-    },
     {
       "title_norm": "tamon’s b-side tv anime season 2 officially announced",
       "words": [
