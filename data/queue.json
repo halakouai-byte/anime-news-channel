@@ -7705,6 +7705,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-01T07:31:02Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51703",
+      "hash": "7f816b2886fedbe974587fb540371ad372b974bbfd807531ebf60b2d98fc07a3",
+      "story_key": null,
+      "title": "amazarashi Releases Music Video for Suikoden: The Anime Opening Theme",
+      "link": "https://animetv-jp.net/amazarashi-releases-music-video-for-suikoden-the-anime-opening-theme",
+      "summary": "Japanese rock band amazarashi has released the music video for their latest song, “Kanashimi sae Otonabite”, which serves as the opening theme for the Fall 2026 anime Suikoden: The Anime. Based on Konami‘s Suikoden II RPG, the anime premiered in Japan on October 3, 2026. Crunchyroll streams the series in selected regions, including North America, […] L’article amazarashi Releases Music Video for Suikoden: The Anime Opening Theme est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-01T07:48:30+00:00",
+      "category": "استودیو",
+      "category_score": 1,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-01T07:51:18Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
