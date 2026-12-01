@@ -7727,6 +7727,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-01T07:51:18Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51707",
+      "hash": "a6124f8fe24d5e2f79c8be5d897afc9a2ee8d5db061fc493b9237946b23d4f0a",
+      "story_key": null,
+      "title": "Moru Morumotto Short Anime and Comic Project Launches on Social Media",
+      "link": "https://animetv-jp.net/moru-morumotto-short-anime-and-comic-project-launches-on-social-media",
+      "summary": "Moru Morumotto is a new short anime and comic project by Ray’n Studio, the creative brand of Music Ray’n. The project has launched on social media, with its first episode now available. Inaugural Episode: The series follows a family of guinea pigs whose exaggerated stories bring laughter and joy to the people around them. The […] L’article Moru Morumotto Short Anime and Comic Project Launches on Social Media est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-01T08:03:48+00:00",
+      "category": "استودیو",
+      "category_score": 2,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 55,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-01T08:04:53Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
