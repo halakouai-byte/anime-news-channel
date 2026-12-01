@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11922,
-    "hold_total": 66,
-    "posts_today": 3,
+    "duplicates_total": 12016,
+    "hold_total": 68,
+    "posts_today": 4,
     "posts_today_date": "2026-12-01",
-    "posts_total": 126,
-    "rejected_total": 2530
+    "posts_total": 127,
+    "rejected_total": 2545
   },
-  "last_fetch_utc": "2026-12-01T08:04:53Z",
-  "last_publish_utc": "2026-12-01T07:31:05Z",
+  "last_fetch_utc": "2026-12-01T08:28:25Z",
+  "last_publish_utc": "2026-12-01T08:12:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -141,7 +141,8 @@
     "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": 131,
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": 132,
     "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": 133,
-    "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": 134
+    "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": 134,
+    "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec": 135
   },
   "posted_message_ids": [
     6,
@@ -269,7 +270,8 @@
     131,
     132,
     133,
-    134
+    134,
+    135
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1468,6 +1470,20 @@
         "tv"
       ],
       "posted_utc": "2026-12-01T07:31:05Z"
+    },
+    {
+      "title_norm": "charisma tv anime reveals minato ohse character trailer",
+      "words": [
+        "anime",
+        "character",
+        "charisma",
+        "minato",
+        "ohse",
+        "reveals",
+        "trailer",
+        "tv"
+      ],
+      "posted_utc": "2026-12-01T08:12:59Z"
     }
   ],
   "seen_at": {
@@ -1806,7 +1822,10 @@
     "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": "2026-12-01T07:31:02Z",
     "9d0d7228c82d4e01c1116a8526448976eb8f96520676c7c059c462bd03e153e3": "2026-12-01T07:31:02Z",
     "7f816b2886fedbe974587fb540371ad372b974bbfd807531ebf60b2d98fc07a3": "2026-12-01T07:51:18Z",
-    "a6124f8fe24d5e2f79c8be5d897afc9a2ee8d5db061fc493b9237946b23d4f0a": "2026-12-01T08:04:53Z"
+    "a6124f8fe24d5e2f79c8be5d897afc9a2ee8d5db061fc493b9237946b23d4f0a": "2026-12-01T08:04:53Z",
+    "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec": "2026-12-01T08:12:56Z",
+    "53539e5a11586374c586eb42dd0642b25e586ef69c50cfd7a38b50fd594f5790": "2026-12-01T08:28:25Z",
+    "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb": "2026-12-01T08:28:25Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -1919,6 +1938,7 @@
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168",
     "51d52b2725860f6c35b269f31c97ccc4ef9a8ee75bb20c0531333f93ae3dddc0",
     "52ce1c83096320e36a9c7b8704378e993cac98cc4b8516486ad4e27e54803da7",
+    "53539e5a11586374c586eb42dd0642b25e586ef69c50cfd7a38b50fd594f5790",
     "546398fe64bcfa08e9a83c34827a47003e2095f658160f401584ce0a37d46bc9",
     "54cc3d770354f6d03b986b15edbc5512d64763859ec6f8c7893be7c79fe2bc72",
     "55fbd9316f83ab9ddd419030f6b4f6f7d5496376b1f7430231ea3daa5342520a",
@@ -2100,8 +2120,10 @@
     "dad983e09befa42f41860e6bf23ec54476347f1bdaa54109043e0e55d0c8b6ec",
     "db2239f3c1edf7f65839462bb6fc37b9ddf4360ee53e641d6e67b1bb4f525ceb",
     "db8e11fbfb4083a909039c5701812ee4114907be896a962155a3954f9f6d15bd",
+    "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec",
     "dd6353239c004194c06179c1068ac33f486b3787f58937bcdcf15cd72be050ed",
     "ddf8955470a2b0910cea7a982b99e050fcdb156792e0a0f6b7dc41ec551ace37",
+    "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb",
     "e05099ec7b2ae0e05cf398bb3fb8a7f35faf353f9587ec1e0ef989205f0aa2f2",
     "e11893dc6d6b756c62edf33aef01594889157db6cf14f052d22e4e0f098478d6",
     "e3eca932d891803920de35f7792480e085ecd94a9f51d99a169c393c7ec7f932",
@@ -2234,6 +2256,10 @@
     "oishinbo|trailer|10393": {
       "message_id": 120,
       "posted_utc": "2026-11-29T19:42:52Z"
+    },
+    "charisma|trailer|10394": {
+      "message_id": 135,
+      "posted_utc": "2026-12-01T08:12:59Z"
     }
   },
   "template_usage_7d": {
@@ -2363,7 +2389,8 @@
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
-      "2026-12-01T07:31:05Z"
+      "2026-12-01T07:31:05Z",
+      "2026-12-01T08:12:59Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2491,7 +2518,8 @@
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
-      "2026-12-01T07:31:05Z"
+      "2026-12-01T07:31:05Z",
+      "2026-12-01T08:12:59Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2619,7 +2647,8 @@
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
-      "2026-12-01T07:31:05Z"
+      "2026-12-01T07:31:05Z",
+      "2026-12-01T08:12:59Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2747,7 +2776,8 @@
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
-      "2026-12-01T07:31:05Z"
+      "2026-12-01T07:31:05Z",
+      "2026-12-01T08:12:59Z"
     ]
   },
   "version": 2
