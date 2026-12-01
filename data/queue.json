@@ -6443,7 +6443,7 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:event_consistency",
       "created_utc": "2026-11-29T12:32:52Z"
     },
@@ -8354,6 +8354,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-01T12:21:54Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51809",
+      "hash": "e9c18ffacbbe6d1ea7df3e987fb2247f2e6f60b0b9de0e502dd57d60499d6f8f",
+      "story_key": null,
+      "title": "GeGeGe no Kitaro Anime Gets New Short Film for 20th Anniversary in 2027",
+      "link": "https://animetv-jp.net/gegege-no-kitaro-anime-gets-new-short-film-for-20th-anniversary-in-2027",
+      "summary": "The anime GeGeGe no Kitaro will receive a new short film titled GeGeGe no Kitaro Returns: The 101st Episode in Fall 2027. A new key visual and teaser trailer have also been released to celebrate the announcement. Teaser Trailer: Key Visual: The film celebrates the 20th anniversary of the 2007 TV anime series and will […] L’article GeGeGe no Kitaro Anime Gets New Short Film for 20th Anniversary in 2027 est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-01T12:22:49+00:00",
+      "category": "تریلر",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-01T12:24:56Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
