@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 12595,
+    "duplicates_total": 12699,
     "hold_total": 73,
-    "posts_today": 9,
+    "posts_today": 10,
     "posts_today_date": "2026-12-01",
-    "posts_total": 132,
-    "rejected_total": 2643
+    "posts_total": 133,
+    "rejected_total": 2655
   },
-  "last_fetch_utc": "2026-12-01T11:38:53Z",
-  "last_publish_utc": "2026-12-01T10:52:50Z",
+  "last_fetch_utc": "2026-12-01T12:10:21Z",
+  "last_publish_utc": "2026-12-01T11:54:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -147,7 +147,8 @@
     "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692": 137,
     "f6152e8eb7837e064138d335f5556342d0b1b8a73ddc64fe67383b5065a753d3": 138,
     "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39": 139,
-    "f0edb827022bef26f212c4fcbb4cad0442cdad022a32733a839fa82083832c91": 140
+    "f0edb827022bef26f212c4fcbb4cad0442cdad022a32733a839fa82083832c91": 140,
+    "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0": 141
   },
   "posted_message_ids": [
     6,
@@ -281,7 +282,8 @@
     137,
     138,
     139,
-    140
+    140,
+    141
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1544,6 +1546,25 @@
         "time"
       ],
       "posted_utc": "2026-12-01T10:52:50Z"
+    },
+    {
+      "title_norm": "black clover season 2 highlights yuno vs. zenon battle with snow man’s “stories”",
+      "words": [
+        "2",
+        "battle",
+        "black",
+        "clover",
+        "highlights",
+        "man’s",
+        "season",
+        "snow",
+        "vs.",
+        "with",
+        "yuno",
+        "zenon",
+        "“stories”"
+      ],
+      "posted_utc": "2026-12-01T11:54:56Z"
     }
   ],
   "seen_at": {
@@ -1903,7 +1924,10 @@
     "ed7de51314dfe6e666fd0687b1fdfeb5bc8bced2ff0c85165878b7915637042f": "2026-12-01T11:24:52Z",
     "ed268079df07b696c4ea846498777f9b5a8755776c4591c4f4b59d984e547dd7": "2026-12-01T11:32:59Z",
     "4bac8641a5383fca1c794fa06d85d1859d7420c44876ac51c2484ccec9464be3": "2026-12-01T11:33:00Z",
-    "7024642466f8833475cd501cbff4a8b5dbdacdf5669b7fbb9cd8f611630ffe8f": "2026-12-01T11:38:52Z"
+    "7024642466f8833475cd501cbff4a8b5dbdacdf5669b7fbb9cd8f611630ffe8f": "2026-12-01T11:38:52Z",
+    "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0": "2026-12-01T11:54:54Z",
+    "786978d9007e3469f843d2973e3f6ac133434bea44654cde62b611afaccce476": "2026-12-01T12:10:21Z",
+    "7e3c8e6795b5b2890380bfc3a41536e26ed98a9c022fed2617a77eeebae5abbd": "2026-12-01T12:10:21Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -1992,6 +2016,7 @@
     "3a8ad8c732eca981fe267b26e1d7d754016875a198ee30ac709fb2754b3bdb97",
     "3ad4a0ad750aab622b206e934263a4683c3ac29f3cf2e021d1701f630321e553",
     "3bb638aaa3c3080d8be38741db1c41a4f9c2c3a79a5653c4a2963656fee2a324",
+    "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0",
     "3c1437beaeb3e29f68da14c92e306dd179c360943470f5e03d08f8c7af169af1",
     "3c78522c371c3c0bdd6e486568896698ed1873f429f2b8ef66cc419260acc9c2",
     "3cfe90c9d0bd294a3dce7bba0942abb26fc9310b040c4dcd7a9d01afa3cf5e8a",
@@ -2073,6 +2098,7 @@
     "7750e7a1930cd6063397a1c87921284679ab04dc816ea567c52b04b7250b6e69",
     "77a8b8f2e796231cf152b3b247bfcda22783916dbd1e3c5ccf2c72e5f871a9bb",
     "785c2cfb882ec84990f9cf152c02d2a0bf9bb7fdbd696002041ff17003708a23",
+    "786978d9007e3469f843d2973e3f6ac133434bea44654cde62b611afaccce476",
     "795c25e601abbfbaa0f5a47d18411c0242a0f7134af359a4a39e33988adcb8ec",
     "7a1940e6c7c64485c8a2a8d7f1aa7fea1fb0752e8c5f3f8bb2a520f45168ae13",
     "7a2361b24db1fe34f532175d50e7e35739aa7f59d7ddba1b909bc815f090b208",
@@ -2080,6 +2106,7 @@
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b",
     "7c24bca63d41ba9fc0ca79709a52f33970b7366ec86e2e1d2cf3b1114f1586a4",
     "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405",
+    "7e3c8e6795b5b2890380bfc3a41536e26ed98a9c022fed2617a77eeebae5abbd",
     "7f816b2886fedbe974587fb540371ad372b974bbfd807531ebf60b2d98fc07a3",
     "7f920cf9d4b7083c7228a9e11b53cd315da8b705b390ea06897beca885e0edc9",
     "7fd88509d070aab6bbfc92d6eadefa91ed8914be803ae5a73c4f0c53deb097ff",
@@ -2360,6 +2387,10 @@
     "man one punch|trailer|10394": {
       "message_id": 137,
       "posted_utc": "2026-12-01T10:06:44Z"
+    },
+    "black clover|announcement|10394": {
+      "message_id": 141,
+      "posted_utc": "2026-12-01T11:54:56Z"
     }
   },
   "template_usage_7d": {
@@ -2495,7 +2526,8 @@
       "2026-12-01T10:06:44Z",
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
-      "2026-12-01T10:52:50Z"
+      "2026-12-01T10:52:50Z",
+      "2026-12-01T11:54:56Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2629,7 +2661,8 @@
       "2026-12-01T10:06:44Z",
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
-      "2026-12-01T10:52:50Z"
+      "2026-12-01T10:52:50Z",
+      "2026-12-01T11:54:56Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2763,7 +2796,8 @@
       "2026-12-01T10:06:44Z",
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
-      "2026-12-01T10:52:50Z"
+      "2026-12-01T10:52:50Z",
+      "2026-12-01T11:54:56Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2897,7 +2931,8 @@
       "2026-12-01T10:06:44Z",
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
-      "2026-12-01T10:52:50Z"
+      "2026-12-01T10:52:50Z",
+      "2026-12-01T11:54:56Z"
     ]
   },
   "version": 2
