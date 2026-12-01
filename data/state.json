@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11545,
+    "duplicates_total": 11592,
     "hold_total": 62,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-12-01",
-    "posts_total": 123,
-    "rejected_total": 2479
+    "posts_total": 124,
+    "rejected_total": 2485
   },
-  "last_fetch_utc": "2026-11-30T23:43:04Z",
-  "last_publish_utc": "2026-11-30T17:21:55Z",
+  "last_fetch_utc": "2026-11-30T23:50:55Z",
+  "last_publish_utc": "2026-11-30T23:50:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -138,7 +138,8 @@
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59": 128,
     "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37": 129,
     "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5": 130,
-    "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": 131
+    "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": 131,
+    "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": 132
   },
   "posted_message_ids": [
     6,
@@ -263,7 +264,8 @@
     128,
     129,
     130,
-    131
+    131,
+    132
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1474,6 +1476,24 @@
         "world"
       ],
       "posted_utc": "2026-11-30T17:21:55Z"
+    },
+    {
+      "title_norm": "bride of the barrier master tv anime reveals nozomu ichinomiya character trailer",
+      "words": [
+        "anime",
+        "barrier",
+        "bride",
+        "character",
+        "ichinomiya",
+        "master",
+        "nozomu",
+        "of",
+        "reveals",
+        "the",
+        "trailer",
+        "tv"
+      ],
+      "posted_utc": "2026-11-30T23:50:58Z"
     }
   ],
   "seen_at": {
@@ -1804,7 +1824,8 @@
     "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": "2026-11-30T17:21:53Z",
     "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944": "2026-11-30T18:02:57Z",
     "392e615670a9bd62e440c6ef33c9c88915c7fbb3eb9e589b7a3a16edf8863dd7": "2026-11-30T20:01:02Z",
-    "c18890baaa35a1ecacd833654b8b94dec7f0d61371f3634927ab50214c402dbe": "2026-11-30T23:43:04Z"
+    "c18890baaa35a1ecacd833654b8b94dec7f0d61371f3634927ab50214c402dbe": "2026-11-30T23:43:04Z",
+    "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": "2026-11-30T23:50:55Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -1912,6 +1933,7 @@
     "4c160152e3afd3af03f633476f37f84936ab29a5bc8e76b5574fb6bd6f734fb8",
     "4dc2b8a24b9562d3db57a40438e09f16d007dd20f5820288f5c52c277b1a511f",
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
+    "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168",
     "51d52b2725860f6c35b269f31c97ccc4ef9a8ee75bb20c0531333f93ae3dddc0",
     "52ce1c83096320e36a9c7b8704378e993cac98cc4b8516486ad4e27e54803da7",
     "546398fe64bcfa08e9a83c34827a47003e2095f658160f401584ce0a37d46bc9",
@@ -2350,7 +2372,8 @@
       "2026-11-30T13:36:01Z",
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
-      "2026-11-30T17:21:55Z"
+      "2026-11-30T17:21:55Z",
+      "2026-11-30T23:50:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2475,7 +2498,8 @@
       "2026-11-30T13:36:01Z",
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
-      "2026-11-30T17:21:55Z"
+      "2026-11-30T17:21:55Z",
+      "2026-11-30T23:50:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2600,7 +2624,8 @@
       "2026-11-30T13:36:01Z",
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
-      "2026-11-30T17:21:55Z"
+      "2026-11-30T17:21:55Z",
+      "2026-11-30T23:50:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2725,7 +2750,8 @@
       "2026-11-30T13:36:01Z",
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
-      "2026-11-30T17:21:55Z"
+      "2026-11-30T17:21:55Z",
+      "2026-11-30T23:50:58Z"
     ]
   },
   "version": 2
