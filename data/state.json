@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 12111,
+    "duplicates_total": 12156,
     "hold_total": 69,
-    "posts_today": 4,
+    "posts_today": 5,
     "posts_today_date": "2026-12-01",
-    "posts_total": 127,
-    "rejected_total": 2563
+    "posts_total": 128,
+    "rejected_total": 2572
   },
-  "last_fetch_utc": "2026-12-01T08:42:56Z",
-  "last_publish_utc": "2026-12-01T08:12:59Z",
+  "last_fetch_utc": "2026-12-01T09:38:56Z",
+  "last_publish_utc": "2026-12-01T09:39:01Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -142,7 +142,8 @@
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": 132,
     "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": 133,
     "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": 134,
-    "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec": 135
+    "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec": 135,
+    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": 136
   },
   "posted_message_ids": [
     6,
@@ -271,48 +272,11 @@
     132,
     133,
     134,
-    135
+    135,
+    136
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "all you need is kill, kaguya!, grotesqqque, more anime confirmed eligible for oscars",
-      "words": [
-        "all",
-        "anime",
-        "confirmed",
-        "eligible",
-        "for",
-        "grotesqqque,",
-        "is",
-        "kaguya!,",
-        "kill,",
-        "more",
-        "need",
-        "oscars",
-        "you"
-      ],
-      "posted_utc": "2026-11-24T09:22:54Z"
-    },
-    {
-      "title_norm": "live-action wakako-zake season 10 unveils january 6 debut, year-end special, opening song artists",
-      "words": [
-        "10",
-        "6",
-        "artists",
-        "debut,",
-        "january",
-        "live-action",
-        "opening",
-        "season",
-        "song",
-        "special,",
-        "unveils",
-        "wakako-zake",
-        "year-end"
-      ],
-      "posted_utc": "2026-11-24T09:37:55Z"
-    },
     {
       "title_norm": "witch on the holy night anime film's sequel confrmed",
       "words": [
@@ -1484,6 +1448,25 @@
         "tv"
       ],
       "posted_utc": "2026-12-01T08:12:59Z"
+    },
+    {
+      "title_norm": "manga 'koe ga dasenai shoujo wa \"kanojo ga yasashisugiru\" to omotteiru' gets tv anime",
+      "words": [
+        "\"kanojo",
+        "'koe",
+        "anime",
+        "dasenai",
+        "ga",
+        "gets",
+        "manga",
+        "omotteiru'",
+        "shoujo",
+        "to",
+        "tv",
+        "wa",
+        "yasashisugiru\""
+      ],
+      "posted_utc": "2026-12-01T09:39:01Z"
     }
   ],
   "seen_at": {
@@ -1826,7 +1809,8 @@
     "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec": "2026-12-01T08:12:56Z",
     "53539e5a11586374c586eb42dd0642b25e586ef69c50cfd7a38b50fd594f5790": "2026-12-01T08:28:25Z",
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb": "2026-12-01T08:28:25Z",
-    "af4a8c1a9022dd8b83193ad2c85ba5d3e2bf597be9a7fb0c4a9168d68afc240f": "2026-12-01T08:42:55Z"
+    "af4a8c1a9022dd8b83193ad2c85ba5d3e2bf597be9a7fb0c4a9168d68afc240f": "2026-12-01T08:42:55Z",
+    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": "2026-12-01T09:38:55Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2112,6 +2096,7 @@
     "d232aeb252ea89472166c208f66d6be358f331d8ee8c54154da138f889e93d8a",
     "d2a0f66041f46ba7135b79ac18a11ac2f7412a3800428a08e589b94ea6498472",
     "d3242b4c403b4f91251add7094f35bf9c503abd80e60b2ebfe18b3de2ea981e6",
+    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b",
     "d38622bb4143e2ad1fc8c6e1b1ce32dff234fca343e04f7b53095e07ecfb2606",
     "d7cffbd8f4db9006c0ce0f24accab434b25cad19114c7978a3959d1822ddd3ed",
     "d8be569bf2a884a6616fa60d82df147af17bd29419fb5108341c998ef60fb238",
@@ -2392,7 +2377,8 @@
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
-      "2026-12-01T08:12:59Z"
+      "2026-12-01T08:12:59Z",
+      "2026-12-01T09:39:01Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2521,7 +2507,8 @@
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
-      "2026-12-01T08:12:59Z"
+      "2026-12-01T08:12:59Z",
+      "2026-12-01T09:39:01Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2650,7 +2637,8 @@
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
-      "2026-12-01T08:12:59Z"
+      "2026-12-01T08:12:59Z",
+      "2026-12-01T09:39:01Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2779,7 +2767,8 @@
       "2026-11-30T23:50:58Z",
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
-      "2026-12-01T08:12:59Z"
+      "2026-12-01T08:12:59Z",
+      "2026-12-01T09:39:01Z"
     ]
   },
   "version": 2
