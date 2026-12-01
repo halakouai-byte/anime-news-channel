@@ -8332,6 +8332,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-01T12:18:55Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244363",
+      "hash": "493e5592d215ac502582597cf5959e5b8b6670a868126f461d22f23cae161c42",
+      "story_key": null,
+      "title": "Sato Kanae's Romance Manga Make It an Eternity Gets TV Anime",
+      "link": "https://animenewsnetwork.com/news/2026-12-01/sato-kanae-romance-manga-make-it-an-eternity-gets-tv-anime/.244363",
+      "summary": "Series featuring shut-in girl, male hosts ran from 2011-2024",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-01T11:39:05+00:00",
+      "category": "فصل جدید",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 60,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-01T12:21:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
