@@ -125,3 +125,4 @@
 - 2026-12-01T10:22:20Z UTC (10 آذر 1405، تهران): posted message_id=138 guid=https://www.animenewsnetwork.com/cms/.244361 category=فصل جدید score=60 breaking=False latency_min=7.7
 - 2026-12-01T10:37:22Z UTC (10 آذر 1405، تهران): posted message_id=139 guid=https://animecorner.me/mashle-live-action-film-reveals-new-trailer-mamoru-miyano-among-16-new-cast-members/ category=تریلر score=50 breaking=False latency_min=27.9
 - 2026-12-01T10:52:50Z UTC (10 آذر 1405، تهران): posted message_id=140 guid=https://animetv-jp.net/?p=51738 category=فیلم score=50 breaking=False latency_min=8.9
+- 2026-12-01T11:54:56Z UTC (10 آذر 1405، تهران): posted message_id=141 guid=https://animetv-jp.net/?p=51765 category=فصل جدید score=75 breaking=False latency_min=1.2
