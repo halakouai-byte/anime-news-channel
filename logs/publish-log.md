@@ -122,3 +122,5 @@
 - 2026-12-01T08:12:59Z UTC (10 آذر 1405، تهران): posted message_id=135 guid=https://animetv-jp.net/?p=51710 category=تریلر score=70 breaking=False latency_min=0.6
 - 2026-12-01T09:39:01Z UTC (10 آذر 1405، تهران): posted message_id=136 guid=https://myanimelist.net/news/75005193?_location=rss category=فصل جدید score=45 breaking=False latency_min=6.9
 - 2026-12-01T10:06:44Z UTC (10 آذر 1405، تهران): posted message_id=137 guid=https://animecorner.me/one-punch-man-season-3-cour-2-second-trailer-previews-new-song-by-jam-project-january-9-premiere-date-revealed/ category=فصل جدید score=80 breaking=True latency_min=21.1
+- 2026-12-01T10:22:20Z UTC (10 آذر 1405، تهران): posted message_id=138 guid=https://www.animenewsnetwork.com/cms/.244361 category=فصل جدید score=60 breaking=False latency_min=7.7
+- 2026-12-01T10:37:22Z UTC (10 آذر 1405، تهران): posted message_id=139 guid=https://animecorner.me/mashle-live-action-film-reveals-new-trailer-mamoru-miyano-among-16-new-cast-members/ category=تریلر score=50 breaking=False latency_min=27.9
