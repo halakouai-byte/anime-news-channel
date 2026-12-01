@@ -6051,7 +6051,7 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "low-confidence",
       "created_utc": "2026-11-28T12:39:03Z"
     },
@@ -8376,6 +8376,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-01T12:24:56Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51822",
+      "hash": "5a529042a3a3aad529d5157135805871b3c0d303a183e94ba6cc528686424f90",
+      "story_key": null,
+      "title": "Make It An Eternity Manga Gets TV Anime Adaptation in 2027",
+      "link": "https://animetv-jp.net/make-it-an-eternity-manga-gets-tv-anime-adaptation-in-2027",
+      "summary": "Kanae Sato‘s Make It An Eternity manga is getting a TV anime adaptation, scheduled to air in 2027. The announcement was made today through the opening of the anime’s official website and X account. Further details, including the staff and voice cast, have yet to be revealed. Special Trailer: Announcement Illustration: The manga was serialized […] L’article Make It An Eternity Manga Gets TV Anime Adaptation in 2027 est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-01T12:38:56+00:00",
+      "category": "فصل جدید",
+      "category_score": 8,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-01T12:41:00Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
