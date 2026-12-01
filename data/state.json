@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 13479,
-    "hold_total": 74,
-    "posts_today": 14,
+    "duplicates_total": 13532,
+    "hold_total": 75,
+    "posts_today": 15,
     "posts_today_date": "2026-12-01",
-    "posts_total": 137,
-    "rejected_total": 2763
+    "posts_total": 138,
+    "rejected_total": 2772
   },
-  "last_fetch_utc": "2026-12-01T16:21:00Z",
-  "last_publish_utc": "2026-12-01T15:59:01Z",
+  "last_fetch_utc": "2026-12-01T16:49:00Z",
+  "last_publish_utc": "2026-12-01T16:49:07Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -152,7 +152,8 @@
     "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887": 142,
     "7711f0c84fce7a23475194a117ab6f05f37bd5ff59ff03bf7750e13707e49b93": 143,
     "b782ae181a21f72ee1791d70ae8d6a8395cc6ab86bd3a3397adf616acfc8527a": 144,
-    "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382": 145
+    "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382": 145,
+    "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": 146
   },
   "posted_message_ids": [
     6,
@@ -291,20 +292,11 @@
     142,
     143,
     144,
-    145
+    145,
+    146
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "sakamoto days manga ends",
-      "words": [
-        "days",
-        "ends",
-        "manga",
-        "sakamoto"
-      ],
-      "posted_utc": "2026-11-24T16:26:57Z"
-    },
     {
       "title_norm": "witch on the holy night anime film announces sequel",
       "words": [
@@ -1647,6 +1639,23 @@
         "theme"
       ],
       "posted_utc": "2026-12-01T15:59:01Z"
+    },
+    {
+      "title_norm": "30th 'meitantei conan' movie 'futari no meitantei (sherlock)' announced for 2027",
+      "words": [
+        "'futari",
+        "'meitantei",
+        "(sherlock)'",
+        "2027",
+        "30th",
+        "announced",
+        "conan'",
+        "for",
+        "meitantei",
+        "movie",
+        "no"
+      ],
+      "posted_utc": "2026-12-01T16:49:07Z"
     }
   ],
   "seen_at": {
@@ -2020,7 +2029,10 @@
     "b782ae181a21f72ee1791d70ae8d6a8395cc6ab86bd3a3397adf616acfc8527a": "2026-12-01T13:17:52Z",
     "53bcaa869f88f2642a9daa144588e1874af98e541fccedf93f29fc475de3e97f": "2026-12-01T13:33:24Z",
     "7674e1bfdece2274464246d9504c33daf21f1ea5244838e2f9ff5f80e18313bf": "2026-12-01T15:20:54Z",
-    "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382": "2026-12-01T15:58:54Z"
+    "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382": "2026-12-01T15:58:54Z",
+    "767320ef09a3633dc2775eed6dc59465724724d7b24c97007bd495260aadfc4e": "2026-12-01T16:49:00Z",
+    "2fdfc74e35b46a6121a916276797d64e6d36f87715895d551eaf6a96edc38e9e": "2026-12-01T16:49:00Z",
+    "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": "2026-12-01T16:49:00Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2091,6 +2103,7 @@
     "2e46c6e43f2f0a38a5249d0305b016ccd83d43f25f32611ed82d491236bb50f5",
     "2eb7d20cae7f87a144bd0f1c1f4dbda37bece73945349c9b17761cde716df9e2",
     "2ef481609e2bf60370f9e51960537c0f3168f5b94126c3ef0249fe08d9dbd290",
+    "2fdfc74e35b46a6121a916276797d64e6d36f87715895d551eaf6a96edc38e9e",
     "30eeff5fdb7e636c172ac6a005b19f098a0fe0c16833f90632bf5698fa49e88b",
     "319b7736de3a3db27afd354a734f108c355b6003e942f6621f0c4e242ecf522c",
     "3296e665e30c2de205e06ed36e12864d933b8e9842be706c90e12374e12bae1b",
@@ -2193,6 +2206,7 @@
     "74659478413536660f2e962241ec16cdb058710f3fd8e0b32cd28190e2ba0c9d",
     "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6",
     "7668898df350a382ed72d0086998e3885d67379deb2695a2200bfc3515f10cc6",
+    "767320ef09a3633dc2775eed6dc59465724724d7b24c97007bd495260aadfc4e",
     "7674e1bfdece2274464246d9504c33daf21f1ea5244838e2f9ff5f80e18313bf",
     "7711f0c84fce7a23475194a117ab6f05f37bd5ff59ff03bf7750e13707e49b93",
     "7750e7a1930cd6063397a1c87921284679ab04dc816ea567c52b04b7250b6e69",
@@ -2325,6 +2339,7 @@
     "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc",
     "d0f7ef66a57b80c358ba89e2a933111b187d04cd88ccf16b12ddcbfafa222900",
     "d1882a3c10687ea6fd30c181ad37ce017c8b10e6af5c5527514f71f066c67c66",
+    "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6",
     "d1f97386545b57ce3d07a18c58297b0f9d9d5fcd2a3f731efe11661763fb03df",
     "d232aeb252ea89472166c208f66d6be358f331d8ee8c54154da138f889e93d8a",
     "d2a0f66041f46ba7135b79ac18a11ac2f7412a3800428a08e589b94ea6498472",
@@ -2635,7 +2650,8 @@
       "2026-12-01T12:46:55Z",
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
-      "2026-12-01T15:59:01Z"
+      "2026-12-01T15:59:01Z",
+      "2026-12-01T16:49:07Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2774,7 +2790,8 @@
       "2026-12-01T12:46:55Z",
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
-      "2026-12-01T15:59:01Z"
+      "2026-12-01T15:59:01Z",
+      "2026-12-01T16:49:07Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2913,7 +2930,8 @@
       "2026-12-01T12:46:55Z",
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
-      "2026-12-01T15:59:01Z"
+      "2026-12-01T15:59:01Z",
+      "2026-12-01T16:49:07Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3052,7 +3070,8 @@
       "2026-12-01T12:46:55Z",
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
-      "2026-12-01T15:59:01Z"
+      "2026-12-01T15:59:01Z",
+      "2026-12-01T16:49:07Z"
     ]
   },
   "version": 2
