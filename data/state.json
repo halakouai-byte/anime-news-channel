@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11733,
-    "hold_total": 63,
-    "posts_today": 2,
+    "duplicates_total": 11780,
+    "hold_total": 64,
+    "posts_today": 3,
     "posts_today_date": "2026-12-01",
-    "posts_total": 125,
-    "rejected_total": 2503
+    "posts_total": 126,
+    "rejected_total": 2509
   },
-  "last_fetch_utc": "2026-12-01T05:20:59Z",
-  "last_publish_utc": "2026-12-01T03:19:58Z",
+  "last_fetch_utc": "2026-12-01T07:31:02Z",
+  "last_publish_utc": "2026-12-01T07:31:05Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -140,7 +140,8 @@
     "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5": 130,
     "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": 131,
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": 132,
-    "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": 133
+    "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": 133,
+    "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": 134
   },
   "posted_message_ids": [
     6,
@@ -267,45 +268,11 @@
     130,
     131,
     132,
-    133
+    133,
+    134
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "jimoto no ijimekko-tachi ni shikaeshi shiyou to shitara, betsu no tatakai ga hajimatta tv anime reveals first trailer",
-      "words": [
-        "anime",
-        "betsu",
-        "first",
-        "ga",
-        "hajimatta",
-        "ijimekko-tachi",
-        "jimoto",
-        "ni",
-        "no",
-        "reveals",
-        "shikaeshi",
-        "shitara,",
-        "shiyou",
-        "tatakai",
-        "to",
-        "trailer",
-        "tv"
-      ],
-      "posted_utc": "2026-11-24T06:54:58Z"
-    },
-    {
-      "title_norm": "'mahoutsukai no yoru' sequel anime announced",
-      "words": [
-        "'mahoutsukai",
-        "anime",
-        "announced",
-        "no",
-        "sequel",
-        "yoru'"
-      ],
-      "posted_utc": "2026-11-24T07:24:56Z"
-    },
     {
       "title_norm": "all you need is kill, kaguya!, grotesqqque, more anime confirmed eligible for oscars",
       "words": [
@@ -1483,6 +1450,24 @@
         "unveils"
       ],
       "posted_utc": "2026-12-01T03:19:58Z"
+    },
+    {
+      "title_norm": "neko neko sangokushi manga by meow meow japanese history's kenji sonishi gets tv anime",
+      "words": [
+        "anime",
+        "by",
+        "gets",
+        "history's",
+        "japanese",
+        "kenji",
+        "manga",
+        "meow",
+        "neko",
+        "sangokushi",
+        "sonishi",
+        "tv"
+      ],
+      "posted_utc": "2026-12-01T07:31:05Z"
     }
   ],
   "seen_at": {
@@ -1817,7 +1802,9 @@
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": "2026-11-30T23:50:55Z",
     "347f0359d5751939684d96a974d13fff3a89e87d625c330513b6aebfb67d8e61": "2026-12-01T03:19:54Z",
     "213d8f758e52c1057421ae39c23d98dbf41bf4c24eb5db6afab5cd488527e148": "2026-12-01T03:19:54Z",
-    "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": "2026-12-01T03:19:54Z"
+    "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": "2026-12-01T03:19:54Z",
+    "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": "2026-12-01T07:31:02Z",
+    "9d0d7228c82d4e01c1116a8526448976eb8f96520676c7c059c462bd03e153e3": "2026-12-01T07:31:02Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2023,6 +2010,7 @@
     "97abd302f462de3216b394522b2f2d2cae00375499fb2e31b6a279ffb7883fdc",
     "9a215cb7cc6970adbf787da2166b8d5164ef7ad471b593fe0da50306ece6a8a0",
     "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5",
+    "9d0d7228c82d4e01c1116a8526448976eb8f96520676c7c059c462bd03e153e3",
     "9d6c79dec859769a93ae560aa84b36b4ea938cf8956879c2d68113f197c3354c",
     "9dc5b6296405b249fa7aa05812b7a22c475d57082136b075cc77325aa9d723bc",
     "9e32bd6d31b6af7cf44e0cf6e24c2ab3ec49419750b4d16f47baf2afd780c1bc",
@@ -2103,6 +2091,7 @@
     "d8be569bf2a884a6616fa60d82df147af17bd29419fb5108341c998ef60fb238",
     "d8f2a753661e6c1d82b8db93d83333716391a4f9002c0d540d6b1de1ff6877ec",
     "d9cd9c9538aac275944e9def12fd2dc8134e05591cec265d495de2b997406659",
+    "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4",
     "dac2cb5c9c78bcb8e8134c31dfef13884e8ece52333ffa833b0aaaa607ab1a2e",
     "dad983e09befa42f41860e6bf23ec54476347f1bdaa54109043e0e55d0c8b6ec",
     "db2239f3c1edf7f65839462bb6fc37b9ddf4360ee53e641d6e67b1bb4f525ceb",
@@ -2369,7 +2358,8 @@
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
-      "2026-12-01T03:19:58Z"
+      "2026-12-01T03:19:58Z",
+      "2026-12-01T07:31:05Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2496,7 +2486,8 @@
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
-      "2026-12-01T03:19:58Z"
+      "2026-12-01T03:19:58Z",
+      "2026-12-01T07:31:05Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2623,7 +2614,8 @@
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
-      "2026-12-01T03:19:58Z"
+      "2026-12-01T03:19:58Z",
+      "2026-12-01T07:31:05Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2750,7 +2742,8 @@
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
       "2026-11-30T23:50:58Z",
-      "2026-12-01T03:19:58Z"
+      "2026-12-01T03:19:58Z",
+      "2026-12-01T07:31:05Z"
     ]
   },
   "version": 2
