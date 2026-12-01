@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 12156,
+    "duplicates_total": 12200,
     "hold_total": 69,
-    "posts_today": 5,
+    "posts_today": 6,
     "posts_today_date": "2026-12-01",
-    "posts_total": 128,
-    "rejected_total": 2572
+    "posts_total": 129,
+    "rejected_total": 2581
   },
-  "last_fetch_utc": "2026-12-01T09:38:56Z",
-  "last_publish_utc": "2026-12-01T09:39:01Z",
+  "last_fetch_utc": "2026-12-01T10:06:42Z",
+  "last_publish_utc": "2026-12-01T10:06:44Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -143,7 +143,8 @@
     "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": 133,
     "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": 134,
     "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec": 135,
-    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": 136
+    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": 136,
+    "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692": 137
   },
   "posted_message_ids": [
     6,
@@ -273,7 +274,8 @@
     133,
     134,
     135,
-    136
+    136,
+    137
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1467,6 +1469,32 @@
         "yasashisugiru\""
       ],
       "posted_utc": "2026-12-01T09:39:01Z"
+    },
+    {
+      "title_norm": "one punch man season 3 cour 2 second trailer previews new song by jam project, january 9 premiere date revealed",
+      "words": [
+        "2",
+        "3",
+        "9",
+        "by",
+        "cour",
+        "date",
+        "jam",
+        "january",
+        "man",
+        "new",
+        "one",
+        "premiere",
+        "previews",
+        "project,",
+        "punch",
+        "revealed",
+        "season",
+        "second",
+        "song",
+        "trailer"
+      ],
+      "posted_utc": "2026-12-01T10:06:44Z"
     }
   ],
   "seen_at": {
@@ -1810,7 +1838,8 @@
     "53539e5a11586374c586eb42dd0642b25e586ef69c50cfd7a38b50fd594f5790": "2026-12-01T08:28:25Z",
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb": "2026-12-01T08:28:25Z",
     "af4a8c1a9022dd8b83193ad2c85ba5d3e2bf597be9a7fb0c4a9168d68afc240f": "2026-12-01T08:42:55Z",
-    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": "2026-12-01T09:38:55Z"
+    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": "2026-12-01T09:38:55Z",
+    "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692": "2026-12-01T10:06:42Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -1917,6 +1946,7 @@
     "4bd6fba917ecdca5a7cb30acd8e9299cf7b257cac8c6afdf942dcb6fc3a99a68",
     "4be13a386ffd24dc0491524e2366e934fedd47f7529f267b74c534184272d442",
     "4be5a6bcb8694c8deca29b4926fc44fef5cc117e4c83dc3f1c903b271c290df6",
+    "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692",
     "4c160152e3afd3af03f633476f37f84936ab29a5bc8e76b5574fb6bd6f734fb8",
     "4dc2b8a24b9562d3db57a40438e09f16d007dd20f5820288f5c52c277b1a511f",
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
@@ -2247,6 +2277,10 @@
     "charisma|trailer|10394": {
       "message_id": 135,
       "posted_utc": "2026-12-01T08:12:59Z"
+    },
+    "man one punch|trailer|10394": {
+      "message_id": 137,
+      "posted_utc": "2026-12-01T10:06:44Z"
     }
   },
   "template_usage_7d": {
@@ -2378,7 +2412,8 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2508,7 +2543,8 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2638,7 +2674,8 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2768,7 +2805,8 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z"
     ]
   },
   "version": 2
