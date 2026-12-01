@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 12156,
-    "hold_total": 69,
-    "posts_today": 5,
+    "duplicates_total": 12244,
+    "hold_total": 71,
+    "posts_today": 8,
     "posts_today_date": "2026-12-01",
-    "posts_total": 128,
-    "rejected_total": 2572
+    "posts_total": 131,
+    "rejected_total": 2590
   },
-  "last_fetch_utc": "2026-12-01T09:38:56Z",
-  "last_publish_utc": "2026-12-01T09:39:01Z",
+  "last_fetch_utc": "2026-12-01T10:22:17Z",
+  "last_publish_utc": "2026-12-01T10:37:22Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -143,7 +143,10 @@
     "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": 133,
     "da21f4694c58db6a039690cb9a6f010d4811b4a9c141fce441c9dd65d89aa1f4": 134,
     "dc5cb8f26080d9dab4317ac02255f83d0b563f6eb1fc04630500b0695a439aec": 135,
-    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": 136
+    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": 136,
+    "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692": 137,
+    "f6152e8eb7837e064138d335f5556342d0b1b8a73ddc64fe67383b5065a753d3": 138,
+    "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39": 139
   },
   "posted_message_ids": [
     6,
@@ -273,25 +276,13 @@
     133,
     134,
     135,
-    136
+    136,
+    137,
+    138,
+    139
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "witch on the holy night anime film's sequel confrmed",
-      "words": [
-        "anime",
-        "confrmed",
-        "film's",
-        "holy",
-        "night",
-        "on",
-        "sequel",
-        "the",
-        "witch"
-      ],
-      "posted_utc": "2026-11-24T10:25:56Z"
-    },
     {
       "title_norm": "sakamoto days manga ends",
       "words": [
@@ -1467,6 +1458,70 @@
         "yasashisugiru\""
       ],
       "posted_utc": "2026-12-01T09:39:01Z"
+    },
+    {
+      "title_norm": "one punch man season 3 cour 2 second trailer previews new song by jam project, january 9 premiere date revealed",
+      "words": [
+        "2",
+        "3",
+        "9",
+        "by",
+        "cour",
+        "date",
+        "jam",
+        "january",
+        "man",
+        "new",
+        "one",
+        "premiere",
+        "previews",
+        "project,",
+        "punch",
+        "revealed",
+        "season",
+        "second",
+        "song",
+        "trailer"
+      ],
+      "posted_utc": "2026-12-01T10:06:44Z"
+    },
+    {
+      "title_norm": "a girl who can't speak thinks 'she is too kind' manga gets tv anime",
+      "words": [
+        "'she",
+        "a",
+        "anime",
+        "can't",
+        "gets",
+        "girl",
+        "is",
+        "kind'",
+        "manga",
+        "speak",
+        "thinks",
+        "too",
+        "tv",
+        "who"
+      ],
+      "posted_utc": "2026-12-01T10:22:20Z"
+    },
+    {
+      "title_norm": "mashle live-action film reveals new trailer, mamoru miyano among 16 new cast members",
+      "words": [
+        "16",
+        "among",
+        "cast",
+        "film",
+        "live-action",
+        "mamoru",
+        "mashle",
+        "members",
+        "miyano",
+        "new",
+        "reveals",
+        "trailer,"
+      ],
+      "posted_utc": "2026-12-01T10:37:22Z"
     }
   ],
   "seen_at": {
@@ -1810,7 +1865,13 @@
     "53539e5a11586374c586eb42dd0642b25e586ef69c50cfd7a38b50fd594f5790": "2026-12-01T08:28:25Z",
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb": "2026-12-01T08:28:25Z",
     "af4a8c1a9022dd8b83193ad2c85ba5d3e2bf597be9a7fb0c4a9168d68afc240f": "2026-12-01T08:42:55Z",
-    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": "2026-12-01T09:38:55Z"
+    "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b": "2026-12-01T09:38:55Z",
+    "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692": "2026-12-01T10:06:42Z",
+    "f6152e8eb7837e064138d335f5556342d0b1b8a73ddc64fe67383b5065a753d3": "2026-12-01T10:22:16Z",
+    "b1c7f09db8597817d2cb8e1511c35eac1818e521c0a6912b58886b0e0513e6fc": "2026-12-01T10:22:16Z",
+    "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39": "2026-12-01T10:22:16Z",
+    "bb10cd2d41a34ca8db9c94dc988c2b84af33abb7d02e1895b8f96a2a76d17d3a": "2026-12-01T10:22:17Z",
+    "eab11866221596bcc3d51f2b02803cd6c8c3187bcb818b92fd1295b908e8ce60": "2026-12-01T10:22:17Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -1917,6 +1978,7 @@
     "4bd6fba917ecdca5a7cb30acd8e9299cf7b257cac8c6afdf942dcb6fc3a99a68",
     "4be13a386ffd24dc0491524e2366e934fedd47f7529f267b74c534184272d442",
     "4be5a6bcb8694c8deca29b4926fc44fef5cc117e4c83dc3f1c903b271c290df6",
+    "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692",
     "4c160152e3afd3af03f633476f37f84936ab29a5bc8e76b5574fb6bd6f734fb8",
     "4dc2b8a24b9562d3db57a40438e09f16d007dd20f5820288f5c52c277b1a511f",
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
@@ -2048,6 +2110,8 @@
     "af02c5c56f3b4d54f9624f22e6bac529a53be78b7000c39c0aaddd56c3206d16",
     "af4a8c1a9022dd8b83193ad2c85ba5d3e2bf597be9a7fb0c4a9168d68afc240f",
     "b013b4b1cbdf85c879af6e514aec401e5f93a5293d36fc99df5f53f4e43b52b9",
+    "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39",
+    "b1c7f09db8597817d2cb8e1511c35eac1818e521c0a6912b58886b0e0513e6fc",
     "b2cbced28e68d26986e2009ccc20b21179fa9ef91e353076625159aeca112b05",
     "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49",
     "b3e45d8866b4a7b8d0fd17afd441fea7b3dab917be580ec5fbae6fdd1132b633",
@@ -2058,6 +2122,7 @@
     "ba72c94009913e0276e4b2de75e979ba8a8d6c014b986b152a717579fc6f9cf4",
     "ba8477e1fdbe847f63234171e496d6aa4fcfcec3fab96988504649e895f78985",
     "ba88e04a4c4f6b9b562f128f568ecf52f9f1fe36740807d63e494c2d29cc219a",
+    "bb10cd2d41a34ca8db9c94dc988c2b84af33abb7d02e1895b8f96a2a76d17d3a",
     "bc06815f9f919967b99a18291ab6e714b864486f0a8d4386826ed7276957e4dd",
     "bd64dcc6b838835ab7f1747a19d045f544de541e960b9bb333c41bb138228393",
     "bec3fcbb78efdeef4be5fba6b08a936a8cbdaed506a85aa8b9b07913c9f7cb85",
@@ -2123,6 +2188,7 @@
     "e9a67c8e81c829691653f58aece6a74cf1a4e8bd0ec7cd630b05746a5f36d99e",
     "ea17ea35b8459b92ec49c8d19979ca586653617635513cf4805cf54d14b3dfd8",
     "ea63d84e962072c152c6c61a28d853f1f088acdb6d46673429f0f847a93cc96a",
+    "eab11866221596bcc3d51f2b02803cd6c8c3187bcb818b92fd1295b908e8ce60",
     "eb276ddbd04f199b6486708a8be036980489245f0b51c6f07b58b4efdf0c81d6",
     "ecdf12bcf1bbb6a2cda331c9378d1ef18b808510f97662a811cf86992f3dc170",
     "eef3ca68c798d0bc0eba6c7ce1f0c43dc9a26fb37f509dbe1cc95e26749edf13",
@@ -2138,6 +2204,7 @@
     "f3e065dcc911971c6a5e1fc66618f5d012b343d7aa07c9c463a539768f4ab88f",
     "f3f3ab6ee331eac6a22bd5be691546365b06a0aa094f3f500b4d93cc7ecc79ee",
     "f45d83a1ba0c5c6379c649c10a0217a49b1627cd37e8419b6cbd2a219f43abe3",
+    "f6152e8eb7837e064138d335f5556342d0b1b8a73ddc64fe67383b5065a753d3",
     "f64562fc5b18a47eaf93f840cc91f5017fb91c9fabd9e7f6180179caef7d176a",
     "f6c537d4cba544ecb761b136c7a21e14f5f8444f8a254ed8f02e759a2aae2a87",
     "f6dfb9cc64835cf2ecc4cc1e14dc3a56ddf765f2cee670e147b2a13cb2c03b62",
@@ -2247,6 +2314,10 @@
     "charisma|trailer|10394": {
       "message_id": 135,
       "posted_utc": "2026-12-01T08:12:59Z"
+    },
+    "man one punch|trailer|10394": {
+      "message_id": 137,
+      "posted_utc": "2026-12-01T10:06:44Z"
     }
   },
   "template_usage_7d": {
@@ -2378,7 +2449,10 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z",
+      "2026-12-01T10:22:20Z",
+      "2026-12-01T10:37:22Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2508,7 +2582,10 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z",
+      "2026-12-01T10:22:20Z",
+      "2026-12-01T10:37:22Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2638,7 +2715,10 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z",
+      "2026-12-01T10:22:20Z",
+      "2026-12-01T10:37:22Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2768,7 +2848,10 @@
       "2026-12-01T03:19:58Z",
       "2026-12-01T07:31:05Z",
       "2026-12-01T08:12:59Z",
-      "2026-12-01T09:39:01Z"
+      "2026-12-01T09:39:01Z",
+      "2026-12-01T10:06:44Z",
+      "2026-12-01T10:22:20Z",
+      "2026-12-01T10:37:22Z"
     ]
   },
   "version": 2
