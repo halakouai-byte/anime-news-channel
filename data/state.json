@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 13011,
+    "duplicates_total": 13062,
     "hold_total": 73,
-    "posts_today": 10,
+    "posts_today": 11,
     "posts_today_date": "2026-12-01",
-    "posts_total": 133,
-    "rejected_total": 2693
+    "posts_total": 134,
+    "rejected_total": 2700
   },
-  "last_fetch_utc": "2026-12-01T12:41:00Z",
-  "last_publish_utc": "2026-12-01T11:54:56Z",
+  "last_fetch_utc": "2026-12-01T12:46:53Z",
+  "last_publish_utc": "2026-12-01T12:46:55Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -148,7 +148,8 @@
     "f6152e8eb7837e064138d335f5556342d0b1b8a73ddc64fe67383b5065a753d3": 138,
     "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39": 139,
     "f0edb827022bef26f212c4fcbb4cad0442cdad022a32733a839fa82083832c91": 140,
-    "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0": 141
+    "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0": 141,
+    "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887": 142
   },
   "posted_message_ids": [
     6,
@@ -283,7 +284,8 @@
     138,
     139,
     140,
-    141
+    141,
+    142
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1565,6 +1567,29 @@
         "“stories”"
       ],
       "posted_utc": "2026-12-01T11:54:56Z"
+    },
+    {
+      "title_norm": "ichi yamura’s koe ga dasenai shojo wa “kanojo ga yasashisugiru” to omotte iru manga gets tv anime adaptation",
+      "words": [
+        "adaptation",
+        "anime",
+        "dasenai",
+        "ga",
+        "gets",
+        "ichi",
+        "iru",
+        "koe",
+        "manga",
+        "omotte",
+        "shojo",
+        "to",
+        "tv",
+        "wa",
+        "yamura’s",
+        "yasashisugiru”",
+        "“kanojo"
+      ],
+      "posted_utc": "2026-12-01T12:46:55Z"
     }
   ],
   "seen_at": {
@@ -1931,7 +1956,8 @@
     "2bd4d6f1ac2a67e689730bb7bea90c4d48656c5072c11d4d396cf8bd2b307360": "2026-12-01T12:18:55Z",
     "493e5592d215ac502582597cf5959e5b8b6670a868126f461d22f23cae161c42": "2026-12-01T12:21:54Z",
     "e9c18ffacbbe6d1ea7df3e987fb2247f2e6f60b0b9de0e502dd57d60499d6f8f": "2026-12-01T12:24:56Z",
-    "5a529042a3a3aad529d5157135805871b3c0d303a183e94ba6cc528686424f90": "2026-12-01T12:41:00Z"
+    "5a529042a3a3aad529d5157135805871b3c0d303a183e94ba6cc528686424f90": "2026-12-01T12:41:00Z",
+    "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887": "2026-12-01T12:46:53Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2223,6 +2249,7 @@
     "cdcba4330038d599a4e729ed47d6eeeb270e55965d89ec0b1fad66d3310a98f5",
     "ce06741fa8eb7decadb84054e943955afbbedf80f2ae1bb34daf6fa1f34e5acc",
     "ce1c890641c95f6dac534cb17e95236e8a8e08a630da793f96c4e5fea4b5e9b9",
+    "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887",
     "cec56704dbf9033b4ebbc882a2cf6c6dfa7d697e7eae20f95a3b653fdc1811db",
     "cf14563117ebe2af48206988149ae2f29c818f495e4352b32f31ec74524472a9",
     "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9",
@@ -2535,7 +2562,8 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2670,7 +2698,8 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2805,7 +2834,8 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2940,7 +2970,8 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z"
     ]
   },
   "version": 2
