@@ -7818,6 +7818,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-01T08:28:25Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51722",
+      "hash": "af4a8c1a9022dd8b83193ad2c85ba5d3e2bf597be9a7fb0c4a9168d68afc240f",
+      "story_key": null,
+      "title": "Hello, I am a Witch and my Crush Wants Me to Make a Love Potion! Anime Releases Ending Theme Music Video by Reini",
+      "link": "https://animetv-jp.net/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-anime-releases-ending-theme-music-video-by-reini",
+      "summary": "Singer and actor Reini has released an anime music video for “Mada Uso ni Naranai”, the ending theme of Hello, I am a Witch and my Crush Wants Me to Make a Love Potion! anime. The music video features memorable scenes from the anime, following the song’s lyrics. The TV anime premiered in Japan on […] L’article Hello, I am a Witch and my Crush Wants Me to Make a Love Potion! Anime Releases Ending Theme Music Video by Reini est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-01T08:42:22+00:00",
+      "category": "فصل جدید",
+      "category_score": 1,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-01T08:42:55Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
