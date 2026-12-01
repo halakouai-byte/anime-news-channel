@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 13860,
+    "duplicates_total": 13912,
     "hold_total": 75,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-12-02",
-    "posts_total": 138,
-    "rejected_total": 2845
+    "posts_total": 139,
+    "rejected_total": 2859
   },
-  "last_fetch_utc": "2026-12-01T22:01:03Z",
-  "last_publish_utc": "2026-12-01T16:49:07Z",
+  "last_fetch_utc": "2026-12-01T23:20:56Z",
+  "last_publish_utc": "2026-12-01T23:20:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -153,7 +153,8 @@
     "7711f0c84fce7a23475194a117ab6f05f37bd5ff59ff03bf7750e13707e49b93": 143,
     "b782ae181a21f72ee1791d70ae8d6a8395cc6ab86bd3a3397adf616acfc8527a": 144,
     "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382": 145,
-    "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": 146
+    "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": 146,
+    "5fd78daa8f2afddb49a14eb2ccf3edf817d66b17b4871cf776fe19f43d2b70fa": 147
   },
   "posted_message_ids": [
     6,
@@ -293,25 +294,11 @@
     143,
     144,
     145,
-    146
+    146,
+    147
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "witch on the holy night anime film announces sequel",
-      "words": [
-        "anime",
-        "announces",
-        "film",
-        "holy",
-        "night",
-        "on",
-        "sequel",
-        "the",
-        "witch"
-      ],
-      "posted_utc": "2026-11-24T23:33:03Z"
-    },
     {
       "title_norm": "disney twisted-wonderland the animation season 2: episode of savanaclaw reveals new pv and theme songs",
       "words": [
@@ -1656,6 +1643,23 @@
         "no"
       ],
       "posted_utc": "2026-12-01T16:49:07Z"
+    },
+    {
+      "title_norm": "crunchyroll anime nights to screen 5 upcoming anime titles on december 14",
+      "words": [
+        "14",
+        "5",
+        "anime",
+        "crunchyroll",
+        "december",
+        "nights",
+        "on",
+        "screen",
+        "titles",
+        "to",
+        "upcoming"
+      ],
+      "posted_utc": "2026-12-01T23:20:58Z"
     }
   ],
   "seen_at": {
@@ -2032,7 +2036,8 @@
     "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382": "2026-12-01T15:58:54Z",
     "767320ef09a3633dc2775eed6dc59465724724d7b24c97007bd495260aadfc4e": "2026-12-01T16:49:00Z",
     "2fdfc74e35b46a6121a916276797d64e6d36f87715895d551eaf6a96edc38e9e": "2026-12-01T16:49:00Z",
-    "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": "2026-12-01T16:49:00Z"
+    "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": "2026-12-01T16:49:00Z",
+    "5fd78daa8f2afddb49a14eb2ccf3edf817d66b17b4871cf776fe19f43d2b70fa": "2026-12-01T23:20:55Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2175,6 +2180,7 @@
     "5ee8c06f1bbc2c9ee2d1965becd22e5fb1e93c123c707201cfcf72c2fcd700dc",
     "5f4a7f60fd8d4431d720ec69cf7d750401dbf15570dc256cbf3a5e5a842aa05e",
     "5fc86a4782b348d71ecf4fb8fb59d1087dc5e719c61db1d957803abe0d860e91",
+    "5fd78daa8f2afddb49a14eb2ccf3edf817d66b17b4871cf776fe19f43d2b70fa",
     "5ff942783e2f472acd9302d9e005dcd7018c4676dece5e7fe44c57e7b9fcd7bf",
     "60c4a38382f3d0e6eeac819c865cc1c7960cb0dc9544f0eefda9454a21e799a4",
     "612aad7fa463ef2c15647c548aa504bc86d10dec992249705ebaebc4dcf5186d",
@@ -2651,7 +2657,8 @@
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
       "2026-12-01T15:59:01Z",
-      "2026-12-01T16:49:07Z"
+      "2026-12-01T16:49:07Z",
+      "2026-12-01T23:20:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2791,7 +2798,8 @@
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
       "2026-12-01T15:59:01Z",
-      "2026-12-01T16:49:07Z"
+      "2026-12-01T16:49:07Z",
+      "2026-12-01T23:20:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2931,7 +2939,8 @@
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
       "2026-12-01T15:59:01Z",
-      "2026-12-01T16:49:07Z"
+      "2026-12-01T16:49:07Z",
+      "2026-12-01T23:20:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3071,7 +3080,8 @@
       "2026-12-01T13:02:26Z",
       "2026-12-01T13:17:55Z",
       "2026-12-01T15:59:01Z",
-      "2026-12-01T16:49:07Z"
+      "2026-12-01T16:49:07Z",
+      "2026-12-01T23:20:58Z"
     ]
   },
   "version": 2
