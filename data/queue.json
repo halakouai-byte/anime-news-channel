@@ -8310,6 +8310,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,event_consistency,why_specific",
       "created_utc": "2026-12-01T12:10:21Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51805",
+      "hash": "2bd4d6f1ac2a67e689730bb7bea90c4d48656c5072c11d4d396cf8bd2b307360",
+      "story_key": null,
+      "title": "Inu x Boku Secret Service TV Anime Releases Special 15th Anniversary Video",
+      "link": "https://animetv-jp.net/inu-x-boku-secret-service-tv-anime-releases-special-15th-anniversary-video",
+      "summary": "The TV anime Inu x Boku Secret Service has released a special video celebrating its 15th anniversary. The video features memorable scenes from the series. The anniversary project was launched on November 18, 2026. As previously announced, the anime will also receive a TV rebroadcast in Japan starting January 8, 2027. 15th Anniversary PV: 15th […] L’article Inu x Boku Secret Service TV Anime Releases Special 15th Anniversary Video est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-01T12:16:31+00:00",
+      "category": "فصل جدید",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-01T12:18:55Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
