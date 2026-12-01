@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 11639,
-    "hold_total": 62,
-    "posts_today": 1,
+    "duplicates_total": 11685,
+    "hold_total": 63,
+    "posts_today": 2,
     "posts_today_date": "2026-12-01",
-    "posts_total": 124,
-    "rejected_total": 2491
+    "posts_total": 125,
+    "rejected_total": 2497
   },
-  "last_fetch_utc": "2026-12-01T01:17:05Z",
-  "last_publish_utc": "2026-11-30T23:50:58Z",
+  "last_fetch_utc": "2026-12-01T03:19:55Z",
+  "last_publish_utc": "2026-12-01T03:19:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -139,7 +139,8 @@
     "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37": 129,
     "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5": 130,
     "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb": 131,
-    "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": 132
+    "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": 132,
+    "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": 133
   },
   "posted_message_ids": [
     6,
@@ -265,39 +266,11 @@
     129,
     130,
     131,
-    132
+    132,
+    133
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "deadline: live-action naruto film in talks to cast hiroyuki sanada as sarutobi",
-      "words": [
-        "as",
-        "cast",
-        "deadline:",
-        "film",
-        "hiroyuki",
-        "in",
-        "live-action",
-        "naruto",
-        "sanada",
-        "sarutobi",
-        "talks",
-        "to"
-      ],
-      "posted_utc": "2026-11-24T02:23:58Z"
-    },
-    {
-      "title_norm": "manga creator tsukasa sei dies",
-      "words": [
-        "creator",
-        "dies",
-        "manga",
-        "sei",
-        "tsukasa"
-      ],
-      "posted_utc": "2026-11-24T02:38:59Z"
-    },
     {
       "title_norm": "jimoto no ijimekko-tachi ni shikaeshi shiyou to shitara, betsu no tatakai ga hajimatta tv anime reveals first trailer",
       "words": [
@@ -1494,6 +1467,22 @@
         "tv"
       ],
       "posted_utc": "2026-11-30T23:50:58Z"
+    },
+    {
+      "title_norm": "live-action mashle: magic and muscles film's teaser unveils more cast",
+      "words": [
+        "and",
+        "cast",
+        "film's",
+        "live-action",
+        "magic",
+        "mashle:",
+        "more",
+        "muscles",
+        "teaser",
+        "unveils"
+      ],
+      "posted_utc": "2026-12-01T03:19:58Z"
     }
   ],
   "seen_at": {
@@ -1825,7 +1814,10 @@
     "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944": "2026-11-30T18:02:57Z",
     "392e615670a9bd62e440c6ef33c9c88915c7fbb3eb9e589b7a3a16edf8863dd7": "2026-11-30T20:01:02Z",
     "c18890baaa35a1ecacd833654b8b94dec7f0d61371f3634927ab50214c402dbe": "2026-11-30T23:43:04Z",
-    "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": "2026-11-30T23:50:55Z"
+    "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168": "2026-11-30T23:50:55Z",
+    "347f0359d5751939684d96a974d13fff3a89e87d625c330513b6aebfb67d8e61": "2026-12-01T03:19:54Z",
+    "213d8f758e52c1057421ae39c23d98dbf41bf4c24eb5db6afab5cd488527e148": "2026-12-01T03:19:54Z",
+    "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6": "2026-12-01T03:19:54Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -1866,6 +1858,7 @@
     "200c2c17a8776db4a2dcb4b3d151d76c7f8b494db2c1aa5c2d4482adf9eea43b",
     "2031295bbc22635f956d4dc62539ab3d47b1755c19a2b0332760ccbc60a43e87",
     "211eae7acdc4d7a5b5c6e3fd7064a86f48ce106ac074a288d1be7896b902f562",
+    "213d8f758e52c1057421ae39c23d98dbf41bf4c24eb5db6afab5cd488527e148",
     "21bd60f8469f5b7dfbbb64c68163e447281766a7a0d52faf3ad5d83dc38b1838",
     "22736f269cfdc67d0968d252d5951fef2059450eda350a1029858155e640a6d4",
     "22d5a32e9ac8945cbe1434c677990401e5111386ac73b64cde4a71d1068ee8e4",
@@ -1896,6 +1889,7 @@
     "3296e665e30c2de205e06ed36e12864d933b8e9842be706c90e12374e12bae1b",
     "32d4e7117c68898cdd37430110bfc37d9caf4c58187f1bce3ede821bac0a8316",
     "33f35bb813ad8de3b0b252e9678f6b3a634f18bde20da2d99cea9efa956d4084",
+    "347f0359d5751939684d96a974d13fff3a89e87d625c330513b6aebfb67d8e61",
     "356a0d9f5b6564c258202890b0143484d47b4db522398012c7b84f5a9078adcf",
     "3763b9ef5b9a638e3256ffd95f043464f351535224cb446db9dcda3228903d3a",
     "387601de815769e621da98b8be095068e42788bc2ca64537ca33db62015f2cc3",
@@ -1981,6 +1975,7 @@
     "70a839e86a4b1ecbd46e3f196196416b13e35f40674b75fb55d4e9b0cdbc81ff",
     "73402b95b5bff20c61a9b482b5db40ff0956fe157f557d6c2f313df63d4f1eca",
     "74659478413536660f2e962241ec16cdb058710f3fd8e0b32cd28190e2ba0c9d",
+    "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6",
     "7668898df350a382ed72d0086998e3885d67379deb2695a2200bfc3515f10cc6",
     "7750e7a1930cd6063397a1c87921284679ab04dc816ea567c52b04b7250b6e69",
     "77a8b8f2e796231cf152b3b247bfcda22783916dbd1e3c5ccf2c72e5f871a9bb",
@@ -2373,7 +2368,8 @@
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
-      "2026-11-30T23:50:58Z"
+      "2026-11-30T23:50:58Z",
+      "2026-12-01T03:19:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2499,7 +2495,8 @@
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
-      "2026-11-30T23:50:58Z"
+      "2026-11-30T23:50:58Z",
+      "2026-12-01T03:19:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2625,7 +2622,8 @@
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
-      "2026-11-30T23:50:58Z"
+      "2026-11-30T23:50:58Z",
+      "2026-12-01T03:19:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2751,7 +2749,8 @@
       "2026-11-30T13:51:02Z",
       "2026-11-30T16:48:59Z",
       "2026-11-30T17:21:55Z",
-      "2026-11-30T23:50:58Z"
+      "2026-11-30T23:50:58Z",
+      "2026-12-01T03:19:58Z"
     ]
   },
   "version": 2
