@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 13011,
+    "duplicates_total": 13112,
     "hold_total": 73,
-    "posts_today": 10,
+    "posts_today": 12,
     "posts_today_date": "2026-12-01",
-    "posts_total": 133,
-    "rejected_total": 2693
+    "posts_total": 135,
+    "rejected_total": 2707
   },
-  "last_fetch_utc": "2026-12-01T12:41:00Z",
-  "last_publish_utc": "2026-12-01T11:54:56Z",
+  "last_fetch_utc": "2026-12-01T13:02:23Z",
+  "last_publish_utc": "2026-12-01T13:02:26Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -148,7 +148,9 @@
     "f6152e8eb7837e064138d335f5556342d0b1b8a73ddc64fe67383b5065a753d3": 138,
     "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39": 139,
     "f0edb827022bef26f212c4fcbb4cad0442cdad022a32733a839fa82083832c91": 140,
-    "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0": 141
+    "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0": 141,
+    "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887": 142,
+    "7711f0c84fce7a23475194a117ab6f05f37bd5ff59ff03bf7750e13707e49b93": 143
   },
   "posted_message_ids": [
     6,
@@ -283,7 +285,9 @@
     138,
     139,
     140,
-    141
+    141,
+    142,
+    143
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1565,6 +1569,46 @@
         "“stories”"
       ],
       "posted_utc": "2026-12-01T11:54:56Z"
+    },
+    {
+      "title_norm": "ichi yamura’s koe ga dasenai shojo wa “kanojo ga yasashisugiru” to omotte iru manga gets tv anime adaptation",
+      "words": [
+        "adaptation",
+        "anime",
+        "dasenai",
+        "ga",
+        "gets",
+        "ichi",
+        "iru",
+        "koe",
+        "manga",
+        "omotte",
+        "shojo",
+        "to",
+        "tv",
+        "wa",
+        "yamura’s",
+        "yasashisugiru”",
+        "“kanojo"
+      ],
+      "posted_utc": "2026-12-01T12:46:55Z"
+    },
+    {
+      "title_norm": "mashle: magic and muscles season 3 releases domina blowelive character trailer",
+      "words": [
+        "3",
+        "and",
+        "blowelive",
+        "character",
+        "domina",
+        "magic",
+        "mashle:",
+        "muscles",
+        "releases",
+        "season",
+        "trailer"
+      ],
+      "posted_utc": "2026-12-01T13:02:26Z"
     }
   ],
   "seen_at": {
@@ -1931,7 +1975,10 @@
     "2bd4d6f1ac2a67e689730bb7bea90c4d48656c5072c11d4d396cf8bd2b307360": "2026-12-01T12:18:55Z",
     "493e5592d215ac502582597cf5959e5b8b6670a868126f461d22f23cae161c42": "2026-12-01T12:21:54Z",
     "e9c18ffacbbe6d1ea7df3e987fb2247f2e6f60b0b9de0e502dd57d60499d6f8f": "2026-12-01T12:24:56Z",
-    "5a529042a3a3aad529d5157135805871b3c0d303a183e94ba6cc528686424f90": "2026-12-01T12:41:00Z"
+    "5a529042a3a3aad529d5157135805871b3c0d303a183e94ba6cc528686424f90": "2026-12-01T12:41:00Z",
+    "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887": "2026-12-01T12:46:53Z",
+    "7711f0c84fce7a23475194a117ab6f05f37bd5ff59ff03bf7750e13707e49b93": "2026-12-01T13:02:23Z",
+    "d1882a3c10687ea6fd30c181ad37ce017c8b10e6af5c5527514f71f066c67c66": "2026-12-01T13:02:23Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2102,6 +2149,7 @@
     "74659478413536660f2e962241ec16cdb058710f3fd8e0b32cd28190e2ba0c9d",
     "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6",
     "7668898df350a382ed72d0086998e3885d67379deb2695a2200bfc3515f10cc6",
+    "7711f0c84fce7a23475194a117ab6f05f37bd5ff59ff03bf7750e13707e49b93",
     "7750e7a1930cd6063397a1c87921284679ab04dc816ea567c52b04b7250b6e69",
     "77a8b8f2e796231cf152b3b247bfcda22783916dbd1e3c5ccf2c72e5f871a9bb",
     "785c2cfb882ec84990f9cf152c02d2a0bf9bb7fdbd696002041ff17003708a23",
@@ -2223,12 +2271,14 @@
     "cdcba4330038d599a4e729ed47d6eeeb270e55965d89ec0b1fad66d3310a98f5",
     "ce06741fa8eb7decadb84054e943955afbbedf80f2ae1bb34daf6fa1f34e5acc",
     "ce1c890641c95f6dac534cb17e95236e8a8e08a630da793f96c4e5fea4b5e9b9",
+    "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887",
     "cec56704dbf9033b4ebbc882a2cf6c6dfa7d697e7eae20f95a3b653fdc1811db",
     "cf14563117ebe2af48206988149ae2f29c818f495e4352b32f31ec74524472a9",
     "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9",
     "cf62bd184c7f1dde07959a2341254e8751711e4b00ae94ab5e293dbd57350b35",
     "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc",
     "d0f7ef66a57b80c358ba89e2a933111b187d04cd88ccf16b12ddcbfafa222900",
+    "d1882a3c10687ea6fd30c181ad37ce017c8b10e6af5c5527514f71f066c67c66",
     "d1f97386545b57ce3d07a18c58297b0f9d9d5fcd2a3f731efe11661763fb03df",
     "d232aeb252ea89472166c208f66d6be358f331d8ee8c54154da138f889e93d8a",
     "d2a0f66041f46ba7135b79ac18a11ac2f7412a3800428a08e589b94ea6498472",
@@ -2535,7 +2585,9 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z",
+      "2026-12-01T13:02:26Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2670,7 +2722,9 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z",
+      "2026-12-01T13:02:26Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2805,7 +2859,9 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z",
+      "2026-12-01T13:02:26Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -2940,7 +2996,9 @@
       "2026-12-01T10:22:20Z",
       "2026-12-01T10:37:22Z",
       "2026-12-01T10:52:50Z",
-      "2026-12-01T11:54:56Z"
+      "2026-12-01T11:54:56Z",
+      "2026-12-01T12:46:55Z",
+      "2026-12-01T13:02:26Z"
     ]
   },
   "version": 2
