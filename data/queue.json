@@ -8153,6 +8153,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-01T11:10:57Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51754",
+      "hash": "ed7de51314dfe6e666fd0687b1fdfeb5bc8bced2ff0c85165878b7915637042f",
+      "story_key": null,
+      "title": "Super Psychic Policeman Chojo TV Anime Releases Super Sentai-Inspired Chinranger Lyric Video",
+      "link": "https://animetv-jp.net/super-psychic-policeman-chojo-tv-anime-releases-super-sentai-inspired-chinranger-lyric-video",
+      "summary": "The TV anime Super Psychic Policeman Chojo has released a new lyric video for “Chinjuku Sentai Chinranger” on Good Smile Company’s official YouTube channel. The song is performed by moldio and was written, composed, and arranged by Atsuhito Sato. “Chinjuku Sentai Chinranger” is the theme song of a hero team featured in Episode 7 of […] L’article Super Psychic Policeman Chojo TV Anime Releases Super Sentai-Inspired Chinranger Lyric Video est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-01T11:23:40+00:00",
+      "category": "فصل جدید",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-01T11:24:52Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
