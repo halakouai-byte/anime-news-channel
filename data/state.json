@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 14185,
-    "hold_total": 77,
+    "duplicates_total": 14240,
+    "hold_total": 79,
     "posts_today": 3,
     "posts_today_date": "2026-12-02",
     "posts_total": 141,
-    "rejected_total": 2929
+    "rejected_total": 2943
   },
-  "last_fetch_utc": "2026-12-02T04:02:55Z",
+  "last_fetch_utc": "2026-12-02T04:30:54Z",
   "last_publish_utc": "2026-12-02T01:05:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -303,25 +303,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'haru to gen ~70-sai, hajimete kosodate~' anime's teaser reveals more cast, ending song",
-      "words": [
-        "'haru",
-        "anime's",
-        "cast,",
-        "ending",
-        "gen",
-        "hajimete",
-        "kosodate~'",
-        "more",
-        "reveals",
-        "song",
-        "teaser",
-        "to",
-        "~70-sai,"
-      ],
-      "posted_utc": "2026-11-25T04:26:01Z"
-    },
     {
       "title_norm": "historie anime's video unveils more cast & staff, theme songs, january 8 debut",
       "words": [
@@ -2008,7 +1989,10 @@
     "156348982ae9f94fd8717e2f78b886382fd4cec3afda1ab466962064d87137d3": "2026-12-02T01:05:56Z",
     "92bc66d40728b7c59afcecdea9b826e3749123ebfba6af31d036f6e8b564c722": "2026-12-02T01:05:56Z",
     "1cef25c5986cf8f02dc078fdaf7b860d91fe997564373eb52ece3c8e7e052101": "2026-12-02T02:04:52Z",
-    "797a4f40ddbb652aa7a8b171afeb4e0f9c8582a57775e4c44d4bf0d98760de9c": "2026-12-02T02:04:53Z"
+    "797a4f40ddbb652aa7a8b171afeb4e0f9c8582a57775e4c44d4bf0d98760de9c": "2026-12-02T02:04:53Z",
+    "3577035393b31f439f2e5405df170e4fe2bbb13e5a435a7d6daaf5a506592a47": "2026-12-02T04:30:53Z",
+    "514f077d9540c321a2f71fa285541d7270bbeff6615c193595cd86465d43bd6e": "2026-12-02T04:30:53Z",
+    "d13aa150a8dab5d3af1bbdee095a76dbc61f13d5bf0c5e49b633dd21247baffb": "2026-12-02T04:30:53Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2089,6 +2073,7 @@
     "33f35bb813ad8de3b0b252e9678f6b3a634f18bde20da2d99cea9efa956d4084",
     "347f0359d5751939684d96a974d13fff3a89e87d625c330513b6aebfb67d8e61",
     "356a0d9f5b6564c258202890b0143484d47b4db522398012c7b84f5a9078adcf",
+    "3577035393b31f439f2e5405df170e4fe2bbb13e5a435a7d6daaf5a506592a47",
     "3763b9ef5b9a638e3256ffd95f043464f351535224cb446db9dcda3228903d3a",
     "387601de815769e621da98b8be095068e42788bc2ca64537ca33db62015f2cc3",
     "38a772593ddcd6bd8bce301251a99d9c5cd9948a0ed42cd006122ef15f6947d7",
@@ -2131,6 +2116,7 @@
     "4c160152e3afd3af03f633476f37f84936ab29a5bc8e76b5574fb6bd6f734fb8",
     "4dc2b8a24b9562d3db57a40438e09f16d007dd20f5820288f5c52c277b1a511f",
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
+    "514f077d9540c321a2f71fa285541d7270bbeff6615c193595cd86465d43bd6e",
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168",
     "51d52b2725860f6c35b269f31c97ccc4ef9a8ee75bb20c0531333f93ae3dddc0",
     "522b1723ba494b53ab9b27a9367db48149e97acb48fd25ecfaf1a383e72ca29d",
@@ -2321,6 +2307,7 @@
     "cf62bd184c7f1dde07959a2341254e8751711e4b00ae94ab5e293dbd57350b35",
     "d04807f4fb8e20c86b75c165f31e816926997b69effc022f8017d1f220fa43dc",
     "d0f7ef66a57b80c358ba89e2a933111b187d04cd88ccf16b12ddcbfafa222900",
+    "d13aa150a8dab5d3af1bbdee095a76dbc61f13d5bf0c5e49b633dd21247baffb",
     "d1882a3c10687ea6fd30c181ad37ce017c8b10e6af5c5527514f71f066c67c66",
     "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6",
     "d1f97386545b57ce3d07a18c58297b0f9d9d5fcd2a3f731efe11661763fb03df",
