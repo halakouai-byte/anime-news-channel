@@ -7379,7 +7379,7 @@
       "franchise_en": null,
       "priority_score": 60,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-11-30T15:20:54Z"
     },
@@ -9323,6 +9323,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-02T15:02:56Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51868",
+      "hash": "6dcacaafdc2fe2399d8d02fa77e1f66f54633aba28af190b23d6d47ef98b010a",
+      "story_key": null,
+      "title": "Yura Yura Queen Anime Reveals First Teaser Trailer, Visual and April 2027 Premiere",
+      "link": "https://animetv-jp.net/yura-yura-queen-anime-reveals-first-teaser-trailer-visual-and-april-2027-premiere",
+      "summary": "The upcoming TV anime Yura Yura Queen has revealed its first teaser trailer, key visual, and main cast. The anime is scheduled to premiere in April 2027 in Japan. Teaser Trailer: Key Visual: CAST:Riko Akechi as Kyuko KonnoKatsumi Fukuhara as Haruto Mizushima STAFF:Director: Kenta Onishi (Guild Artisanworks)Series Composition & Script: Shogo YasukawaCharacter Design: Reina YamauchiMusic: […] L’article Yura Yura Queen Anime Reveals First Teaser Trailer, Visual and April 2027 Premiere est apparu en",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-02T15:23:44+00:00",
+      "category": "تریلر",
+      "category_score": 8,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-02T15:25:16Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
