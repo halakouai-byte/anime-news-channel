@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 15594,
-    "hold_total": 83,
-    "posts_today": 11,
+    "duplicates_total": 15716,
+    "hold_total": 84,
+    "posts_today": 12,
     "posts_today_date": "2026-12-02",
-    "posts_total": 149,
-    "rejected_total": 3271
+    "posts_total": 150,
+    "rejected_total": 3300
   },
-  "last_fetch_utc": "2026-12-02T15:31:00Z",
-  "last_publish_utc": "2026-12-02T15:31:02Z",
+  "last_fetch_utc": "2026-12-02T16:01:57Z",
+  "last_publish_utc": "2026-12-02T15:46:30Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -164,7 +164,8 @@
     "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": 154,
     "26cdfd52416067cb5c8ad6f46dabec13ca3f7a83187781c25db17b1945f50287": 155,
     "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc": 156,
-    "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": 157
+    "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": 157,
+    "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d": 158
   },
   "posted_message_ids": [
     6,
@@ -315,7 +316,8 @@
     154,
     155,
     156,
-    157
+    157,
+    158
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1611,6 +1613,30 @@
         "staff"
       ],
       "posted_utc": "2026-12-02T15:31:02Z"
+    },
+    {
+      "title_norm": "the one piece remake anime reveals new trailer, key visual, and cast ahead of february 4, 2027 premiere",
+      "words": [
+        "2027",
+        "4,",
+        "ahead",
+        "and",
+        "anime",
+        "cast",
+        "february",
+        "key",
+        "new",
+        "of",
+        "one",
+        "piece",
+        "premiere",
+        "remake",
+        "reveals",
+        "the",
+        "trailer,",
+        "visual,"
+      ],
+      "posted_utc": "2026-12-02T15:46:30Z"
     }
   ],
   "seen_at": {
@@ -2019,7 +2045,9 @@
     "dcd348950cc89579323d5b492ea848e872e765db062b73c255dff3fb39febaff": "2026-12-02T15:02:55Z",
     "23cc23ba266b2dfc10fc7acb4a5712558408f06e3c8e974b1716e9622e8cb06e": "2026-12-02T15:02:56Z",
     "6dcacaafdc2fe2399d8d02fa77e1f66f54633aba28af190b23d6d47ef98b010a": "2026-12-02T15:25:16Z",
-    "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": "2026-12-02T15:30:59Z"
+    "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": "2026-12-02T15:30:59Z",
+    "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d": "2026-12-02T15:46:27Z",
+    "fb846f034f2109256d544de002c9255f27960a0b35551516751d7728b74b5106": "2026-12-02T16:01:57Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2104,6 +2132,7 @@
     "347f0359d5751939684d96a974d13fff3a89e87d625c330513b6aebfb67d8e61",
     "356a0d9f5b6564c258202890b0143484d47b4db522398012c7b84f5a9078adcf",
     "3577035393b31f439f2e5405df170e4fe2bbb13e5a435a7d6daaf5a506592a47",
+    "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d",
     "3763b9ef5b9a638e3256ffd95f043464f351535224cb446db9dcda3228903d3a",
     "387601de815769e621da98b8be095068e42788bc2ca64537ca33db62015f2cc3",
     "38a772593ddcd6bd8bce301251a99d9c5cd9948a0ed42cd006122ef15f6947d7",
@@ -2422,6 +2451,7 @@
     "fb0a31e76fe9ae902153b92d07f0c50fcae98896bb063cae97bfc8211fc9ec70",
     "fb35b4917d2203143fb1c2a72e768db900d5f31bd9e319ca7b278fb5977cb6dc",
     "fb6a8153e8c338e1126f23890ce59bbb1c3354d868eff15549c4b742e657e3c3",
+    "fb846f034f2109256d544de002c9255f27960a0b35551516751d7728b74b5106",
     "fc603049f06795e18f39862edfbcda751e05d9f3adaaafd41c1894c71a45753b",
     "fccf594defd5a35a203333c61381a9b6f8582df3c66eed775e604f10103c7b61",
     "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97",
@@ -2541,6 +2571,10 @@
     "spice wolf|trailer|10394": {
       "message_id": 155,
       "posted_utc": "2026-12-02T14:41:00Z"
+    },
+    "one piece|trailer|10394": {
+      "message_id": 158,
+      "posted_utc": "2026-12-02T15:46:30Z"
     }
   },
   "template_usage_7d": {
@@ -2693,7 +2727,8 @@
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
-      "2026-12-02T15:31:02Z"
+      "2026-12-02T15:31:02Z",
+      "2026-12-02T15:46:30Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2844,7 +2879,8 @@
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
-      "2026-12-02T15:31:02Z"
+      "2026-12-02T15:31:02Z",
+      "2026-12-02T15:46:30Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2995,7 +3031,8 @@
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
-      "2026-12-02T15:31:02Z"
+      "2026-12-02T15:31:02Z",
+      "2026-12-02T15:46:30Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3146,7 +3183,8 @@
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
-      "2026-12-02T15:31:02Z"
+      "2026-12-02T15:31:02Z",
+      "2026-12-02T15:46:30Z"
     ]
   },
   "version": 2
