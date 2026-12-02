@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 15303,
-    "hold_total": 79,
-    "posts_today": 8,
+    "duplicates_total": 15358,
+    "hold_total": 80,
+    "posts_today": 10,
     "posts_today_date": "2026-12-02",
-    "posts_total": 146,
-    "rejected_total": 3197
+    "posts_total": 148,
+    "rejected_total": 3211
   },
-  "last_fetch_utc": "2026-12-02T14:06:01Z",
-  "last_publish_utc": "2026-12-02T10:40:58Z",
+  "last_fetch_utc": "2026-12-02T14:40:58Z",
+  "last_publish_utc": "2026-12-02T14:56:01Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -161,7 +161,9 @@
     "aaa671dedaec6fbeaa3d071488f182a69b4f678ef4e8b50278beca6f8efe7dc3": 151,
     "a3ba11d556a7d0f4f4cc6a58dae3b296f7a219a258c4b9cbbb900e5a0b9a4648": 152,
     "c1345af2f2aa0540b94142a36414cb11fed3a23467f739268dff474f72e69429": 153,
-    "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": 154
+    "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": 154,
+    "26cdfd52416067cb5c8ad6f46dabec13ca3f7a83187781c25db17b1945f50287": 155,
+    "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc": 156
   },
   "posted_message_ids": [
     6,
@@ -309,7 +311,9 @@
     151,
     152,
     153,
-    154
+    154,
+    155,
+    156
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1559,6 +1563,41 @@
         "wolf"
       ],
       "posted_utc": "2026-12-02T10:40:58Z"
+    },
+    {
+      "title_norm": "spice and wolf season 2 reveals new trailer featuring theme songs",
+      "words": [
+        "2",
+        "and",
+        "featuring",
+        "new",
+        "reveals",
+        "season",
+        "songs",
+        "spice",
+        "theme",
+        "trailer",
+        "wolf"
+      ],
+      "posted_utc": "2026-12-02T14:41:00Z"
+    },
+    {
+      "title_norm": "manga 'kuru hi mo neko me~waku' gets tv anime in spring 2027",
+      "words": [
+        "'kuru",
+        "2027",
+        "anime",
+        "gets",
+        "hi",
+        "in",
+        "manga",
+        "me~waku'",
+        "mo",
+        "neko",
+        "spring",
+        "tv"
+      ],
+      "posted_utc": "2026-12-02T14:56:01Z"
     }
   ],
   "seen_at": {
@@ -1957,7 +1996,10 @@
     "3cb04791115a2ada1eb30864e2b09f839141d06334fea9ca616add8328746969": "2026-12-02T10:07:52Z",
     "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": "2026-12-02T10:40:56Z",
     "402c8290dbd512d3d94ab2d193e9f47f384d0941ffb57c3d17cf323d07b80040": "2026-12-02T11:08:55Z",
-    "ca2bdd6c3f06083a4c7744eaf8026169853d7d4c9b6f911219b67ebfb7e1fd83": "2026-12-02T14:01:01Z"
+    "ca2bdd6c3f06083a4c7744eaf8026169853d7d4c9b6f911219b67ebfb7e1fd83": "2026-12-02T14:01:01Z",
+    "504f7ca1bf1f183ecc46607dbf9378f66a0e955b9fc0b43f245a9c65e8d374bc": "2026-12-02T14:40:57Z",
+    "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc": "2026-12-02T14:40:57Z",
+    "26cdfd52416067cb5c8ad6f46dabec13ca3f7a83187781c25db17b1945f50287": "2026-12-02T14:40:57Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2009,6 +2051,7 @@
     "22d5a32e9ac8945cbe1434c677990401e5111386ac73b64cde4a71d1068ee8e4",
     "252a32a4f67ea2ffcb309881842041da848cee606aa23291bbbfc2d516b44443",
     "26464c75f88c40d81a4105732ec2ecb283e1e62f2ad5b9982e6854ed03a5f448",
+    "26cdfd52416067cb5c8ad6f46dabec13ca3f7a83187781c25db17b1945f50287",
     "273ad646060e5ea48d24a77d0c0dfa9aacfb4e02d97942d266a3698646c2630c",
     "28939b15ff18f6eaac54f92651af58a2ca94929213d352b7ad98ce2ee1544245",
     "28f1fb579e929b7bfe5511b691338256a530c7fdd95c2ecda31e7ace5f626c23",
@@ -2083,6 +2126,7 @@
     "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692",
     "4c160152e3afd3af03f633476f37f84936ab29a5bc8e76b5574fb6bd6f734fb8",
     "4dc2b8a24b9562d3db57a40438e09f16d007dd20f5820288f5c52c277b1a511f",
+    "504f7ca1bf1f183ecc46607dbf9378f66a0e955b9fc0b43f245a9c65e8d374bc",
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
     "514f077d9540c321a2f71fa285541d7270bbeff6615c193595cd86465d43bd6e",
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168",
@@ -2236,6 +2280,7 @@
     "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49",
     "b3e45d8866b4a7b8d0fd17afd441fea7b3dab917be580ec5fbae6fdd1132b633",
     "b5ccfc16623d9bdb35badfc7e6c3e3f24cf91d691bd0180f56eaeca5fdfa41a6",
+    "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc",
     "b76f0050a51a216862c7385d272e8a38a47ea22faea1ca7f07021b2299c3a4da",
     "b782ae181a21f72ee1791d70ae8d6a8395cc6ab86bd3a3397adf616acfc8527a",
     "b823dd97e4251230ee2f39ed6e7afb363b5ae6dd4221e3afcbb32a7310257c3f",
@@ -2465,6 +2510,10 @@
     "spice wolf|casting|10394": {
       "message_id": 154,
       "posted_utc": "2026-12-02T10:40:58Z"
+    },
+    "spice wolf|trailer|10394": {
+      "message_id": 155,
+      "posted_utc": "2026-12-02T14:41:00Z"
     }
   },
   "template_usage_7d": {
@@ -2614,7 +2663,9 @@
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
       "2026-12-02T09:40:58Z",
-      "2026-12-02T10:40:58Z"
+      "2026-12-02T10:40:58Z",
+      "2026-12-02T14:41:00Z",
+      "2026-12-02T14:56:01Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2762,7 +2813,9 @@
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
       "2026-12-02T09:40:58Z",
-      "2026-12-02T10:40:58Z"
+      "2026-12-02T10:40:58Z",
+      "2026-12-02T14:41:00Z",
+      "2026-12-02T14:56:01Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2910,7 +2963,9 @@
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
       "2026-12-02T09:40:58Z",
-      "2026-12-02T10:40:58Z"
+      "2026-12-02T10:40:58Z",
+      "2026-12-02T14:41:00Z",
+      "2026-12-02T14:56:01Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3058,7 +3113,9 @@
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
       "2026-12-02T09:40:58Z",
-      "2026-12-02T10:40:58Z"
+      "2026-12-02T10:40:58Z",
+      "2026-12-02T14:41:00Z",
+      "2026-12-02T14:56:01Z"
     ]
   },
   "version": 2

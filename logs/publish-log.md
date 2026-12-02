@@ -139,3 +139,5 @@
 - 2026-12-02T08:41:03Z UTC (11 آذر 1405، تهران): posted message_id=152 guid=https://myanimelist.net/news/75009740?_location=rss category=فصل جدید score=50 breaking=False latency_min=10.8
 - 2026-12-02T09:40:58Z UTC (11 آذر 1405، تهران): posted message_id=153 guid=https://myanimelist.net/news/75009932?_location=rss category=فصل جدید score=50 breaking=False latency_min=5.3
 - 2026-12-02T10:40:58Z UTC (11 آذر 1405، تهران): posted message_id=154 guid=https://myanimelist.net/news/75010071?_location=rss category=فصل جدید score=65 breaking=False latency_min=9.9
+- 2026-12-02T14:41:00Z UTC (11 آذر 1405، تهران): posted message_id=155 guid=https://animecorner.me/spice-and-wolf-season-2-reveals-new-trailer-featuring-theme-songs/ category=فصل جدید score=70 breaking=False latency_min=4.7
+- 2026-12-02T14:56:01Z UTC (11 آذر 1405، تهران): posted message_id=156 guid=https://myanimelist.net/news/75010641?_location=rss category=فصل جدید score=55 breaking=False latency_min=17.1
