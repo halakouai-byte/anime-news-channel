@@ -8931,6 +8931,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-02T07:16:52Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51850",
+      "hash": "75ee38074b0872060f0d46a414bac08d0ee99c348c5d1eb9541da5ef141976f1",
+      "story_key": null,
+      "title": "Neko Neko Sangokushi TV Anime Reveals First Visual, Trailer and Cast",
+      "link": "https://animetv-jp.net/neko-neko-sangokushi-tv-anime-reveals-first-visual-trailer-and-cast",
+      "summary": "Kenji Sonishi‘s manga Neko Neko Sangokushi is getting a TV anime adaptation, set to premiere in Japan on January 18, 2027. The first key visual, teaser trailer, main staff, and cast have been revealed. Teaser Trailer: Key Visual: CAST:Narration as Koichi YamaderaLiu Bei as Yuu KobayashiZhang Fei as Nichika OmoriGuan Yu as Mutsumi TamuraCao Cao […] L’article Neko Neko Sangokushi TV Anime Reveals First Visual, Trailer and Cast est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-02T07:32:37+00:00",
+      "category": "تریلر",
+      "category_score": 6,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-02T07:34:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
