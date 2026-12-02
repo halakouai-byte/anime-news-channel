@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 14946,
+    "duplicates_total": 15008,
     "hold_total": 79,
     "posts_today": 7,
     "posts_today_date": "2026-12-02",
     "posts_total": 145,
-    "rejected_total": 3113
+    "rejected_total": 3127
   },
-  "last_fetch_utc": "2026-12-02T10:07:53Z",
+  "last_fetch_utc": "2026-12-02T10:20:54Z",
   "last_publish_utc": "2026-12-02T09:40:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -311,24 +311,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "kindergarten wars anime's video reveals more staff, ado's opening song, april debut",
-      "words": [
-        "ado's",
-        "anime's",
-        "april",
-        "debut",
-        "kindergarten",
-        "more",
-        "opening",
-        "reveals",
-        "song,",
-        "staff,",
-        "video",
-        "wars"
-      ],
-      "posted_utc": "2026-11-25T10:09:07Z"
-    },
     {
       "title_norm": "manga '25-ji, akasaka de' gets tv anime in 2027",
       "words": [
