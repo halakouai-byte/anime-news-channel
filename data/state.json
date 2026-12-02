@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 14130,
+    "duplicates_total": 14185,
     "hold_total": 77,
     "posts_today": 3,
     "posts_today_date": "2026-12-02",
     "posts_total": 141,
-    "rejected_total": 2915
+    "rejected_total": 2929
   },
-  "last_fetch_utc": "2026-12-02T02:04:53Z",
+  "last_fetch_utc": "2026-12-02T04:02:55Z",
   "last_publish_utc": "2026-12-02T01:05:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -303,37 +303,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "frieren: beyond journey's end manga gets spinoff manga mini-series",
-      "words": [
-        "beyond",
-        "end",
-        "frieren:",
-        "gets",
-        "journey's",
-        "manga",
-        "mini-series",
-        "spinoff"
-      ],
-      "posted_utc": "2026-11-25T02:25:54Z"
-    },
-    {
-      "title_norm": "mitei hattori's smile! manga gets live-action series with global release plans",
-      "words": [
-        "gets",
-        "global",
-        "hattori's",
-        "live-action",
-        "manga",
-        "mitei",
-        "plans",
-        "release",
-        "series",
-        "smile!",
-        "with"
-      ],
-      "posted_utc": "2026-11-25T02:40:56Z"
-    },
     {
       "title_norm": "'haru to gen ~70-sai, hajimete kosodate~' anime's teaser reveals more cast, ending song",
       "words": [
