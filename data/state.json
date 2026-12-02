@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 15779,
+    "duplicates_total": 15842,
     "hold_total": 84,
-    "posts_today": 12,
+    "posts_today": 13,
     "posts_today_date": "2026-12-02",
-    "posts_total": 150,
-    "rejected_total": 3314
+    "posts_total": 151,
+    "rejected_total": 3328
   },
-  "last_fetch_utc": "2026-12-02T16:16:17Z",
-  "last_publish_utc": "2026-12-02T15:46:30Z",
+  "last_fetch_utc": "2026-12-02T16:37:18Z",
+  "last_publish_utc": "2026-12-02T16:37:21Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -165,7 +165,8 @@
     "26cdfd52416067cb5c8ad6f46dabec13ca3f7a83187781c25db17b1945f50287": 155,
     "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc": 156,
     "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": 157,
-    "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d": 158
+    "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d": 158,
+    "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573": 159
   },
   "posted_message_ids": [
     6,
@@ -317,7 +318,8 @@
     155,
     156,
     157,
-    158
+    158,
+    159
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1637,6 +1639,26 @@
         "visual,"
       ],
       "posted_utc": "2026-12-02T15:46:30Z"
+    },
+    {
+      "title_norm": "'class de 2-banme ni kawaii onnanoko to tomodachi ni natta' author begins new light novel",
+      "words": [
+        "'class",
+        "2-banme",
+        "author",
+        "begins",
+        "de",
+        "kawaii",
+        "light",
+        "natta'",
+        "new",
+        "ni",
+        "novel",
+        "onnanoko",
+        "to",
+        "tomodachi"
+      ],
+      "posted_utc": "2026-12-02T16:37:21Z"
     }
   ],
   "seen_at": {
@@ -2048,7 +2070,8 @@
     "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": "2026-12-02T15:30:59Z",
     "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d": "2026-12-02T15:46:27Z",
     "fb846f034f2109256d544de002c9255f27960a0b35551516751d7728b74b5106": "2026-12-02T16:01:57Z",
-    "044a27d3a67d871157a88df22c3a593c83819396fefa5786fa4648b998fae058": "2026-12-02T16:16:16Z"
+    "044a27d3a67d871157a88df22c3a593c83819396fefa5786fa4648b998fae058": "2026-12-02T16:16:16Z",
+    "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573": "2026-12-02T16:37:18Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2291,6 +2314,7 @@
     "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0",
     "934ed12bca57628f7c47883bc2e82a0aa4b9805a41c5895d3bf7c6fdd57dc2d4",
     "95dc0fb2edc494cb439733e9718000623bcaa829e7c8dbfe4d7cc3d53fe205eb",
+    "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573",
     "963c46d0bc78eb8b9a54c089151728cb53cb9d06dbfd9396d1e015b4fa5fd4dd",
     "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb",
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914",
@@ -2730,7 +2754,8 @@
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
-      "2026-12-02T15:46:30Z"
+      "2026-12-02T15:46:30Z",
+      "2026-12-02T16:37:21Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2882,7 +2907,8 @@
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
-      "2026-12-02T15:46:30Z"
+      "2026-12-02T15:46:30Z",
+      "2026-12-02T16:37:21Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3034,7 +3060,8 @@
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
-      "2026-12-02T15:46:30Z"
+      "2026-12-02T15:46:30Z",
+      "2026-12-02T16:37:21Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3186,7 +3213,8 @@
       "2026-12-02T14:41:00Z",
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
-      "2026-12-02T15:46:30Z"
+      "2026-12-02T15:46:30Z",
+      "2026-12-02T16:37:21Z"
     ]
   },
   "version": 2

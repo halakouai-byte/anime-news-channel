@@ -143,3 +143,4 @@
 - 2026-12-02T14:56:01Z UTC (11 آذر 1405، تهران): posted message_id=156 guid=https://myanimelist.net/news/75010641?_location=rss category=فصل جدید score=55 breaking=False latency_min=17.1
 - 2026-12-02T15:31:02Z UTC (11 آذر 1405، تهران): posted message_id=157 guid=https://myanimelist.net/news/75010774?_location=rss category=فصل جدید score=50 breaking=False latency_min=9.2
 - 2026-12-02T15:46:30Z UTC (11 آذر 1405، تهران): posted message_id=158 guid=https://animetv-jp.net/?p=51874 category=تریلر score=80 breaking=True latency_min=12.0
+- 2026-12-02T16:37:21Z UTC (11 آذر 1405، تهران): posted message_id=159 guid=https://myanimelist.net/news/75011005?_location=rss category=مانگا و اقتباس score=55 breaking=False latency_min=10.2
