@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 15008,
+    "duplicates_total": 15070,
     "hold_total": 79,
-    "posts_today": 7,
+    "posts_today": 8,
     "posts_today_date": "2026-12-02",
-    "posts_total": 145,
-    "rejected_total": 3127
+    "posts_total": 146,
+    "rejected_total": 3141
   },
-  "last_fetch_utc": "2026-12-02T10:20:54Z",
-  "last_publish_utc": "2026-12-02T09:40:58Z",
+  "last_fetch_utc": "2026-12-02T10:40:56Z",
+  "last_publish_utc": "2026-12-02T10:40:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -160,7 +160,8 @@
     "d47262355e1247e2b4aad2742ee98d342db2a62070ace61196feb185c1a9da54": 150,
     "aaa671dedaec6fbeaa3d071488f182a69b4f678ef4e8b50278beca6f8efe7dc3": 151,
     "a3ba11d556a7d0f4f4cc6a58dae3b296f7a219a258c4b9cbbb900e5a0b9a4648": 152,
-    "c1345af2f2aa0540b94142a36414cb11fed3a23467f739268dff474f72e69429": 153
+    "c1345af2f2aa0540b94142a36414cb11fed3a23467f739268dff474f72e69429": 153,
+    "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": 154
   },
   "posted_message_ids": [
     6,
@@ -307,25 +308,11 @@
     150,
     151,
     152,
-    153
+    153,
+    154
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "manga '25-ji, akasaka de' gets tv anime in 2027",
-      "words": [
-        "'25-ji,",
-        "2027",
-        "akasaka",
-        "anime",
-        "de'",
-        "gets",
-        "in",
-        "manga",
-        "tv"
-      ],
-      "posted_utc": "2026-11-25T10:54:58Z"
-    },
     {
       "title_norm": "'now that we draw' anime's new video unveils more cast, ending song artist, january 8 debut",
       "words": [
@@ -1603,6 +1590,29 @@
         "tensei"
       ],
       "posted_utc": "2026-12-02T09:40:58Z"
+    },
+    {
+      "title_norm": "'ookami to koushinryou: merchant meets the wise wolf 2nd season' reveals additional cast, theme songs, main promo",
+      "words": [
+        "'ookami",
+        "2nd",
+        "additional",
+        "cast,",
+        "koushinryou:",
+        "main",
+        "meets",
+        "merchant",
+        "promo",
+        "reveals",
+        "season'",
+        "songs,",
+        "the",
+        "theme",
+        "to",
+        "wise",
+        "wolf"
+      ],
+      "posted_utc": "2026-12-02T10:40:58Z"
     }
   ],
   "seen_at": {
@@ -1998,7 +2008,8 @@
     "2272ddc535385047ec781c1d77903c324618480554b96854c5bf2bd52e24cb42": "2026-12-02T08:22:19Z",
     "a3ba11d556a7d0f4f4cc6a58dae3b296f7a219a258c4b9cbbb900e5a0b9a4648": "2026-12-02T08:41:00Z",
     "c1345af2f2aa0540b94142a36414cb11fed3a23467f739268dff474f72e69429": "2026-12-02T09:40:54Z",
-    "3cb04791115a2ada1eb30864e2b09f839141d06334fea9ca616add8328746969": "2026-12-02T10:07:52Z"
+    "3cb04791115a2ada1eb30864e2b09f839141d06334fea9ca616add8328746969": "2026-12-02T10:07:52Z",
+    "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": "2026-12-02T10:40:56Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2391,6 +2402,7 @@
     "fb6a8153e8c338e1126f23890ce59bbb1c3354d868eff15549c4b742e657e3c3",
     "fc603049f06795e18f39862edfbcda751e05d9f3adaaafd41c1894c71a45753b",
     "fccf594defd5a35a203333c61381a9b6f8582df3c66eed775e604f10103c7b61",
+    "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97",
     "fe649f1ce93e3bba75e23d2fd08ade5b14c7c5b9f4323bee9df8fe2ebd51abc4",
     "ff11c0dabdaff6e7607dbecbe93c8b03c34937379144a5ae0a0609c8b29d86d9",
     "ffe1e37546026883c90487492592078b2fbb58b714d111dea8c3dc986a87b396"
@@ -2499,6 +2511,10 @@
     "beyond end frieren journey|announcement|10394": {
       "message_id": 148,
       "posted_utc": "2026-12-01T23:58:56Z"
+    },
+    "spice wolf|casting|10394": {
+      "message_id": 154,
+      "posted_utc": "2026-12-02T10:40:58Z"
     }
   },
   "template_usage_7d": {
@@ -2647,7 +2663,8 @@
       "2026-12-02T06:05:57Z",
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
-      "2026-12-02T09:40:58Z"
+      "2026-12-02T09:40:58Z",
+      "2026-12-02T10:40:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2794,7 +2811,8 @@
       "2026-12-02T06:05:57Z",
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
-      "2026-12-02T09:40:58Z"
+      "2026-12-02T09:40:58Z",
+      "2026-12-02T10:40:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2941,7 +2959,8 @@
       "2026-12-02T06:05:57Z",
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
-      "2026-12-02T09:40:58Z"
+      "2026-12-02T09:40:58Z",
+      "2026-12-02T10:40:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3088,7 +3107,8 @@
       "2026-12-02T06:05:57Z",
       "2026-12-02T08:06:52Z",
       "2026-12-02T08:41:03Z",
-      "2026-12-02T09:40:58Z"
+      "2026-12-02T09:40:58Z",
+      "2026-12-02T10:40:58Z"
     ]
   },
   "version": 2
