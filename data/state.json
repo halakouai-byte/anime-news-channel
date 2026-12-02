@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 15534,
+    "duplicates_total": 15594,
     "hold_total": 83,
-    "posts_today": 10,
+    "posts_today": 11,
     "posts_today_date": "2026-12-02",
-    "posts_total": 148,
-    "rejected_total": 3256
+    "posts_total": 149,
+    "rejected_total": 3271
   },
-  "last_fetch_utc": "2026-12-02T15:25:17Z",
-  "last_publish_utc": "2026-12-02T14:56:01Z",
+  "last_fetch_utc": "2026-12-02T15:31:00Z",
+  "last_publish_utc": "2026-12-02T15:31:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -163,7 +163,8 @@
     "c1345af2f2aa0540b94142a36414cb11fed3a23467f739268dff474f72e69429": 153,
     "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": 154,
     "26cdfd52416067cb5c8ad6f46dabec13ca3f7a83187781c25db17b1945f50287": 155,
-    "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc": 156
+    "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc": 156,
+    "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": 157
   },
   "posted_message_ids": [
     6,
@@ -313,7 +314,8 @@
     153,
     154,
     155,
-    156
+    156,
+    157
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1598,6 +1600,17 @@
         "tv"
       ],
       "posted_utc": "2026-12-02T14:56:01Z"
+    },
+    {
+      "title_norm": "'girl crush' announces main staff",
+      "words": [
+        "'girl",
+        "announces",
+        "crush'",
+        "main",
+        "staff"
+      ],
+      "posted_utc": "2026-12-02T15:31:02Z"
     }
   ],
   "seen_at": {
@@ -2005,7 +2018,8 @@
     "77974dc88bae48f19e26a1249acfb504297eae915e3b6dbcb7d309731fdf85b9": "2026-12-02T15:02:55Z",
     "dcd348950cc89579323d5b492ea848e872e765db062b73c255dff3fb39febaff": "2026-12-02T15:02:55Z",
     "23cc23ba266b2dfc10fc7acb4a5712558408f06e3c8e974b1716e9622e8cb06e": "2026-12-02T15:02:56Z",
-    "6dcacaafdc2fe2399d8d02fa77e1f66f54633aba28af190b23d6d47ef98b010a": "2026-12-02T15:25:16Z"
+    "6dcacaafdc2fe2399d8d02fa77e1f66f54633aba28af190b23d6d47ef98b010a": "2026-12-02T15:25:16Z",
+    "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": "2026-12-02T15:30:59Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2364,6 +2378,7 @@
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb",
     "e05099ec7b2ae0e05cf398bb3fb8a7f35faf353f9587ec1e0ef989205f0aa2f2",
     "e11893dc6d6b756c62edf33aef01594889157db6cf14f052d22e4e0f098478d6",
+    "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891",
     "e3eca932d891803920de35f7792480e085ecd94a9f51d99a169c393c7ec7f932",
     "e4716188e1605c52b387257f46a51de59d61991e17787db32799bedf68f66737",
     "e7c20573002cdd88ce1c59150a47e469eeb7f3861def66c580163b4c7cfdea9c",
@@ -2677,7 +2692,8 @@
       "2026-12-02T09:40:58Z",
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
-      "2026-12-02T14:56:01Z"
+      "2026-12-02T14:56:01Z",
+      "2026-12-02T15:31:02Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2827,7 +2843,8 @@
       "2026-12-02T09:40:58Z",
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
-      "2026-12-02T14:56:01Z"
+      "2026-12-02T14:56:01Z",
+      "2026-12-02T15:31:02Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2977,7 +2994,8 @@
       "2026-12-02T09:40:58Z",
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
-      "2026-12-02T14:56:01Z"
+      "2026-12-02T14:56:01Z",
+      "2026-12-02T15:31:02Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3127,7 +3145,8 @@
       "2026-12-02T09:40:58Z",
       "2026-12-02T10:40:58Z",
       "2026-12-02T14:41:00Z",
-      "2026-12-02T14:56:01Z"
+      "2026-12-02T14:56:01Z",
+      "2026-12-02T15:31:02Z"
     ]
   },
   "version": 2
