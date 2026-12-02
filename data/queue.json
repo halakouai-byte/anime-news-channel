@@ -9532,6 +9532,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-02T21:30:58Z"
+    },
+    {
+      "guid": "https://animecorner.me/photo-gallery-spyair-rocked-london-in-europe-tour-2026/",
+      "hash": "1b5f5fb43379ba20f138bed5c90aab46dd40da485c53a0f04e9fc1d8cd50bd7b",
+      "story_key": "gintama|other|10394",
+      "title": "[Photo Gallery] SPYAIR Rocked London in EUROPE TOUR 2026",
+      "link": "https://animecorner.me/photo-gallery-spyair-rocked-london-in-europe-tour-2026",
+      "summary": "November will be a month to remember for Gintama and Haikyu!! fans, as SPYAIR…",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-02T23:09:04+00:00",
+      "category": "رویداد",
+      "category_score": 0,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": "Gintama",
+      "priority_score": 60,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-02T23:10:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
