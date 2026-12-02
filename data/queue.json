@@ -9510,6 +9510,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-02T21:02:57Z"
+    },
+    {
+      "guid": "https://animecorner.me/reincarnation-in-the-game-world-dan-katsu-unveils-key-visual-trailer-additional-cast/",
+      "hash": "eb75ebe4c4fef35762907b06fc826d6d43eb8fb147afbcf464feda10e07cce48",
+      "story_key": null,
+      "title": "Reincarnation in the Game World Dan-Katsu Unveils Key Visual, Trailer, Additional Cast",
+      "link": "https://animecorner.me/reincarnation-in-the-game-world-dan-katsu-unveils-key-visual-trailer-additional-cast",
+      "summary": "Reincarnation in the Game World Dan-Katsu: Game Addict Plays “Encouragement for Job Hunting in…",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-02T21:28:30+00:00",
+      "category": "تریلر",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-02T21:30:58Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
