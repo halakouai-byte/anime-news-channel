@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 14769,
+    "duplicates_total": 14827,
     "hold_total": 79,
-    "posts_today": 5,
+    "posts_today": 6,
     "posts_today_date": "2026-12-02",
-    "posts_total": 143,
-    "rejected_total": 3071
+    "posts_total": 144,
+    "rejected_total": 3085
   },
-  "last_fetch_utc": "2026-12-02T08:22:20Z",
-  "last_publish_utc": "2026-12-02T08:06:52Z",
+  "last_fetch_utc": "2026-12-02T08:41:01Z",
+  "last_publish_utc": "2026-12-02T08:41:03Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -158,7 +158,8 @@
     "3c86a48acfe34fd3860ca7d0d39d662c013908e90c5cc36d9d43dcdc002f61e4": 148,
     "92bc66d40728b7c59afcecdea9b826e3749123ebfba6af31d036f6e8b564c722": 149,
     "d47262355e1247e2b4aad2742ee98d342db2a62070ace61196feb185c1a9da54": 150,
-    "aaa671dedaec6fbeaa3d071488f182a69b4f678ef4e8b50278beca6f8efe7dc3": 151
+    "aaa671dedaec6fbeaa3d071488f182a69b4f678ef4e8b50278beca6f8efe7dc3": 151,
+    "a3ba11d556a7d0f4f4cc6a58dae3b296f7a219a258c4b9cbbb900e5a0b9a4648": 152
   },
   "posted_message_ids": [
     6,
@@ -303,24 +304,11 @@
     148,
     149,
     150,
-    151
+    151,
+    152
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'himekishi-sama no himo' reveals supporting cast, second promo",
-      "words": [
-        "'himekishi-sama",
-        "cast,",
-        "himo'",
-        "no",
-        "promo",
-        "reveals",
-        "second",
-        "supporting"
-      ],
-      "posted_utc": "2026-11-25T08:55:16Z"
-    },
     {
       "title_norm": "'youchien wars' unveils staff, main promo, opening theme",
       "words": [
@@ -1612,6 +1600,23 @@
         "two"
       ],
       "posted_utc": "2026-12-02T08:06:52Z"
+    },
+    {
+      "title_norm": "'yurayura q' reveals main cast, staff, teaser promo for spring 2027",
+      "words": [
+        "'yurayura",
+        "2027",
+        "cast,",
+        "for",
+        "main",
+        "promo",
+        "q'",
+        "reveals",
+        "spring",
+        "staff,",
+        "teaser"
+      ],
+      "posted_utc": "2026-12-02T08:41:03Z"
     }
   ],
   "seen_at": {
@@ -2004,7 +2009,8 @@
     "c612cdc2292047fb7b375677cb4902a1cb373766d1afbefa1f150eaf524e329a": "2026-12-02T07:16:52Z",
     "75ee38074b0872060f0d46a414bac08d0ee99c348c5d1eb9541da5ef141976f1": "2026-12-02T07:34:54Z",
     "aaa671dedaec6fbeaa3d071488f182a69b4f678ef4e8b50278beca6f8efe7dc3": "2026-12-02T08:06:50Z",
-    "2272ddc535385047ec781c1d77903c324618480554b96854c5bf2bd52e24cb42": "2026-12-02T08:22:19Z"
+    "2272ddc535385047ec781c1d77903c324618480554b96854c5bf2bd52e24cb42": "2026-12-02T08:22:19Z",
+    "a3ba11d556a7d0f4f4cc6a58dae3b296f7a219a258c4b9cbbb900e5a0b9a4648": "2026-12-02T08:41:00Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2255,6 +2261,7 @@
     "a32905d4a2fd80e98d6d6cfff5f623a197fecf3ea2390c165b0664820e094aa0",
     "a3573d12e3077f9ed99f078c59b9f3de052c68e7d537f37c997af8a32f901eb0",
     "a36974e59e523b901511448b8699ae5db50e7de14152252b543065bef6ea00a9",
+    "a3ba11d556a7d0f4f4cc6a58dae3b296f7a219a258c4b9cbbb900e5a0b9a4648",
     "a4ab4b8731a60ef1c1816eb940f465df81101f33f94047faa56393af751b9d37",
     "a4d5993827f3abbb9050d391f198deca6721cb20ef25d5968ca5c98a1826e738",
     "a56ab8dd96bccd0208213aa1b1d4f628e8efa076d296635b82e544f0e21b4940",
@@ -2648,7 +2655,8 @@
       "2026-12-01T23:58:56Z",
       "2026-12-02T01:05:58Z",
       "2026-12-02T06:05:57Z",
-      "2026-12-02T08:06:52Z"
+      "2026-12-02T08:06:52Z",
+      "2026-12-02T08:41:03Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2793,7 +2801,8 @@
       "2026-12-01T23:58:56Z",
       "2026-12-02T01:05:58Z",
       "2026-12-02T06:05:57Z",
-      "2026-12-02T08:06:52Z"
+      "2026-12-02T08:06:52Z",
+      "2026-12-02T08:41:03Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2938,7 +2947,8 @@
       "2026-12-01T23:58:56Z",
       "2026-12-02T01:05:58Z",
       "2026-12-02T06:05:57Z",
-      "2026-12-02T08:06:52Z"
+      "2026-12-02T08:06:52Z",
+      "2026-12-02T08:41:03Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3083,7 +3093,8 @@
       "2026-12-01T23:58:56Z",
       "2026-12-02T01:05:58Z",
       "2026-12-02T06:05:57Z",
-      "2026-12-02T08:06:52Z"
+      "2026-12-02T08:06:52Z",
+      "2026-12-02T08:41:03Z"
     ]
   },
   "version": 2
