@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 15132,
+    "duplicates_total": 15192,
     "hold_total": 79,
     "posts_today": 8,
     "posts_today_date": "2026-12-02",
     "posts_total": 146,
-    "rejected_total": 3155
+    "rejected_total": 3169
   },
-  "last_fetch_utc": "2026-12-02T11:08:55Z",
+  "last_fetch_utc": "2026-12-02T12:04:56Z",
   "last_publish_utc": "2026-12-02T10:40:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -313,28 +313,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'now that we draw' anime's new video unveils more cast, ending song artist, january 8 debut",
-      "words": [
-        "'now",
-        "8",
-        "anime's",
-        "artist,",
-        "cast,",
-        "debut",
-        "draw'",
-        "ending",
-        "january",
-        "more",
-        "new",
-        "song",
-        "that",
-        "unveils",
-        "video",
-        "we"
-      ],
-      "posted_utc": "2026-11-25T11:10:39Z"
-    },
     {
       "title_norm": "'at 25:00, in akasaka' boys-love manga gets tv anime in 2027",
       "words": [
