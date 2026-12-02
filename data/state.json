@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 14019,
+    "duplicates_total": 14074,
     "hold_total": 76,
-    "posts_today": 2,
+    "posts_today": 3,
     "posts_today_date": "2026-12-02",
-    "posts_total": 140,
-    "rejected_total": 2887
+    "posts_total": 141,
+    "rejected_total": 2901
   },
-  "last_fetch_utc": "2026-12-02T01:05:04Z",
-  "last_publish_utc": "2026-12-01T23:58:56Z",
+  "last_fetch_utc": "2026-12-02T01:05:56Z",
+  "last_publish_utc": "2026-12-02T01:05:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -155,7 +155,8 @@
     "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382": 145,
     "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": 146,
     "5fd78daa8f2afddb49a14eb2ccf3edf817d66b17b4871cf776fe19f43d2b70fa": 147,
-    "3c86a48acfe34fd3860ca7d0d39d662c013908e90c5cc36d9d43dcdc002f61e4": 148
+    "3c86a48acfe34fd3860ca7d0d39d662c013908e90c5cc36d9d43dcdc002f61e4": 148,
+    "92bc66d40728b7c59afcecdea9b826e3749123ebfba6af31d036f6e8b564c722": 149
   },
   "posted_message_ids": [
     6,
@@ -297,7 +298,8 @@
     145,
     146,
     147,
-    148
+    148,
+    149
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1639,6 +1641,21 @@
         "resumes"
       ],
       "posted_utc": "2026-12-01T23:58:56Z"
+    },
+    {
+      "title_norm": "30th detective conan film reveals title, april 16 opening",
+      "words": [
+        "16",
+        "30th",
+        "april",
+        "conan",
+        "detective",
+        "film",
+        "opening",
+        "reveals",
+        "title,"
+      ],
+      "posted_utc": "2026-12-02T01:05:58Z"
     }
   ],
   "seen_at": {
@@ -2018,7 +2035,9 @@
     "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6": "2026-12-01T16:49:00Z",
     "5fd78daa8f2afddb49a14eb2ccf3edf817d66b17b4871cf776fe19f43d2b70fa": "2026-12-01T23:20:55Z",
     "3c86a48acfe34fd3860ca7d0d39d662c013908e90c5cc36d9d43dcdc002f61e4": "2026-12-01T23:58:54Z",
-    "522b1723ba494b53ab9b27a9367db48149e97acb48fd25ecfaf1a383e72ca29d": "2026-12-02T01:05:04Z"
+    "522b1723ba494b53ab9b27a9367db48149e97acb48fd25ecfaf1a383e72ca29d": "2026-12-02T01:05:04Z",
+    "156348982ae9f94fd8717e2f78b886382fd4cec3afda1ab466962064d87137d3": "2026-12-02T01:05:56Z",
+    "92bc66d40728b7c59afcecdea9b826e3749123ebfba6af31d036f6e8b564c722": "2026-12-02T01:05:56Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2041,6 +2060,7 @@
     "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944",
     "1363becc96a7ee82036dc9792d9ed703f2918e0e8c4698add3c00dfb1d0b9361",
     "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382",
+    "156348982ae9f94fd8717e2f78b886382fd4cec3afda1ab466962064d87137d3",
     "157552adaecb39aa437277bc7d2fb002732d3bcad2baab26ab6cebc5d5f1414f",
     "16043adcefa9b61a19cf2c77876104afaa74f95e1ebb327db72b90961d86d2ef",
     "177e451d9b0c7f0ff06f17a2cdf31a0d802278301d5dcd1dbcb6ee0989d5246e",
@@ -2238,6 +2258,7 @@
     "917095b3d719692789738879e4133a3a29af7c4c0d39fe7aed5eb2b44d07f89f",
     "9170fdbe94df5628bac9e3240c17d92203b1c341d2f5eb1a95f96f0381150778",
     "919f911aec44666c8024cc4bed9ef4b4277e7c87e7e666a4743d7d312a13b2ab",
+    "92bc66d40728b7c59afcecdea9b826e3749123ebfba6af31d036f6e8b564c722",
     "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0",
     "934ed12bca57628f7c47883bc2e82a0aa4b9805a41c5895d3bf7c6fdd57dc2d4",
     "95dc0fb2edc494cb439733e9718000623bcaa829e7c8dbfe4d7cc3d53fe205eb",
@@ -2646,7 +2667,8 @@
       "2026-12-01T15:59:01Z",
       "2026-12-01T16:49:07Z",
       "2026-12-01T23:20:58Z",
-      "2026-12-01T23:58:56Z"
+      "2026-12-01T23:58:56Z",
+      "2026-12-02T01:05:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2788,7 +2810,8 @@
       "2026-12-01T15:59:01Z",
       "2026-12-01T16:49:07Z",
       "2026-12-01T23:20:58Z",
-      "2026-12-01T23:58:56Z"
+      "2026-12-01T23:58:56Z",
+      "2026-12-02T01:05:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -2930,7 +2953,8 @@
       "2026-12-01T15:59:01Z",
       "2026-12-01T16:49:07Z",
       "2026-12-01T23:20:58Z",
-      "2026-12-01T23:58:56Z"
+      "2026-12-01T23:58:56Z",
+      "2026-12-02T01:05:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3072,7 +3096,8 @@
       "2026-12-01T15:59:01Z",
       "2026-12-01T16:49:07Z",
       "2026-12-01T23:20:58Z",
-      "2026-12-01T23:58:56Z"
+      "2026-12-01T23:58:56Z",
+      "2026-12-02T01:05:58Z"
     ]
   },
   "version": 2
