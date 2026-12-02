@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 15192,
+    "duplicates_total": 15247,
     "hold_total": 79,
     "posts_today": 8,
     "posts_today_date": "2026-12-02",
     "posts_total": 146,
-    "rejected_total": 3169
+    "rejected_total": 3183
   },
-  "last_fetch_utc": "2026-12-02T12:04:56Z",
+  "last_fetch_utc": "2026-12-02T14:01:02Z",
   "last_publish_utc": "2026-12-02T10:40:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -313,38 +313,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'at 25:00, in akasaka' boys-love manga gets tv anime in 2027",
-      "words": [
-        "'at",
-        "2027",
-        "25:00,",
-        "akasaka'",
-        "anime",
-        "boys-love",
-        "gets",
-        "in",
-        "manga",
-        "tv"
-      ],
-      "posted_utc": "2026-11-25T12:45:00Z"
-    },
-    {
-      "title_norm": "'kakunaru ue wa' unveils additional cast, theme songs, second promo",
-      "words": [
-        "'kakunaru",
-        "additional",
-        "cast,",
-        "promo",
-        "second",
-        "songs,",
-        "theme",
-        "ue",
-        "unveils",
-        "wa'"
-      ],
-      "posted_utc": "2026-11-25T13:00:01Z"
-    },
     {
       "title_norm": "live-action 'the long summer of august 31' series trailer unveils cast, staff, disney+ streaming, january 8 debut",
       "words": [
@@ -1988,7 +1956,8 @@
     "c1345af2f2aa0540b94142a36414cb11fed3a23467f739268dff474f72e69429": "2026-12-02T09:40:54Z",
     "3cb04791115a2ada1eb30864e2b09f839141d06334fea9ca616add8328746969": "2026-12-02T10:07:52Z",
     "fd609fe69cf0a07870b5fc558507a43fb2177c58990eabf96366b4caa9aa8d97": "2026-12-02T10:40:56Z",
-    "402c8290dbd512d3d94ab2d193e9f47f384d0941ffb57c3d17cf323d07b80040": "2026-12-02T11:08:55Z"
+    "402c8290dbd512d3d94ab2d193e9f47f384d0941ffb57c3d17cf323d07b80040": "2026-12-02T11:08:55Z",
+    "ca2bdd6c3f06083a4c7744eaf8026169853d7d4c9b6f911219b67ebfb7e1fd83": "2026-12-02T14:01:01Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2295,6 +2264,7 @@
     "c6fc9f91d2127dd072ddcc31ee9d89241630f91e27d89353637345b11de730eb",
     "c787674791e3243040eacf353aa505fe1a7e4d3b55275c37fa6d1d68f69fd057",
     "c8bff113fba8a0586c558121b8ed6af8e2d0c21cc56c376d9db54f7be267aa3c",
+    "ca2bdd6c3f06083a4c7744eaf8026169853d7d4c9b6f911219b67ebfb7e1fd83",
     "cb36ae53f87989b0a51432aafaf02b971914f5c97b7e5c2041c804f0a236f20e",
     "cb9e0b6df25f607b3c549e4b7be427cdb78e334422e10d71dcb2d9db3945416c",
     "cc1c3e500795e12e078bebf091ce33bc1de3faf4a9a77094642d172928fe44e8",
