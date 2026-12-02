@@ -6717,7 +6717,7 @@
       "franchise_en": null,
       "priority_score": 55,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "low-confidence",
       "created_utc": "2026-11-29T21:52:54Z"
     },
