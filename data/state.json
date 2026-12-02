@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 14240,
+    "duplicates_total": 14298,
     "hold_total": 79,
     "posts_today": 3,
     "posts_today_date": "2026-12-02",
     "posts_total": 141,
-    "rejected_total": 2943
+    "rejected_total": 2957
   },
-  "last_fetch_utc": "2026-12-02T04:30:54Z",
+  "last_fetch_utc": "2026-12-02T05:10:54Z",
   "last_publish_utc": "2026-12-02T01:05:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -303,25 +303,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "historie anime's video unveils more cast & staff, theme songs, january 8 debut",
-      "words": [
-        "&",
-        "8",
-        "anime's",
-        "cast",
-        "debut",
-        "historie",
-        "january",
-        "more",
-        "songs,",
-        "staff,",
-        "theme",
-        "unveils",
-        "video"
-      ],
-      "posted_utc": "2026-11-25T04:44:59Z"
-    },
     {
       "title_norm": "supporting cast for 'cheat fuyo' announced",
       "words": [
@@ -1992,7 +1973,8 @@
     "797a4f40ddbb652aa7a8b171afeb4e0f9c8582a57775e4c44d4bf0d98760de9c": "2026-12-02T02:04:53Z",
     "3577035393b31f439f2e5405df170e4fe2bbb13e5a435a7d6daaf5a506592a47": "2026-12-02T04:30:53Z",
     "514f077d9540c321a2f71fa285541d7270bbeff6615c193595cd86465d43bd6e": "2026-12-02T04:30:53Z",
-    "d13aa150a8dab5d3af1bbdee095a76dbc61f13d5bf0c5e49b633dd21247baffb": "2026-12-02T04:30:53Z"
+    "d13aa150a8dab5d3af1bbdee095a76dbc61f13d5bf0c5e49b633dd21247baffb": "2026-12-02T04:30:53Z",
+    "74f87cc7d9a920df3daf174cf6b3224fb40a3440c263bc092c42ac8c957a6d9b": "2026-12-02T05:10:54Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2171,6 +2153,7 @@
     "70a839e86a4b1ecbd46e3f196196416b13e35f40674b75fb55d4e9b0cdbc81ff",
     "73402b95b5bff20c61a9b482b5db40ff0956fe157f557d6c2f313df63d4f1eca",
     "74659478413536660f2e962241ec16cdb058710f3fd8e0b32cd28190e2ba0c9d",
+    "74f87cc7d9a920df3daf174cf6b3224fb40a3440c263bc092c42ac8c957a6d9b",
     "75cc5d5bbae53c8688fddb4f6f8cc059814923dc6a4bb2b87bcf8c610985b2b6",
     "7668898df350a382ed72d0086998e3885d67379deb2695a2200bfc3515f10cc6",
     "767320ef09a3633dc2775eed6dc59465724724d7b24c97007bd495260aadfc4e",

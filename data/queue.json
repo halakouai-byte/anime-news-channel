@@ -8862,6 +8862,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-02T04:30:53Z"
+    },
+    {
+      "guid": "https://myanimelist.net/news/75009240?_location=rss",
+      "hash": "74f87cc7d9a920df3daf174cf6b3224fb40a3440c263bc092c42ac8c957a6d9b",
+      "story_key": null,
+      "title": "Manga 'Ao no Hako' Gets Live-Action Movie in Winter 2027",
+      "link": "https://myanimelist.net/news/75009240",
+      "summary": "The wraparound band on the 28th and final volume of Kouji Miura's Ao no Hako (Blue Box) manga announced a live-action movie adaptation on Wednesday. The live-action movie will premiere in Japanese theaters in Winter 2027. Hiroki Kazama (Mobuko no Koi) is directing the live-action movie adaptation, while TOHO will handle distribution. Miura originally published the sports romance manga as a one-shot in Weekly Shounen Jump magazine in August 2020, before serializing it in the same magazine f...",
+      "source": "MAL",
+      "source_name": "MyAnimeList News",
+      "tier": 1,
+      "pubDate": "2026-12-02T05:08:55+00:00",
+      "category": "مانگا و اقتباس",
+      "category_score": 8,
+      "category_source": "keyword",
+      "event_type": "adaptation",
+      "franchise_en": null,
+      "priority_score": 45,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:event_consistency",
+      "created_utc": "2026-12-02T05:10:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
