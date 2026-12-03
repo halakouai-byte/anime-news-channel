@@ -10599,6 +10599,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-03T23:36:52Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51924",
+      "hash": "bc28bb80e59f9f95620a34e1c2a7450118adfef577e3bc66b425a7604acaa6f3",
+      "story_key": null,
+      "title": "MangaPlaza Offers 30% Off BL Manga and 10% Points Back in December Campaigns",
+      "link": "https://animetv-jp.net/mangaplaza-offers-30-off-bl-manga-and-10-points-back-in-december-campaigns",
+      "summary": "MangaPlaza is launching two special Boys’ Love (BL) campaigns from December 2 to December 15, 2026, offering readers discounts and rewards on selected titles. The “Beaming Boys’ Love” campaign gives readers a 30% off coupon when purchasing three BL titles. Meanwhile, the “2026 Hit Titles Special” campaign offers 10% points back on eligible manga. Both […] L’article MangaPlaza Offers 30% Off BL Manga and 10% Points Back in December Campaigns est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-03T23:54:00+00:00",
+      "category": "مانگا و اقتباس",
+      "category_score": 2,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-03T23:54:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
