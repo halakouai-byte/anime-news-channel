@@ -9824,6 +9824,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-03T06:30:55Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51889",
+      "hash": "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8",
+      "story_key": null,
+      "title": "GIRL CRUSH Anime Reveals Main Staff and Teaser Visual",
+      "link": "https://animetv-jp.net/girl-crush-anime-reveals-main-staff-and-teaser-visual",
+      "summary": "The upcoming GIRL CRUSH anime has revealed its main staff members along with a new teaser visual. The series will air on Japan’s TBS network, but its premiere date has not yet been announced. This marks the first time a Japanese television anime will center primarily on K-pop as its main theme. Teaser Visual: STAFF:Director: […] L’article GIRL CRUSH Anime Reveals Main Staff and Teaser Visual est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-03T07:39:05+00:00",
+      "category": "فصل جدید",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-03T07:40:56Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
