@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 17757,
+    "duplicates_total": 17906,
     "hold_total": 89,
-    "posts_today": 3,
+    "posts_today": 4,
     "posts_today_date": "2026-12-03",
-    "posts_total": 154,
-    "rejected_total": 3757
+    "posts_total": 155,
+    "rejected_total": 3785
   },
-  "last_fetch_utc": "2026-12-03T09:46:23Z",
-  "last_publish_utc": "2026-12-03T09:30:54Z",
+  "last_fetch_utc": "2026-12-03T10:06:20Z",
+  "last_publish_utc": "2026-12-03T09:50:53Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -169,7 +169,8 @@
     "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573": 159,
     "b5baaabc445d1c8d9c1f9ce2c16cb4a60a3964fe517c41f9a6912cef07689648": 160,
     "40a05438f311d545b5f9cbc983351733c48e48a9b6eadf4a84a5eea03e1ebd1a": 161,
-    "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": 162
+    "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": 162,
+    "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": 163
   },
   "posted_message_ids": [
     6,
@@ -325,7 +326,8 @@
     159,
     160,
     161,
-    162
+    162,
+    163
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1603,6 +1605,25 @@
         "tsuihougo!'"
       ],
       "posted_utc": "2026-12-03T09:30:54Z"
+    },
+    {
+      "title_norm": "'kusunoki-san wa koukou debut ni shippai shiteiru' reveals additional cast pair, spring 2027 debut",
+      "words": [
+        "'kusunoki-san",
+        "2027",
+        "additional",
+        "cast",
+        "debut",
+        "koukou",
+        "ni",
+        "pair,",
+        "reveals",
+        "shippai",
+        "shiteiru'",
+        "spring",
+        "wa"
+      ],
+      "posted_utc": "2026-12-03T09:50:53Z"
     }
   ],
   "seen_at": {
@@ -2037,7 +2058,9 @@
     "27915f50b539622bc949152f45f79aea8787b605cacce7f3c0b0467dabf49466": "2026-12-03T08:14:56Z",
     "ae8163269219db639b7aa63bd59aa5bb531cbbdb9a689d0a9a098d6fca7f41e3": "2026-12-03T09:20:58Z",
     "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": "2026-12-03T09:30:51Z",
-    "95cd6745440d148bf49809089aa394a3350d763bc3fd87a14c16524ea4ecd32f": "2026-12-03T09:46:22Z"
+    "95cd6745440d148bf49809089aa394a3350d763bc3fd87a14c16524ea4ecd32f": "2026-12-03T09:46:22Z",
+    "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": "2026-12-03T09:50:50Z",
+    "f6e712f10a9986ba8f505090452caa589aec2c83cacfe6fc6a26a923362f4cd7": "2026-12-03T10:06:19Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2417,6 +2440,7 @@
     "dcd348950cc89579323d5b492ea848e872e765db062b73c255dff3fb39febaff",
     "dd6353239c004194c06179c1068ac33f486b3787f58937bcdcf15cd72be050ed",
     "ddf8955470a2b0910cea7a982b99e050fcdb156792e0a0f6b7dc41ec551ace37",
+    "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4",
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb",
     "e05099ec7b2ae0e05cf398bb3fb8a7f35faf353f9587ec1e0ef989205f0aa2f2",
     "e11893dc6d6b756c62edf33aef01594889157db6cf14f052d22e4e0f098478d6",
@@ -2456,6 +2480,7 @@
     "f64562fc5b18a47eaf93f840cc91f5017fb91c9fabd9e7f6180179caef7d176a",
     "f6c537d4cba544ecb761b136c7a21e14f5f8444f8a254ed8f02e759a2aae2a87",
     "f6dfb9cc64835cf2ecc4cc1e14dc3a56ddf765f2cee670e147b2a13cb2c03b62",
+    "f6e712f10a9986ba8f505090452caa589aec2c83cacfe6fc6a26a923362f4cd7",
     "f6eec5dd2f40ad52e51ac09b8b8e45d29935ed47b6d2724f79cef2802b1c445b",
     "f827b5e3d5930c6713bc3cd7a520b4cfefdf50567c8e2bdc9de0b2e4d72ec7d6",
     "f8f7504394df745cd913d4f0445869570a2767ad93cfdab7f632ce44699ddc0e",
@@ -2746,7 +2771,8 @@
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
-      "2026-12-03T09:30:54Z"
+      "2026-12-03T09:30:54Z",
+      "2026-12-03T09:50:53Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2902,7 +2928,8 @@
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
-      "2026-12-03T09:30:54Z"
+      "2026-12-03T09:30:54Z",
+      "2026-12-03T09:50:53Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3058,7 +3085,8 @@
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
-      "2026-12-03T09:30:54Z"
+      "2026-12-03T09:30:54Z",
+      "2026-12-03T09:50:53Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3214,7 +3242,8 @@
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
-      "2026-12-03T09:30:54Z"
+      "2026-12-03T09:30:54Z",
+      "2026-12-03T09:50:53Z"
     ]
   },
   "version": 2
