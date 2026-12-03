@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 17537,
+    "duplicates_total": 17610,
     "hold_total": 89,
     "posts_today": 2,
     "posts_today_date": "2026-12-03",
     "posts_total": 153,
-    "rejected_total": 3715
+    "rejected_total": 3729
   },
-  "last_fetch_utc": "2026-12-03T08:14:56Z",
+  "last_fetch_utc": "2026-12-03T09:20:59Z",
   "last_publish_utc": "2026-12-03T03:40:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -327,24 +327,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "black clover season 2 episode 9 preview images show yuno vs zenon",
-      "words": [
-        "2",
-        "9",
-        "black",
-        "clover",
-        "episode",
-        "images",
-        "preview",
-        "season",
-        "show",
-        "vs",
-        "yuno",
-        "zenon"
-      ],
-      "posted_utc": "2026-11-26T09:06:52Z"
-    },
     {
       "title_norm": "main cast for 'monster strike: mera×death - shinigami to boku no ijou na koi' announced",
       "words": [
@@ -2068,7 +2050,8 @@
     "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8": "2026-12-03T07:40:56Z",
     "d21c772e4faf2e0abd9ff9c192487e83e5d2b4467104697130426b58b2e92c9c": "2026-12-03T07:46:54Z",
     "8e254640ae3d622cc460331018d47def7e55a2f4545af812581fcfacb6ce0d6a": "2026-12-03T07:58:52Z",
-    "27915f50b539622bc949152f45f79aea8787b605cacce7f3c0b0467dabf49466": "2026-12-03T08:14:56Z"
+    "27915f50b539622bc949152f45f79aea8787b605cacce7f3c0b0467dabf49466": "2026-12-03T08:14:56Z",
+    "ae8163269219db639b7aa63bd59aa5bb531cbbdb9a689d0a9a098d6fca7f41e3": "2026-12-03T09:20:58Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2359,6 +2342,7 @@
     "ac3205e102a81b9eba9a68f8227ae6a4a09287b069d911e602b9b2ee1494745d",
     "ac91dc2e7802d178bfd9cf7d399e57d88435769741150089615aa712bc646c1f",
     "ac9c21b712754814ce73aa220de675dddc1201526202394a296cbadb244c5c83",
+    "ae8163269219db639b7aa63bd59aa5bb531cbbdb9a689d0a9a098d6fca7f41e3",
     "af02c5c56f3b4d54f9624f22e6bac529a53be78b7000c39c0aaddd56c3206d16",
     "af4a8c1a9022dd8b83193ad2c85ba5d3e2bf597be9a7fb0c4a9168d68afc240f",
     "b013b4b1cbdf85c879af6e514aec401e5f93a5293d36fc99df5f53f4e43b52b9",
