@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 19893,
+    "duplicates_total": 19977,
     "hold_total": 92,
     "posts_today": 0,
     "posts_today_date": "2026-12-04",
     "posts_total": 162,
-    "rejected_total": 4129
+    "rejected_total": 4143
   },
-  "last_fetch_utc": "2026-12-03T23:02:53Z",
+  "last_fetch_utc": "2026-12-03T23:36:52Z",
   "last_publish_utc": "2026-12-03T20:00:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -2159,7 +2159,8 @@
     "879dc164af68012f0a8e229e4e0ead288214ec5bb36e9c978a280df292d938fd": "2026-12-03T18:01:11Z",
     "8f775f165de40d002e17e79368ca32ad2965a2ddc548b12c996fec295ca9945c": "2026-12-03T18:01:11Z",
     "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": "2026-12-03T19:00:57Z",
-    "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": "2026-12-03T20:00:57Z"
+    "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": "2026-12-03T20:00:57Z",
+    "08ccc91151335f25baf4a1ec636e80ee3e63b387758a8fc0c379a602808a3a92": "2026-12-03T23:36:52Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2170,6 +2171,7 @@
     "062c52480e7c70a6243db17bbc2e693c7fa331228f57937554e368b9441e5af8",
     "08041d964efa144ed9aca6fca3bf9732c19cfd15af0b1324e83cf07c858e14af",
     "086f86061afa8de6eaba43207f4bb0c739a2e4a41f28c80c4f9f23f259e18056",
+    "08ccc91151335f25baf4a1ec636e80ee3e63b387758a8fc0c379a602808a3a92",
     "08feaa449c8e58d80893e793628574892c1a825bdfdb9e940bf979040639633e",
     "09328e96bc3bd05e4772826b0503542425ee0810171664c5a5ab78f15f03f6e6",
     "0a270000483bab68a04815dd2e2efa62225dd1e5ac87cf4622a0dde97fefdb8b",
