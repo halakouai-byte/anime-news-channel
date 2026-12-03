@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 17610,
+    "duplicates_total": 17757,
     "hold_total": 89,
-    "posts_today": 2,
+    "posts_today": 3,
     "posts_today_date": "2026-12-03",
-    "posts_total": 153,
-    "rejected_total": 3729
+    "posts_total": 154,
+    "rejected_total": 3757
   },
-  "last_fetch_utc": "2026-12-03T09:20:59Z",
-  "last_publish_utc": "2026-12-03T03:40:56Z",
+  "last_fetch_utc": "2026-12-03T09:46:23Z",
+  "last_publish_utc": "2026-12-03T09:30:54Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -168,7 +168,8 @@
     "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d": 158,
     "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573": 159,
     "b5baaabc445d1c8d9c1f9ce2c16cb4a60a3964fe517c41f9a6912cef07689648": 160,
-    "40a05438f311d545b5f9cbc983351733c48e48a9b6eadf4a84a5eea03e1ebd1a": 161
+    "40a05438f311d545b5f9cbc983351733c48e48a9b6eadf4a84a5eea03e1ebd1a": 161,
+    "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": 162
   },
   "posted_message_ids": [
     6,
@@ -323,44 +324,11 @@
     158,
     159,
     160,
-    161
+    161,
+    162
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "main cast for 'monster strike: mera×death - shinigami to boku no ijou na koi' announced",
-      "words": [
-        "'monster",
-        "-",
-        "announced",
-        "boku",
-        "cast",
-        "for",
-        "ijou",
-        "koi'",
-        "main",
-        "mera×death",
-        "na",
-        "no",
-        "shinigami",
-        "strike:",
-        "to"
-      ],
-      "posted_utc": "2026-11-26T09:21:53Z"
-    },
-    {
-      "title_norm": "supporting cast pair for 'fool night' announced",
-      "words": [
-        "'fool",
-        "announced",
-        "cast",
-        "for",
-        "night'",
-        "pair",
-        "supporting"
-      ],
-      "posted_utc": "2026-11-26T09:36:56Z"
-    },
     {
       "title_norm": "shin oishinbo tv anime reveals special promo video",
       "words": [
@@ -1619,6 +1587,22 @@
         "wa"
       ],
       "posted_utc": "2026-12-03T03:40:56Z"
+    },
+    {
+      "title_norm": "'akuyaku reijou no tsuihougo!' reveals main cast, staff, 2027 debut",
+      "words": [
+        "'akuyaku",
+        "2027",
+        "cast,",
+        "debut",
+        "main",
+        "no",
+        "reijou",
+        "reveals",
+        "staff,",
+        "tsuihougo!'"
+      ],
+      "posted_utc": "2026-12-03T09:30:54Z"
     }
   ],
   "seen_at": {
@@ -2051,7 +2035,9 @@
     "d21c772e4faf2e0abd9ff9c192487e83e5d2b4467104697130426b58b2e92c9c": "2026-12-03T07:46:54Z",
     "8e254640ae3d622cc460331018d47def7e55a2f4545af812581fcfacb6ce0d6a": "2026-12-03T07:58:52Z",
     "27915f50b539622bc949152f45f79aea8787b605cacce7f3c0b0467dabf49466": "2026-12-03T08:14:56Z",
-    "ae8163269219db639b7aa63bd59aa5bb531cbbdb9a689d0a9a098d6fca7f41e3": "2026-12-03T09:20:58Z"
+    "ae8163269219db639b7aa63bd59aa5bb531cbbdb9a689d0a9a098d6fca7f41e3": "2026-12-03T09:20:58Z",
+    "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": "2026-12-03T09:30:51Z",
+    "95cd6745440d148bf49809089aa394a3350d763bc3fd87a14c16524ea4ecd32f": "2026-12-03T09:46:22Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2125,6 +2111,7 @@
     "2b2b9cfe3757a922b488e684317bd024a5dfc5edb2e9134c7b16e2796fd07780",
     "2b6c382035cb97f29c90e37beeb8a5d1b38352924c0637bbd843b6b021a5680e",
     "2b9db5ec6359c6fb50543bf06f2be3ef4900360dd2f2b7383e877a002b66cf0e",
+    "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b",
     "2bd4d6f1ac2a67e689730bb7bea90c4d48656c5072c11d4d396cf8bd2b307360",
     "2c29ffb9f5b8990c6c91bb6f3307023e8722c73de741a1a5fe88f65418976418",
     "2cefe640231d450efb026bf70cbc6467780dea74dee6c15cbee92bde85fbac6c",
@@ -2305,6 +2292,7 @@
     "92bc66d40728b7c59afcecdea9b826e3749123ebfba6af31d036f6e8b564c722",
     "9337d0eeb126e2d4fd1598a9954a8da62b3ef43a5d83a56073025115a2193ea0",
     "934ed12bca57628f7c47883bc2e82a0aa4b9805a41c5895d3bf7c6fdd57dc2d4",
+    "95cd6745440d148bf49809089aa394a3350d763bc3fd87a14c16524ea4ecd32f",
     "95dc0fb2edc494cb439733e9718000623bcaa829e7c8dbfe4d7cc3d53fe205eb",
     "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573",
     "963c46d0bc78eb8b9a54c089151728cb53cb9d06dbfd9396d1e015b4fa5fd4dd",
@@ -2757,7 +2745,8 @@
       "2026-12-02T15:46:30Z",
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
-      "2026-12-03T03:40:56Z"
+      "2026-12-03T03:40:56Z",
+      "2026-12-03T09:30:54Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2912,7 +2901,8 @@
       "2026-12-02T15:46:30Z",
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
-      "2026-12-03T03:40:56Z"
+      "2026-12-03T03:40:56Z",
+      "2026-12-03T09:30:54Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3067,7 +3057,8 @@
       "2026-12-02T15:46:30Z",
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
-      "2026-12-03T03:40:56Z"
+      "2026-12-03T03:40:56Z",
+      "2026-12-03T09:30:54Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3222,7 +3213,8 @@
       "2026-12-02T15:46:30Z",
       "2026-12-02T16:37:21Z",
       "2026-12-03T00:48:59Z",
-      "2026-12-03T03:40:56Z"
+      "2026-12-03T03:40:56Z",
+      "2026-12-03T09:30:54Z"
     ]
   },
   "version": 2
