@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 17345,
+    "duplicates_total": 17419,
     "hold_total": 89,
     "posts_today": 2,
     "posts_today_date": "2026-12-03",
     "posts_total": 153,
-    "rejected_total": 3673
+    "rejected_total": 3687
   },
-  "last_fetch_utc": "2026-12-03T07:40:57Z",
+  "last_fetch_utc": "2026-12-03T07:46:55Z",
   "last_publish_utc": "2026-12-03T03:40:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -327,22 +327,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "1st witch on the holy night film opens at #2",
-      "words": [
-        "#2",
-        "1st",
-        "at",
-        "film",
-        "holy",
-        "night",
-        "on",
-        "opens",
-        "the",
-        "witch"
-      ],
-      "posted_utc": "2026-11-26T07:41:56Z"
-    },
     {
       "title_norm": "live-action 'kekkon shimashō, koi suru mae ni' series reveals cast, theme song artists, january 2027 streaming debut",
       "words": [
@@ -2104,7 +2088,8 @@
     "831c5a6f984a3a452830441f20d12e4ddc512fe4a64b09b20bcb338cb565f988": "2026-12-03T06:30:55Z",
     "43a0bae4b1fbe749aae31090c697900e678fc4345c7235f531c9c6a4768e4f78": "2026-12-03T06:30:55Z",
     "0cffcbab5eed1831217690a638a2d2f9c847124961500f2209443a6b64644653": "2026-12-03T06:30:55Z",
-    "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8": "2026-12-03T07:40:56Z"
+    "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8": "2026-12-03T07:40:56Z",
+    "d21c772e4faf2e0abd9ff9c192487e83e5d2b4467104697130426b58b2e92c9c": "2026-12-03T07:46:54Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2458,6 +2443,7 @@
     "d1882a3c10687ea6fd30c181ad37ce017c8b10e6af5c5527514f71f066c67c66",
     "d1d1912419312f6ab3ed47cf24e3e8ad402c5037b30fc562b77b4fb191ef95c6",
     "d1f97386545b57ce3d07a18c58297b0f9d9d5fcd2a3f731efe11661763fb03df",
+    "d21c772e4faf2e0abd9ff9c192487e83e5d2b4467104697130426b58b2e92c9c",
     "d232aeb252ea89472166c208f66d6be358f331d8ee8c54154da138f889e93d8a",
     "d2a0f66041f46ba7135b79ac18a11ac2f7412a3800428a08e589b94ea6498472",
     "d3242b4c403b4f91251add7094f35bf9c503abd80e60b2ebfe18b3de2ea981e6",

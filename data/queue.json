@@ -9846,6 +9846,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-03T07:40:56Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51893",
+      "hash": "d21c772e4faf2e0abd9ff9c192487e83e5d2b4467104697130426b58b2e92c9c",
+      "story_key": null,
+      "title": "Magic Knight Rayearth Anime Releases New Trailer Ahead of First Cour Finale",
+      "link": "https://animetv-jp.net/magic-knight-rayearth-anime-releases-new-trailer-ahead-of-first-cour-finale",
+      "summary": "The 2026 TV anime Magic Knight Rayearth, based on the manga by CLAMP, has released a new action-packed trailer ahead of its first cour finale. The upcoming 10th episode will mark the end of the first cour. The anime is confirmed for two consecutive cours, but the start date for the second cour has not […] L’article Magic Knight Rayearth Anime Releases New Trailer Ahead of First Cour Finale est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-03T07:44:49+00:00",
+      "category": "تریلر",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-03T07:46:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
