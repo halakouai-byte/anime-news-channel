@@ -10298,6 +10298,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:event_consistency",
       "created_utc": "2026-12-03T14:50:55Z"
+    },
+    {
+      "guid": "https://animecorner.me/anime-tokyo-station-holds-girls-band-cry-special-exhibition/",
+      "hash": "903ce4e7a9f74d4438700d103c87a4769b4689dc5a5312fe3833150b389f12bf",
+      "story_key": null,
+      "title": "Anime Tokyo Station Holds Girls Band Cry Special Exhibition",
+      "link": "https://animecorner.me/anime-tokyo-station-holds-girls-band-cry-special-exhibition",
+      "summary": "Anime Tokyo Station, an anime exhibition site focused on Japanese anime content, is holding…",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-03T15:03:41+00:00",
+      "category": "رویداد",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "event",
+      "franchise_en": null,
+      "priority_score": 45,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-03T15:06:10Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
