@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 19219,
+    "duplicates_total": 19301,
     "hold_total": 92,
     "posts_today": 9,
     "posts_today_date": "2026-12-03",
     "posts_total": 160,
-    "rejected_total": 4021
+    "rejected_total": 4034
   },
-  "last_fetch_utc": "2026-12-03T17:16:55Z",
+  "last_fetch_utc": "2026-12-03T18:01:12Z",
   "last_publish_utc": "2026-12-03T16:41:00Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -341,19 +341,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'giant ojousama' reveals additional cast, character promo",
-      "words": [
-        "'giant",
-        "additional",
-        "cast,",
-        "character",
-        "ojousama'",
-        "promo",
-        "reveals"
-      ],
-      "posted_utc": "2026-11-26T17:26:55Z"
-    },
     {
       "title_norm": "live-action darwin's game film's trailer reveals more cast",
       "words": [
@@ -2146,7 +2133,9 @@
     "d3252f412a0015de138015bc055c95f75cbe4070cd39d405ec92073a6ce4d9f7": "2026-12-03T16:20:56Z",
     "c9a8642db8878f7bcbb373c78aca900bc79ccb554e1b8b24e6744670039ad075": "2026-12-03T16:20:56Z",
     "275a60f9c431f3a5f25dcec7ee54f3f86dc40a43f95ab64f8ed772a93432d0d2": "2026-12-03T16:40:57Z",
-    "c6f63fc0a5611e6298ef5ee23bed69370e39314fc8668cfa93966f2f75481e6f": "2026-12-03T17:01:07Z"
+    "c6f63fc0a5611e6298ef5ee23bed69370e39314fc8668cfa93966f2f75481e6f": "2026-12-03T17:01:07Z",
+    "879dc164af68012f0a8e229e4e0ead288214ec5bb36e9c978a280df292d938fd": "2026-12-03T18:01:11Z",
+    "8f775f165de40d002e17e79368ca32ad2965a2ddc548b12c996fec295ca9945c": "2026-12-03T18:01:11Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2383,6 +2372,7 @@
     "83c98bfed4d560a0c1582b5f5552c42503186f7bb51553f81447e2d247ee83f1",
     "85d9220cc93b70bb39a6347416644b5d7d3557e116903b99cdc07ead9708a070",
     "862747635d9950414bfc2245186005c010d51fef2af7ce5e38ff36a6204cb749",
+    "879dc164af68012f0a8e229e4e0ead288214ec5bb36e9c978a280df292d938fd",
     "87ea51c86096fb79b30b2645a8a5c42348352949d06e4ef8028551c44f345ac9",
     "881fb8fc654efe08a9d382f2ba6556d31749c510d432f6aafb7afab24c3d3e20",
     "8895d524dc6c339b1d0c562b46ccb59f81423f0f6101af625e8ed7d2845fede6",
@@ -2397,6 +2387,7 @@
     "8e254640ae3d622cc460331018d47def7e55a2f4545af812581fcfacb6ce0d6a",
     "8e6bbf57e6f4d98f78f2e32fcf0bdc8772fa9472540b42966f1819968d6eb362",
     "8f30905ba34ae6c35c50a5893a526d7425bdb3234c21a97d9f9d03a6dedae085",
+    "8f775f165de40d002e17e79368ca32ad2965a2ddc548b12c996fec295ca9945c",
     "8fbd41f6a6d5122fc4657a111535aa6004c5e67e0ae6954c76272435e584d7b9",
     "90353bb3221fb3211db4ad3f6acb4f89f4aa381eb663f142d5597758e33c9604",
     "903ce4e7a9f74d4438700d103c87a4769b4689dc5a5312fe3833150b389f12bf",
