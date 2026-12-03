@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 16529,
+    "duplicates_total": 16593,
     "hold_total": 86,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-12-03",
-    "posts_total": 151,
-    "rejected_total": 3493
+    "posts_total": 152,
+    "rejected_total": 3508
   },
-  "last_fetch_utc": "2026-12-03T00:30:54Z",
-  "last_publish_utc": "2026-12-02T16:37:21Z",
+  "last_fetch_utc": "2026-12-03T00:48:56Z",
+  "last_publish_utc": "2026-12-03T00:48:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -166,7 +166,8 @@
     "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc": 156,
     "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891": 157,
     "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d": 158,
-    "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573": 159
+    "95f526e13bd00e5699bd2fae51b446db864e3d14cceb87e62954a9d3cea8b573": 159,
+    "b5baaabc445d1c8d9c1f9ce2c16cb4a60a3964fe517c41f9a6912cef07689648": 160
   },
   "posted_message_ids": [
     6,
@@ -319,7 +320,8 @@
     156,
     157,
     158,
-    159
+    159,
+    160
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1659,6 +1661,32 @@
         "tomodachi"
       ],
       "posted_utc": "2026-12-02T16:37:21Z"
+    },
+    {
+      "title_norm": "game sekai tensei “dankatsu”: gamer wa “dungeon shuukatsu no susume” wo “hajime kara” play suru anime set for january 9",
+      "words": [
+        "9",
+        "anime",
+        "for",
+        "game",
+        "gamer",
+        "january",
+        "kara”",
+        "no",
+        "play",
+        "sekai",
+        "set",
+        "shuukatsu",
+        "suru",
+        "susume”",
+        "tensei",
+        "wa",
+        "wo",
+        "“dankatsu”:",
+        "“dungeon",
+        "“hajime"
+      ],
+      "posted_utc": "2026-12-03T00:48:59Z"
     }
   ],
   "seen_at": {
@@ -2075,7 +2103,8 @@
     "b5c7b494268b2b52c19047c02fea31934c9cb71c83b8be5b519702f12e2e0c0d": "2026-12-02T21:02:57Z",
     "eb75ebe4c4fef35762907b06fc826d6d43eb8fb147afbcf464feda10e07cce48": "2026-12-02T21:30:58Z",
     "1b5f5fb43379ba20f138bed5c90aab46dd40da485c53a0f04e9fc1d8cd50bd7b": "2026-12-02T23:10:54Z",
-    "ce482d6c95d713b0378448f18a3f7f03be12a6c733a79f37f4dfa30476077e13": "2026-12-03T00:20:54Z"
+    "ce482d6c95d713b0378448f18a3f7f03be12a6c733a79f37f4dfa30476077e13": "2026-12-03T00:20:54Z",
+    "b5baaabc445d1c8d9c1f9ce2c16cb4a60a3964fe517c41f9a6912cef07689648": "2026-12-03T00:48:56Z"
   },
   "seen_guids": [
     "027de7c40589e9ee9315f9b39043580ab2bd99e88e94e3415f26cd398254a8f1",
@@ -2364,6 +2393,7 @@
     "b2cbced28e68d26986e2009ccc20b21179fa9ef91e353076625159aeca112b05",
     "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49",
     "b3e45d8866b4a7b8d0fd17afd441fea7b3dab917be580ec5fbae6fdd1132b633",
+    "b5baaabc445d1c8d9c1f9ce2c16cb4a60a3964fe517c41f9a6912cef07689648",
     "b5c7b494268b2b52c19047c02fea31934c9cb71c83b8be5b519702f12e2e0c0d",
     "b5ccfc16623d9bdb35badfc7e6c3e3f24cf91d691bd0180f56eaeca5fdfa41a6",
     "b6935d3450b515a91cb7413faebaefc87489e080710808f9fea9ab32606df7fc",
@@ -2763,7 +2793,8 @@
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
       "2026-12-02T15:46:30Z",
-      "2026-12-02T16:37:21Z"
+      "2026-12-02T16:37:21Z",
+      "2026-12-03T00:48:59Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2916,7 +2947,8 @@
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
       "2026-12-02T15:46:30Z",
-      "2026-12-02T16:37:21Z"
+      "2026-12-02T16:37:21Z",
+      "2026-12-03T00:48:59Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3069,7 +3101,8 @@
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
       "2026-12-02T15:46:30Z",
-      "2026-12-02T16:37:21Z"
+      "2026-12-02T16:37:21Z",
+      "2026-12-03T00:48:59Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3222,7 +3255,8 @@
       "2026-12-02T14:56:01Z",
       "2026-12-02T15:31:02Z",
       "2026-12-02T15:46:30Z",
-      "2026-12-02T16:37:21Z"
+      "2026-12-02T16:37:21Z",
+      "2026-12-03T00:48:59Z"
     ]
   },
   "version": 2
