@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 18053,
+    "duplicates_total": 18127,
     "hold_total": 89,
-    "posts_today": 5,
+    "posts_today": 6,
     "posts_today_date": "2026-12-03",
-    "posts_total": 156,
-    "rejected_total": 3813
+    "posts_total": 157,
+    "rejected_total": 3827
   },
-  "last_fetch_utc": "2026-12-03T10:26:29Z",
-  "last_publish_utc": "2026-12-03T10:10:58Z",
+  "last_fetch_utc": "2026-12-03T10:31:57Z",
+  "last_publish_utc": "2026-12-03T10:32:01Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -171,7 +171,8 @@
     "40a05438f311d545b5f9cbc983351733c48e48a9b6eadf4a84a5eea03e1ebd1a": 161,
     "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": 162,
     "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": 163,
-    "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9": 164
+    "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9": 164,
+    "430a1946112f87cfa029c8ce7ca181401322a2041f6b96c02f85dd7cf3470d31": 165
   },
   "posted_message_ids": [
     6,
@@ -329,7 +330,8 @@
     161,
     162,
     163,
-    164
+    164,
+    165
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1640,6 +1642,32 @@
         "with"
       ],
       "posted_utc": "2026-12-03T10:10:58Z"
+    },
+    {
+      "title_norm": "monster strike franchise's mera×death: shinigami to boku no ijō na koi tv anime reveals main cast in new promo video",
+      "words": [
+        "anime",
+        "boku",
+        "cast",
+        "franchise's",
+        "ijō",
+        "in",
+        "koi",
+        "main",
+        "mera×death:",
+        "monster",
+        "na",
+        "new",
+        "no",
+        "promo",
+        "reveals",
+        "shinigami",
+        "strike",
+        "to",
+        "tv",
+        "video"
+      ],
+      "posted_utc": "2026-12-03T10:32:01Z"
     }
   ],
   "seen_at": {
@@ -2078,7 +2106,9 @@
     "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": "2026-12-03T09:50:50Z",
     "f6e712f10a9986ba8f505090452caa589aec2c83cacfe6fc6a26a923362f4cd7": "2026-12-03T10:06:19Z",
     "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9": "2026-12-03T10:10:55Z",
-    "fe74909d22c574faab2e3321282f2f41d414e3d4b67d366c6517b21a099f4f1c": "2026-12-03T10:26:28Z"
+    "fe74909d22c574faab2e3321282f2f41d414e3d4b67d366c6517b21a099f4f1c": "2026-12-03T10:26:28Z",
+    "430a1946112f87cfa029c8ce7ca181401322a2041f6b96c02f85dd7cf3470d31": "2026-12-03T10:31:57Z",
+    "582403350a132bc8d59813e0cf4cd6625b9fd399393e9d13f969a03c995021f4": "2026-12-03T10:31:57Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2199,6 +2229,7 @@
     "40a05438f311d545b5f9cbc983351733c48e48a9b6eadf4a84a5eea03e1ebd1a",
     "427146068bbf53366e581621c2fa908a51a61be7dc0ff969a285a189f8d7b122",
     "42d41affbf32eb800324c97536188d81e28e5b279809a64b0237d38a501cf42c",
+    "430a1946112f87cfa029c8ce7ca181401322a2041f6b96c02f85dd7cf3470d31",
     "434fc5a541586fc125746d1d11286b47c7c7ff542aa3a481097c5f9613cd73e1",
     "4369df0051cbddbf3beffabe62a5ded45308db8571d7f7ee5e7285ebfdb2737e",
     "43a0bae4b1fbe749aae31090c697900e678fc4345c7235f531c9c6a4768e4f78",
@@ -2233,6 +2264,7 @@
     "565ad2fae0ade0916d16b2fc362d7fb980a72c708317c90c7d7418130b360249",
     "565eabd09f0c1b1c7d0abcdd890e9a8dea3430820949883ed030387aa67b54b3",
     "579fc95f106ea8c15bc7197845dba424d8137bcfebbc7253616ce43d25390cb9",
+    "582403350a132bc8d59813e0cf4cd6625b9fd399393e9d13f969a03c995021f4",
     "585439d95ed5f67891b5d051641fd957f96406605a066d4072b75281ed95125d",
     "58e58fdf104c07952dcca3b852dc7b18482f12b12aeab47f735504dd745585e7",
     "598188ba49328e87f4b5be36af32a7316fc29cb47e497d4dfd41fa6755d17f94",
@@ -2793,7 +2825,8 @@
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
       "2026-12-03T09:50:53Z",
-      "2026-12-03T10:10:58Z"
+      "2026-12-03T10:10:58Z",
+      "2026-12-03T10:32:01Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2951,7 +2984,8 @@
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
       "2026-12-03T09:50:53Z",
-      "2026-12-03T10:10:58Z"
+      "2026-12-03T10:10:58Z",
+      "2026-12-03T10:32:01Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3109,7 +3143,8 @@
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
       "2026-12-03T09:50:53Z",
-      "2026-12-03T10:10:58Z"
+      "2026-12-03T10:10:58Z",
+      "2026-12-03T10:32:01Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3267,7 +3302,8 @@
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
       "2026-12-03T09:50:53Z",
-      "2026-12-03T10:10:58Z"
+      "2026-12-03T10:10:58Z",
+      "2026-12-03T10:32:01Z"
     ]
   },
   "version": 2
