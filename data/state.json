@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 18898,
+    "duplicates_total": 18976,
     "hold_total": 91,
-    "posts_today": 7,
+    "posts_today": 8,
     "posts_today_date": "2026-12-03",
-    "posts_total": 158,
-    "rejected_total": 3967
+    "posts_total": 159,
+    "rejected_total": 3981
   },
-  "last_fetch_utc": "2026-12-03T16:00:57Z",
-  "last_publish_utc": "2026-12-03T15:11:02Z",
+  "last_fetch_utc": "2026-12-03T16:20:56Z",
+  "last_publish_utc": "2026-12-03T16:20:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -173,7 +173,8 @@
     "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": 163,
     "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9": 164,
     "430a1946112f87cfa029c8ce7ca181401322a2041f6b96c02f85dd7cf3470d31": 165,
-    "ae550b8b784c7fe1de40f156a76e3c59349de17323e512fed9cb877ff79ba305": 166
+    "ae550b8b784c7fe1de40f156a76e3c59349de17323e512fed9cb877ff79ba305": 166,
+    "d3252f412a0015de138015bc055c95f75cbe4070cd39d405ec92073a6ce4d9f7": 167
   },
   "posted_message_ids": [
     6,
@@ -333,7 +334,8 @@
     163,
     164,
     165,
-    166
+    166,
+    167
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1653,6 +1655,23 @@
         "serialization"
       ],
       "posted_utc": "2026-12-03T15:11:02Z"
+    },
+    {
+      "title_norm": "30th detective conan film's teaser hints return to fateful tropical land",
+      "words": [
+        "30th",
+        "conan",
+        "detective",
+        "fateful",
+        "film's",
+        "hints",
+        "land",
+        "return",
+        "teaser",
+        "to",
+        "tropical"
+      ],
+      "posted_utc": "2026-12-03T16:20:59Z"
     }
   ],
   "seen_at": {
@@ -2104,7 +2123,10 @@
     "a636d30748d55f3292c51d663ad13a91c43be0475455cc22b3bcf5cac730ad94": "2026-12-03T14:50:55Z",
     "903ce4e7a9f74d4438700d103c87a4769b4689dc5a5312fe3833150b389f12bf": "2026-12-03T15:06:10Z",
     "ae550b8b784c7fe1de40f156a76e3c59349de17323e512fed9cb877ff79ba305": "2026-12-03T15:10:59Z",
-    "60abf2db24acfddec8e242edf246ede8537bd50c43999bc7b00c3ad69bab3bd8": "2026-12-03T15:26:36Z"
+    "60abf2db24acfddec8e242edf246ede8537bd50c43999bc7b00c3ad69bab3bd8": "2026-12-03T15:26:36Z",
+    "df37a01fb80f08e780865657ec9c56b03f77e2b79b105c4332f872dbfea66436": "2026-12-03T16:20:56Z",
+    "d3252f412a0015de138015bc055c95f75cbe4070cd39d405ec92073a6ce4d9f7": "2026-12-03T16:20:56Z",
+    "c9a8642db8878f7bcbb373c78aca900bc79ccb554e1b8b24e6744670039ad075": "2026-12-03T16:20:56Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2453,6 +2475,7 @@
     "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8",
     "c787674791e3243040eacf353aa505fe1a7e4d3b55275c37fa6d1d68f69fd057",
     "c8bff113fba8a0586c558121b8ed6af8e2d0c21cc56c376d9db54f7be267aa3c",
+    "c9a8642db8878f7bcbb373c78aca900bc79ccb554e1b8b24e6744670039ad075",
     "ca2bdd6c3f06083a4c7744eaf8026169853d7d4c9b6f911219b67ebfb7e1fd83",
     "cb36ae53f87989b0a51432aafaf02b971914f5c97b7e5c2041c804f0a236f20e",
     "cb9e0b6df25f607b3c549e4b7be427cdb78e334422e10d71dcb2d9db3945416c",
@@ -2480,6 +2503,7 @@
     "d232aeb252ea89472166c208f66d6be358f331d8ee8c54154da138f889e93d8a",
     "d2a0f66041f46ba7135b79ac18a11ac2f7412a3800428a08e589b94ea6498472",
     "d3242b4c403b4f91251add7094f35bf9c503abd80e60b2ebfe18b3de2ea981e6",
+    "d3252f412a0015de138015bc055c95f75cbe4070cd39d405ec92073a6ce4d9f7",
     "d33031a94c60d7700933502c3fe3dda60fc1d4e58ff98fb96e26a7ac159f8d5b",
     "d38622bb4143e2ad1fc8c6e1b1ce32dff234fca343e04f7b53095e07ecfb2606",
     "d47262355e1247e2b4aad2742ee98d342db2a62070ace61196feb185c1a9da54",
@@ -2499,6 +2523,7 @@
     "ddf8955470a2b0910cea7a982b99e050fcdb156792e0a0f6b7dc41ec551ace37",
     "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4",
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb",
+    "df37a01fb80f08e780865657ec9c56b03f77e2b79b105c4332f872dbfea66436",
     "e05099ec7b2ae0e05cf398bb3fb8a7f35faf353f9587ec1e0ef989205f0aa2f2",
     "e11893dc6d6b756c62edf33aef01594889157db6cf14f052d22e4e0f098478d6",
     "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891",
@@ -2834,7 +2859,8 @@
       "2026-12-03T09:50:53Z",
       "2026-12-03T10:10:58Z",
       "2026-12-03T10:32:01Z",
-      "2026-12-03T15:11:02Z"
+      "2026-12-03T15:11:02Z",
+      "2026-12-03T16:20:59Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2994,7 +3020,8 @@
       "2026-12-03T09:50:53Z",
       "2026-12-03T10:10:58Z",
       "2026-12-03T10:32:01Z",
-      "2026-12-03T15:11:02Z"
+      "2026-12-03T15:11:02Z",
+      "2026-12-03T16:20:59Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3154,7 +3181,8 @@
       "2026-12-03T09:50:53Z",
       "2026-12-03T10:10:58Z",
       "2026-12-03T10:32:01Z",
-      "2026-12-03T15:11:02Z"
+      "2026-12-03T15:11:02Z",
+      "2026-12-03T16:20:59Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3314,7 +3342,8 @@
       "2026-12-03T09:50:53Z",
       "2026-12-03T10:10:58Z",
       "2026-12-03T10:32:01Z",
-      "2026-12-03T15:11:02Z"
+      "2026-12-03T15:11:02Z",
+      "2026-12-03T16:20:59Z"
     ]
   },
   "version": 2
