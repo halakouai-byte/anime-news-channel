@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 17906,
+    "duplicates_total": 17980,
     "hold_total": 89,
-    "posts_today": 4,
+    "posts_today": 5,
     "posts_today_date": "2026-12-03",
-    "posts_total": 155,
-    "rejected_total": 3785
+    "posts_total": 156,
+    "rejected_total": 3799
   },
-  "last_fetch_utc": "2026-12-03T10:06:20Z",
-  "last_publish_utc": "2026-12-03T09:50:53Z",
+  "last_fetch_utc": "2026-12-03T10:10:55Z",
+  "last_publish_utc": "2026-12-03T10:10:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -170,7 +170,8 @@
     "b5baaabc445d1c8d9c1f9ce2c16cb4a60a3964fe517c41f9a6912cef07689648": 160,
     "40a05438f311d545b5f9cbc983351733c48e48a9b6eadf4a84a5eea03e1ebd1a": 161,
     "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": 162,
-    "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": 163
+    "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": 163,
+    "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9": 164
   },
   "posted_message_ids": [
     6,
@@ -327,7 +328,8 @@
     160,
     161,
     162,
-    163
+    163,
+    164
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1624,6 +1626,20 @@
         "wa"
       ],
       "posted_utc": "2026-12-03T09:50:53Z"
+    },
+    {
+      "title_norm": "manga 'reincarnation no kaben' concludes with 26th volume",
+      "words": [
+        "'reincarnation",
+        "26th",
+        "concludes",
+        "kaben'",
+        "manga",
+        "no",
+        "volume",
+        "with"
+      ],
+      "posted_utc": "2026-12-03T10:10:58Z"
     }
   ],
   "seen_at": {
@@ -2060,7 +2076,8 @@
     "2bcb205d33100b17155b83c56ffb0a3913fe1ae1ee4ddb7ba3cc48402cb5149b": "2026-12-03T09:30:51Z",
     "95cd6745440d148bf49809089aa394a3350d763bc3fd87a14c16524ea4ecd32f": "2026-12-03T09:46:22Z",
     "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4": "2026-12-03T09:50:50Z",
-    "f6e712f10a9986ba8f505090452caa589aec2c83cacfe6fc6a26a923362f4cd7": "2026-12-03T10:06:19Z"
+    "f6e712f10a9986ba8f505090452caa589aec2c83cacfe6fc6a26a923362f4cd7": "2026-12-03T10:06:19Z",
+    "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9": "2026-12-03T10:10:55Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2233,6 +2250,7 @@
     "612aad7fa463ef2c15647c548aa504bc86d10dec992249705ebaebc4dcf5186d",
     "6148b7e319973aae07941a14765045e6b6c2a8cc09c2167f5d76f18701e725d7",
     "619d1017f31c801737833541eb85f7159c27db7d1a3b59e676680fc4298b6ae4",
+    "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9",
     "64f929ec3eefbe64146b4af8fff1acc824194ead7c239de748fdc22f7226d077",
     "659466f9ab04d82fa96858dc1bbb47012515a14ebcb0b32112bf8e6cfbf8503c",
     "65c3a01149fef3d1ebad659f140a7e80c1bab3d95432d528a189a8bc92c2f3e8",
@@ -2772,7 +2790,8 @@
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
-      "2026-12-03T09:50:53Z"
+      "2026-12-03T09:50:53Z",
+      "2026-12-03T10:10:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -2929,7 +2948,8 @@
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
-      "2026-12-03T09:50:53Z"
+      "2026-12-03T09:50:53Z",
+      "2026-12-03T10:10:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3086,7 +3106,8 @@
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
-      "2026-12-03T09:50:53Z"
+      "2026-12-03T09:50:53Z",
+      "2026-12-03T10:10:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3243,7 +3264,8 @@
       "2026-12-03T00:48:59Z",
       "2026-12-03T03:40:56Z",
       "2026-12-03T09:30:54Z",
-      "2026-12-03T09:50:53Z"
+      "2026-12-03T09:50:53Z",
+      "2026-12-03T10:10:58Z"
     ]
   },
   "version": 2
