@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 18819,
+    "duplicates_total": 18898,
     "hold_total": 91,
     "posts_today": 7,
     "posts_today_date": "2026-12-03",
     "posts_total": 158,
-    "rejected_total": 3953
+    "rejected_total": 3967
   },
-  "last_fetch_utc": "2026-12-03T15:26:36Z",
+  "last_fetch_utc": "2026-12-03T16:00:57Z",
   "last_publish_utc": "2026-12-03T15:11:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -337,21 +337,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "manga 'isekai kuimetsu no same' receives tv anime adaptation",
-      "words": [
-        "'isekai",
-        "adaptation",
-        "anime",
-        "kuimetsu",
-        "manga",
-        "no",
-        "receives",
-        "same'",
-        "tv"
-      ],
-      "posted_utc": "2026-11-26T15:47:00Z"
-    },
     {
       "title_norm": "'giant ojousama' reveals additional cast, character promo",
       "words": [
