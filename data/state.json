@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 19554,
+    "duplicates_total": 19638,
     "hold_total": 92,
-    "posts_today": 10,
+    "posts_today": 11,
     "posts_today_date": "2026-12-03",
-    "posts_total": 161,
-    "rejected_total": 4073
+    "posts_total": 162,
+    "rejected_total": 4087
   },
-  "last_fetch_utc": "2026-12-03T19:23:03Z",
-  "last_publish_utc": "2026-12-03T19:01:02Z",
+  "last_fetch_utc": "2026-12-03T20:00:57Z",
+  "last_publish_utc": "2026-12-03T20:00:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -176,7 +176,8 @@
     "ae550b8b784c7fe1de40f156a76e3c59349de17323e512fed9cb877ff79ba305": 166,
     "d3252f412a0015de138015bc055c95f75cbe4070cd39d405ec92073a6ce4d9f7": 167,
     "275a60f9c431f3a5f25dcec7ee54f3f86dc40a43f95ab64f8ed772a93432d0d2": 168,
-    "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": 169
+    "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": 169,
+    "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": 170
   },
   "posted_message_ids": [
     6,
@@ -339,7 +340,8 @@
     166,
     167,
     168,
-    169
+    169,
+    170
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1696,6 +1698,21 @@
         "the"
       ],
       "posted_utc": "2026-12-03T19:01:02Z"
+    },
+    {
+      "title_norm": "firefly wedding's oreco tachibana's new manga launches in december",
+      "words": [
+        "december",
+        "firefly",
+        "in",
+        "launches",
+        "manga",
+        "new",
+        "oreco",
+        "tachibana's",
+        "wedding's"
+      ],
+      "posted_utc": "2026-12-03T20:00:59Z"
     }
   ],
   "seen_at": {
@@ -2155,7 +2172,8 @@
     "c6f63fc0a5611e6298ef5ee23bed69370e39314fc8668cfa93966f2f75481e6f": "2026-12-03T17:01:07Z",
     "879dc164af68012f0a8e229e4e0ead288214ec5bb36e9c978a280df292d938fd": "2026-12-03T18:01:11Z",
     "8f775f165de40d002e17e79368ca32ad2965a2ddc548b12c996fec295ca9945c": "2026-12-03T18:01:11Z",
-    "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": "2026-12-03T19:00:57Z"
+    "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": "2026-12-03T19:00:57Z",
+    "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": "2026-12-03T20:00:57Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2430,6 +2448,7 @@
     "97abd302f462de3216b394522b2f2d2cae00375499fb2e31b6a279ffb7883fdc",
     "9a215cb7cc6970adbf787da2166b8d5164ef7ad471b593fe0da50306ece6a8a0",
     "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5",
+    "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c",
     "9d0d7228c82d4e01c1116a8526448976eb8f96520676c7c059c462bd03e153e3",
     "9d6c79dec859769a93ae560aa84b36b4ea938cf8956879c2d68113f197c3354c",
     "9dc5b6296405b249fa7aa05812b7a22c475d57082136b075cc77325aa9d723bc",
@@ -2896,7 +2915,8 @@
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
-      "2026-12-03T19:01:02Z"
+      "2026-12-03T19:01:02Z",
+      "2026-12-03T20:00:59Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3059,7 +3079,8 @@
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
-      "2026-12-03T19:01:02Z"
+      "2026-12-03T19:01:02Z",
+      "2026-12-03T20:00:59Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3222,7 +3243,8 @@
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
-      "2026-12-03T19:01:02Z"
+      "2026-12-03T19:01:02Z",
+      "2026-12-03T20:00:59Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3385,7 +3407,8 @@
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
-      "2026-12-03T19:01:02Z"
+      "2026-12-03T19:01:02Z",
+      "2026-12-03T20:00:59Z"
     ]
   },
   "version": 2
