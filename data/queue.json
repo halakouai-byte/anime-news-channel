@@ -9890,6 +9890,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-03T07:58:52Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51900",
+      "hash": "27915f50b539622bc949152f45f79aea8787b605cacce7f3c0b0467dabf49466",
+      "story_key": null,
+      "title": "BAKI-DOU: The Invincible Samurai Part 2 Reveals New Trailer for Baki vs. Musashi Final Battle",
+      "link": "https://animetv-jp.net/baki-dou-the-invincible-samurai-part-2-reveals-new-trailer-for-baki-vs-musashi-final-battle",
+      "summary": "The BAKI-DOU: The Invincible Samurai anime has released a new trailer for Part 2, announcing the start of the final battle between Baki Hanma and Musashi Miyamoto. Part 2 premiered on Netflix on June 18, 2026, before beginning its Japanese TV broadcast on October 4. The anime is based on Keisuke Itagaki‘s Baki-Dou manga, part […] L’article BAKI-DOU: The Invincible Samurai Part 2 Reveals New Trailer for Baki vs. Musashi Final Battle est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-03T08:13:28+00:00",
+      "category": "فصل جدید",
+      "category_score": 4,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-03T08:14:56Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
