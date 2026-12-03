@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 19385,
+    "duplicates_total": 19469,
     "hold_total": 92,
-    "posts_today": 9,
+    "posts_today": 10,
     "posts_today_date": "2026-12-03",
-    "posts_total": 160,
-    "rejected_total": 4047
+    "posts_total": 161,
+    "rejected_total": 4060
   },
-  "last_fetch_utc": "2026-12-03T18:16:58Z",
-  "last_publish_utc": "2026-12-03T16:41:00Z",
+  "last_fetch_utc": "2026-12-03T19:00:58Z",
+  "last_publish_utc": "2026-12-03T19:01:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -175,7 +175,8 @@
     "430a1946112f87cfa029c8ce7ca181401322a2041f6b96c02f85dd7cf3470d31": 165,
     "ae550b8b784c7fe1de40f156a76e3c59349de17323e512fed9cb877ff79ba305": 166,
     "d3252f412a0015de138015bc055c95f75cbe4070cd39d405ec92073a6ce4d9f7": 167,
-    "275a60f9c431f3a5f25dcec7ee54f3f86dc40a43f95ab64f8ed772a93432d0d2": 168
+    "275a60f9c431f3a5f25dcec7ee54f3f86dc40a43f95ab64f8ed772a93432d0d2": 168,
+    "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": 169
   },
   "posted_message_ids": [
     6,
@@ -337,7 +338,8 @@
     165,
     166,
     167,
-    168
+    168,
+    169
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1677,6 +1679,23 @@
         "three"
       ],
       "posted_utc": "2026-12-03T16:41:00Z"
+    },
+    {
+      "title_norm": "men of the harem live-action series set for 2027 netflix release",
+      "words": [
+        "2027",
+        "for",
+        "harem",
+        "live-action",
+        "men",
+        "netflix",
+        "of",
+        "release",
+        "series",
+        "set",
+        "the"
+      ],
+      "posted_utc": "2026-12-03T19:01:02Z"
     }
   ],
   "seen_at": {
@@ -2135,7 +2154,8 @@
     "275a60f9c431f3a5f25dcec7ee54f3f86dc40a43f95ab64f8ed772a93432d0d2": "2026-12-03T16:40:57Z",
     "c6f63fc0a5611e6298ef5ee23bed69370e39314fc8668cfa93966f2f75481e6f": "2026-12-03T17:01:07Z",
     "879dc164af68012f0a8e229e4e0ead288214ec5bb36e9c978a280df292d938fd": "2026-12-03T18:01:11Z",
-    "8f775f165de40d002e17e79368ca32ad2965a2ddc548b12c996fec295ca9945c": "2026-12-03T18:01:11Z"
+    "8f775f165de40d002e17e79368ca32ad2965a2ddc548b12c996fec295ca9945c": "2026-12-03T18:01:11Z",
+    "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": "2026-12-03T19:00:57Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2554,6 +2574,7 @@
     "eab11866221596bcc3d51f2b02803cd6c8c3187bcb818b92fd1295b908e8ce60",
     "eb276ddbd04f199b6486708a8be036980489245f0b51c6f07b58b4efdf0c81d6",
     "eb75ebe4c4fef35762907b06fc826d6d43eb8fb147afbcf464feda10e07cce48",
+    "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc",
     "ecdf12bcf1bbb6a2cda331c9378d1ef18b808510f97662a811cf86992f3dc170",
     "ed268079df07b696c4ea846498777f9b5a8755776c4591c4f4b59d984e547dd7",
     "ed7de51314dfe6e666fd0687b1fdfeb5bc8bced2ff0c85165878b7915637042f",
@@ -2874,7 +2895,8 @@
       "2026-12-03T10:32:01Z",
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
-      "2026-12-03T16:41:00Z"
+      "2026-12-03T16:41:00Z",
+      "2026-12-03T19:01:02Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3036,7 +3058,8 @@
       "2026-12-03T10:32:01Z",
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
-      "2026-12-03T16:41:00Z"
+      "2026-12-03T16:41:00Z",
+      "2026-12-03T19:01:02Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3198,7 +3221,8 @@
       "2026-12-03T10:32:01Z",
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
-      "2026-12-03T16:41:00Z"
+      "2026-12-03T16:41:00Z",
+      "2026-12-03T19:01:02Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3360,7 +3384,8 @@
       "2026-12-03T10:32:01Z",
       "2026-12-03T15:11:02Z",
       "2026-12-03T16:20:59Z",
-      "2026-12-03T16:41:00Z"
+      "2026-12-03T16:41:00Z",
+      "2026-12-03T19:01:02Z"
     ]
   },
   "version": 2
