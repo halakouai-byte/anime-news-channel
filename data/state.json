@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 16724,
+    "duplicates_total": 16789,
     "hold_total": 86,
     "posts_today": 1,
     "posts_today_date": "2026-12-03",
     "posts_total": 152,
-    "rejected_total": 3538
+    "rejected_total": 3553
   },
-  "last_fetch_utc": "2026-12-03T01:55:03Z",
+  "last_fetch_utc": "2026-12-03T03:00:01Z",
   "last_publish_utc": "2026-12-03T00:48:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -325,20 +325,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'sasaki to pii-chan season 2' unveils additional cast",
-      "words": [
-        "'sasaki",
-        "2'",
-        "additional",
-        "cast",
-        "pii-chan",
-        "season",
-        "to",
-        "unveils"
-      ],
-      "posted_utc": "2026-11-26T02:56:55Z"
-    },
     {
       "title_norm": "1st witch on the holy night film opens at #2",
       "words": [
