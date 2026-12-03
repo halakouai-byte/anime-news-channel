@@ -10386,8 +10386,8 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-03T16:20:56Z"
     },
     {
@@ -10433,8 +10433,8 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-03T16:20:56Z"
     },
     {
@@ -10461,6 +10461,28 @@
       "message_id": 168,
       "posted_utc": "2026-12-03T16:41:00Z",
       "caption": "Jump+ Shorts؛ انیمه تازه\n\nخبر تازه از Jump+ Shorts رسید و این‌بار خبر، انیمه تازه است.\n\nاین خبر را MyAnimeList News منتشر کرده است؛ اثر برای ۲۰۲۷ اعلام شده است و جزئیات بیشتر در گزارش MyAnimeList News آمده است. Jump+ Shorts از آن آثاری است که هر خبر تازه‌اش در دنیای انیمه بازتاب دارد؛ این اعلام هم از همان جنس خبرهاست و نشان می‌دهد عوامل ساخت هنوز برای این اثر برنامه دارند.\n\nچرا مهم است؟ چون تایید انیمه تازه یعنی دنیای Jump+ Shorts بزرگ‌تر می‌شود و بخشی که مدت‌ها درباره‌اش حرف زده می‌شد، حالا واقعا ساخته می‌شود.\n\nمنبع: MyAnimeList News\nhttps://myanimelist.net/news/75015384\n\n#انیمه #JumpShorts #مانگا"
+    },
+    {
+      "guid": "https://www.siliconera.com/?p=1128233",
+      "hash": "c6f63fc0a5611e6298ef5ee23bed69370e39314fc8668cfa93966f2f75481e6f",
+      "story_key": null,
+      "title": "Pokemon Pokopia Delibird Events Appear for Christmas and New Year’s",
+      "link": "https://siliconera.com/pokemon-pokopia-delibird-events-appear-for-christmas-and-new-years",
+      "summary": "In honor of both Christmas and New Year's, Pokemon Pokopia is getting a two-part Delibird event.",
+      "source": "Siliconera",
+      "source_name": "Siliconera",
+      "tier": 1,
+      "pubDate": "2026-12-03T17:00:00+00:00",
+      "category": "رویداد",
+      "category_score": 2,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-03T17:01:07Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
