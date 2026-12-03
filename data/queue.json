@@ -9868,6 +9868,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-03T07:46:54Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51896",
+      "hash": "8e254640ae3d622cc460331018d47def7e55a2f4545af812581fcfacb6ce0d6a",
+      "story_key": null,
+      "title": "THE ISEKAI DOCTOR Anime Reveals July 2027 Premiere, Cast and Teaser Trailer",
+      "link": "https://animetv-jp.net/the-isekai-doctor-anime-reveals-july-2027-premiere-cast-and-teaser-trailer",
+      "summary": "The TV anime adaptation of THE ISEKAI DOCTOR Any sufficiently advanced medical science is indistinguishable from magic will premiere in July 2027. A teaser trailer and visual have also been released, along with the main animation staff details. Teaser Trailer: Teaser Visual: CAST:Daiki Yamashita as Yuito AmamiYukimi Hayase as Coroneh CAST:Director: Kazuya IchikawaSeries Composition: domericaCharacter […] L’article THE ISEKAI DOCTOR Anime Reveals July 2027 Premiere, Cast and Teaser Trailer est ap",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-03T07:58:24+00:00",
+      "category": "تریلر",
+      "category_score": 7,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-03T07:58:52Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",

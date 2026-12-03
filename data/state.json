@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 17419,
+    "duplicates_total": 17493,
     "hold_total": 89,
     "posts_today": 2,
     "posts_today_date": "2026-12-03",
     "posts_total": 153,
-    "rejected_total": 3687
+    "rejected_total": 3701
   },
-  "last_fetch_utc": "2026-12-03T07:46:55Z",
+  "last_fetch_utc": "2026-12-03T07:58:53Z",
   "last_publish_utc": "2026-12-03T03:40:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -327,29 +327,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "live-action 'kekkon shimashō, koi suru mae ni' series reveals cast, theme song artists, january 2027 streaming debut",
-      "words": [
-        "'kekkon",
-        "2027",
-        "artists,",
-        "cast,",
-        "debut",
-        "january",
-        "koi",
-        "live-action",
-        "mae",
-        "ni'",
-        "reveals",
-        "series",
-        "shimashō,",
-        "song",
-        "streaming",
-        "suru",
-        "theme"
-      ],
-      "posted_utc": "2026-11-26T07:56:57Z"
-    },
     {
       "title_norm": "black clover season 2 episode 9 preview images show yuno vs zenon",
       "words": [
@@ -2089,7 +2066,8 @@
     "43a0bae4b1fbe749aae31090c697900e678fc4345c7235f531c9c6a4768e4f78": "2026-12-03T06:30:55Z",
     "0cffcbab5eed1831217690a638a2d2f9c847124961500f2209443a6b64644653": "2026-12-03T06:30:55Z",
     "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8": "2026-12-03T07:40:56Z",
-    "d21c772e4faf2e0abd9ff9c192487e83e5d2b4467104697130426b58b2e92c9c": "2026-12-03T07:46:54Z"
+    "d21c772e4faf2e0abd9ff9c192487e83e5d2b4467104697130426b58b2e92c9c": "2026-12-03T07:46:54Z",
+    "8e254640ae3d622cc460331018d47def7e55a2f4545af812581fcfacb6ce0d6a": "2026-12-03T07:58:52Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2327,6 +2305,7 @@
     "8ab91e9faf64125d279382a7a3377e829b4b27da6628b3f3d4af987bc33220f3",
     "8b1bfac28b4551abcbb23f723228c7cf5d3307f18866080e8705d1ea012b724d",
     "8dd8b95d2d838dc0eadee4efda229d81d53d708f26d0a368a9a0be6267910b19",
+    "8e254640ae3d622cc460331018d47def7e55a2f4545af812581fcfacb6ce0d6a",
     "8e6bbf57e6f4d98f78f2e32fcf0bdc8772fa9472540b42966f1819968d6eb362",
     "8f30905ba34ae6c35c50a5893a526d7425bdb3234c21a97d9f9d03a6dedae085",
     "8fbd41f6a6d5122fc4657a111535aa6004c5e67e0ae6954c76272435e584d7b9",
