@@ -8514,7 +8514,7 @@
       "franchise_en": null,
       "priority_score": 60,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-01T13:33:24Z"
     },
@@ -11446,6 +11446,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T13:17:50Z"
+    },
+    {
+      "guid": "https://animecorner.me/genshin-impact-version-7-3-launches-december-16-introduces-anastasya-and-danica-as-teyvats-final-battle-begins/",
+      "hash": "7edc305f410b1ab708b0d4d4fed30a15cfd356b360daa4be75d6c7144684b4b2",
+      "story_key": null,
+      "title": "Genshin Impact Version 7.3 Launches December 16, Introduces Anastasya and Danica as Teyvat's Final Battle Begins",
+      "link": "https://animecorner.me/genshin-impact-version-7-3-launches-december-16-introduces-anastasya-and-danica-as-teyvats-final-battle-begins",
+      "summary": "HoYoverse has announced that Genshin Impact Version 7.3, titled \"The World She Loves,\" will…",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-04T13:50:35+00:00",
+      "category": "فصل جدید",
+      "category_score": 2,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 55,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-04T13:55:52Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
