@@ -168,3 +168,4 @@
 - 2026-12-04T12:25:57Z UTC (13 آذر 1405، تهران): posted message_id=181 guid=https://animecorner.me/witch-on-the-holy-night-movie-shares-new-post-release-trailer-featuring-original-games-ending-theme/ category=تریلر score=50 breaking=False latency_min=1.3
 - 2026-12-04T15:00:58Z UTC (13 آذر 1405، تهران): posted message_id=182 guid=https://animecorner.me/the-apothecary-diaries-season-3-reveals-anime-music-video-for-opening-theme-by-yorushika/ category=فصل جدید score=75 breaking=False latency_min=5.1
 - 2026-12-04T18:00:58Z UTC (13 آذر 1405، تهران): posted message_id=183 guid=https://animecorner.me/demon-slayer-gets-marugame-udon-collaboration-with-new-ufotable-illustrations-and-character-inspired-menu/ category=استودیو score=60 breaking=False latency_min=2.0
+- 2026-12-04T19:43:08Z UTC (13 آذر 1405، تهران): posted message_id=184 guid=https://www.animenewsnetwork.com/cms/.244347 category=فصل جدید score=45 breaking=False latency_min=88.1

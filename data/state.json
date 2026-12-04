@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 23788,
+    "duplicates_total": 23876,
     "hold_total": 101,
-    "posts_today": 13,
+    "posts_today": 14,
     "posts_today_date": "2026-12-04",
-    "posts_total": 175,
-    "rejected_total": 4846
+    "posts_total": 176,
+    "rejected_total": 4863
   },
-  "last_fetch_utc": "2026-12-04T18:21:21Z",
-  "last_publish_utc": "2026-12-04T18:00:58Z",
+  "last_fetch_utc": "2026-12-04T19:43:01Z",
+  "last_publish_utc": "2026-12-04T19:43:08Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -190,7 +190,8 @@
     "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": 180,
     "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd": 181,
     "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": 182,
-    "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4": 183
+    "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4": 183,
+    "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704": 184
   },
   "posted_message_ids": [
     6,
@@ -367,7 +368,8 @@
     180,
     181,
     182,
-    183
+    183,
+    184
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1818,6 +1820,19 @@
         "with"
       ],
       "posted_utc": "2026-12-04T18:00:58Z"
+    },
+    {
+      "title_norm": "new live-action hana-kimi series casts manahiro ishikawa",
+      "words": [
+        "casts",
+        "hana-kimi",
+        "ishikawa",
+        "live-action",
+        "manahiro",
+        "new",
+        "series"
+      ],
+      "posted_utc": "2026-12-04T19:43:08Z"
     }
   ],
   "seen_at": {
@@ -2325,7 +2340,8 @@
     "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": "2026-12-04T15:00:55Z",
     "680fc312c4a7a07dc49ed808444476cf3492a39c47bd32210e241dfa39b919bb": "2026-12-04T16:16:56Z",
     "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4": "2026-12-04T18:00:55Z",
-    "679c11f6714c3ad3b90ee0b2d08a5ae2c7b138f3d59b96f824abfee50fce5ac4": "2026-12-04T18:21:21Z"
+    "679c11f6714c3ad3b90ee0b2d08a5ae2c7b138f3d59b96f824abfee50fce5ac4": "2026-12-04T18:21:21Z",
+    "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704": "2026-12-04T19:43:01Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2672,6 +2688,7 @@
     "b013b4b1cbdf85c879af6e514aec401e5f93a5293d36fc99df5f53f4e43b52b9",
     "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39",
     "b0e67916f62ad734274ad058d3eab6bd9f228b956f85051e68e003d06a039782",
+    "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704",
     "b1c7f09db8597817d2cb8e1511c35eac1818e521c0a6912b58886b0e0513e6fc",
     "b2cbced28e68d26986e2009ccc20b21179fa9ef91e353076625159aeca112b05",
     "b34358c32a848dffbbeb6e3040d2d52e834d0255edb9af1a7ed21f4dccb82b49",
@@ -3140,7 +3157,8 @@
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
-      "2026-12-04T18:00:58Z"
+      "2026-12-04T18:00:58Z",
+      "2026-12-04T19:43:08Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3317,7 +3335,8 @@
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
-      "2026-12-04T18:00:58Z"
+      "2026-12-04T18:00:58Z",
+      "2026-12-04T19:43:08Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3494,7 +3513,8 @@
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
-      "2026-12-04T18:00:58Z"
+      "2026-12-04T18:00:58Z",
+      "2026-12-04T19:43:08Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3671,7 +3691,8 @@
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
-      "2026-12-04T18:00:58Z"
+      "2026-12-04T18:00:58Z",
+      "2026-12-04T19:43:08Z"
     ]
   },
   "version": 2
