@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 21712,
+    "duplicates_total": 21800,
     "hold_total": 96,
-    "posts_today": 6,
+    "posts_today": 7,
     "posts_today_date": "2026-12-04",
-    "posts_total": 168,
-    "rejected_total": 4478
+    "posts_total": 169,
+    "rejected_total": 4494
   },
-  "last_fetch_utc": "2026-12-04T08:15:57Z",
-  "last_publish_utc": "2026-12-04T08:16:02Z",
+  "last_fetch_utc": "2026-12-04T08:50:57Z",
+  "last_publish_utc": "2026-12-04T08:51:00Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -183,7 +183,8 @@
     "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91": 173,
     "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8": 174,
     "be3d79399ac4127a64560fca879cf8f766a96828fa6c13485c9bec01f5b938d5": 175,
-    "2784b9781a8abb65018f74af2a16c01088de92aa5cd27f8486381c626b64d289": 176
+    "2784b9781a8abb65018f74af2a16c01088de92aa5cd27f8486381c626b64d289": 176,
+    "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": 177
   },
   "posted_message_ids": [
     6,
@@ -353,7 +354,8 @@
     173,
     174,
     175,
-    176
+    176,
+    177
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1752,6 +1754,30 @@
         "with"
       ],
       "posted_utc": "2026-12-04T08:16:02Z"
+    },
+    {
+      "title_norm": "steel ball run jojo's bizarre adventure 4th stage trailer revealed, returns june 25, 2027 with new weekly episodes",
+      "words": [
+        "2027",
+        "25,",
+        "4th",
+        "adventure",
+        "ball",
+        "bizarre",
+        "episodes",
+        "jojo's",
+        "june",
+        "new",
+        "returns",
+        "revealed,",
+        "run",
+        "stage",
+        "steel",
+        "trailer",
+        "weekly",
+        "with"
+      ],
+      "posted_utc": "2026-12-04T08:51:00Z"
     }
   ],
   "seen_at": {
@@ -2236,7 +2262,9 @@
     "be3d79399ac4127a64560fca879cf8f766a96828fa6c13485c9bec01f5b938d5": "2026-12-04T06:02:53Z",
     "4d5f744c7f9b482ac9bf463ec7e709048a11219b68bdac39e00fc1de965c4518": "2026-12-04T06:02:53Z",
     "93f00115532be542914d3c2949c2bdb4eb64c4d15dc5cc1701547a89c13d4b89": "2026-12-04T06:55:52Z",
-    "2784b9781a8abb65018f74af2a16c01088de92aa5cd27f8486381c626b64d289": "2026-12-04T08:15:57Z"
+    "2784b9781a8abb65018f74af2a16c01088de92aa5cd27f8486381c626b64d289": "2026-12-04T08:15:57Z",
+    "9ab481de83dfa4870db01a7d6716f3a0c5ee4e8efdd0759be3c69779a12ae19a": "2026-12-04T08:50:56Z",
+    "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": "2026-12-04T08:50:56Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2263,6 +2291,7 @@
     "0e50b7047253f8901a7629c1d742ee9d4aff9cce5f4eb4ed2fc580a6ee038a0b",
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59",
     "10f45aaeda9786487c7797e9279fae883e409c40add4f84be115dc3e5756dc21",
+    "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb",
     "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944",
     "1363becc96a7ee82036dc9792d9ed703f2918e0e8c4698add3c00dfb1d0b9361",
     "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382",
@@ -2524,6 +2553,7 @@
     "97abd302f462de3216b394522b2f2d2cae00375499fb2e31b6a279ffb7883fdc",
     "9a215cb7cc6970adbf787da2166b8d5164ef7ad471b593fe0da50306ece6a8a0",
     "9a4ed1becb03d2341229f097ceeb15ab35aa3a14b8ac88bc19a8da757680cbf1",
+    "9ab481de83dfa4870db01a7d6716f3a0c5ee4e8efdd0759be3c69779a12ae19a",
     "9b032426dee87a99fcbb943c4d79b4971555a576fc94bd67715a9ba5582fafe5",
     "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c",
     "9d0d7228c82d4e01c1116a8526448976eb8f96520676c7c059c462bd03e153e3",
@@ -3013,7 +3043,8 @@
       "2026-12-04T04:35:56Z",
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
-      "2026-12-04T08:16:02Z"
+      "2026-12-04T08:16:02Z",
+      "2026-12-04T08:51:00Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3183,7 +3214,8 @@
       "2026-12-04T04:35:56Z",
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
-      "2026-12-04T08:16:02Z"
+      "2026-12-04T08:16:02Z",
+      "2026-12-04T08:51:00Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3353,7 +3385,8 @@
       "2026-12-04T04:35:56Z",
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
-      "2026-12-04T08:16:02Z"
+      "2026-12-04T08:16:02Z",
+      "2026-12-04T08:51:00Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3523,7 +3556,8 @@
       "2026-12-04T04:35:56Z",
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
-      "2026-12-04T08:16:02Z"
+      "2026-12-04T08:16:02Z",
+      "2026-12-04T08:51:00Z"
     ]
   },
   "version": 2
