@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 21360,
+    "duplicates_total": 21446,
     "hold_total": 96,
-    "posts_today": 4,
+    "posts_today": 5,
     "posts_today_date": "2026-12-04",
-    "posts_total": 166,
-    "rejected_total": 4414
+    "posts_total": 167,
+    "rejected_total": 4430
   },
-  "last_fetch_utc": "2026-12-04T05:05:50Z",
-  "last_publish_utc": "2026-12-04T05:05:52Z",
+  "last_fetch_utc": "2026-12-04T06:02:53Z",
+  "last_publish_utc": "2026-12-04T06:02:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -181,7 +181,8 @@
     "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": 171,
     "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00": 172,
     "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91": 173,
-    "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8": 174
+    "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8": 174,
+    "be3d79399ac4127a64560fca879cf8f766a96828fa6c13485c9bec01f5b938d5": 175
   },
   "posted_message_ids": [
     6,
@@ -349,23 +350,11 @@
     171,
     172,
     173,
-    174
+    174,
+    175
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "additional cast for 'shuiro no kamen' announced",
-      "words": [
-        "'shuiro",
-        "additional",
-        "announced",
-        "cast",
-        "for",
-        "kamen'",
-        "no"
-      ],
-      "posted_utc": "2026-11-27T05:57:38Z"
-    },
     {
       "title_norm": "'neko to ryuu 2nd season' reveals additional cast, opening theme, first promo, winter 2027 premiere",
       "words": [
@@ -1731,6 +1720,19 @@
         "worldwide"
       ],
       "posted_utc": "2026-12-04T05:05:52Z"
+    },
+    {
+      "title_norm": "manga 'kemono jihen' ends in two chapters",
+      "words": [
+        "'kemono",
+        "chapters",
+        "ends",
+        "in",
+        "jihen'",
+        "manga",
+        "two"
+      ],
+      "posted_utc": "2026-12-04T06:02:56Z"
     }
   ],
   "seen_at": {
@@ -2211,7 +2213,9 @@
     "cc39473644bec3bc1bb7500725a3dbb0f0977c298ee5b49de176da1680c4b5a9": "2026-12-04T05:05:49Z",
     "ba7d7f24da87e11c9d3a9219d08c1e4d9ffd6091356c5227f1783f05de4af919": "2026-12-04T05:05:49Z",
     "09c0c74641d0fee0176b050ab6f285ec0bb24b9ae7a45ab2f1f21ea974712661": "2026-12-04T05:05:49Z",
-    "eadf69851e1f12effb1a3003b17645f233ffd3ce1d2e40850b18ea16b6a186ab": "2026-12-04T05:05:49Z"
+    "eadf69851e1f12effb1a3003b17645f233ffd3ce1d2e40850b18ea16b6a186ab": "2026-12-04T05:05:49Z",
+    "be3d79399ac4127a64560fca879cf8f766a96828fa6c13485c9bec01f5b938d5": "2026-12-04T06:02:53Z",
+    "4d5f744c7f9b482ac9bf463ec7e709048a11219b68bdac39e00fc1de965c4518": "2026-12-04T06:02:53Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2356,6 +2360,7 @@
     "4be5a6bcb8694c8deca29b4926fc44fef5cc117e4c83dc3f1c903b271c290df6",
     "4c03f949ecccd4412c754e1c125b9bccb8cbfd58b33505464541b0885e1af692",
     "4c160152e3afd3af03f633476f37f84936ab29a5bc8e76b5574fb6bd6f734fb8",
+    "4d5f744c7f9b482ac9bf463ec7e709048a11219b68bdac39e00fc1de965c4518",
     "4dc2b8a24b9562d3db57a40438e09f16d007dd20f5820288f5c52c277b1a511f",
     "504f7ca1bf1f183ecc46607dbf9378f66a0e955b9fc0b43f245a9c65e8d374bc",
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
@@ -2556,6 +2561,7 @@
     "bc06815f9f919967b99a18291ab6e714b864486f0a8d4386826ed7276957e4dd",
     "bc28bb80e59f9f95620a34e1c2a7450118adfef577e3bc66b425a7604acaa6f3",
     "bd64dcc6b838835ab7f1747a19d045f544de541e960b9bb333c41bb138228393",
+    "be3d79399ac4127a64560fca879cf8f766a96828fa6c13485c9bec01f5b938d5",
     "bec3fcbb78efdeef4be5fba6b08a936a8cbdaed506a85aa8b9b07913c9f7cb85",
     "bedcaeae956f1b12014f0731795465350b3fc4ebbd94e65c2c41183cd438a9e3",
     "bf2c6b21ad39f60264e4379044a81876161b23d02d6aa58e1629864d8ce0f570",
@@ -2982,7 +2988,8 @@
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
       "2026-12-04T04:35:56Z",
-      "2026-12-04T05:05:52Z"
+      "2026-12-04T05:05:52Z",
+      "2026-12-04T06:02:56Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3150,7 +3157,8 @@
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
       "2026-12-04T04:35:56Z",
-      "2026-12-04T05:05:52Z"
+      "2026-12-04T05:05:52Z",
+      "2026-12-04T06:02:56Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3318,7 +3326,8 @@
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
       "2026-12-04T04:35:56Z",
-      "2026-12-04T05:05:52Z"
+      "2026-12-04T05:05:52Z",
+      "2026-12-04T06:02:56Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3486,7 +3495,8 @@
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
       "2026-12-04T04:35:56Z",
-      "2026-12-04T05:05:52Z"
+      "2026-12-04T05:05:52Z",
+      "2026-12-04T06:02:56Z"
     ]
   },
   "version": 2
