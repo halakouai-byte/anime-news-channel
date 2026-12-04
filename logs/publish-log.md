@@ -157,3 +157,4 @@
 - 2026-12-03T20:00:59Z UTC (12 آذر 1405، تهران): posted message_id=170 guid=https://www.animenewsnetwork.com/cms/.244422 category=مانگا و اقتباس score=60 breaking=False latency_min=46.0
 - 2026-12-04T01:19:16Z UTC (13 آذر 1405، تهران): posted message_id=171 guid=https://myanimelist.net/news/75016749?_location=rss category=مانگا و اقتباس score=50 breaking=False latency_min=15.1
 - 2026-12-04T03:43:01Z UTC (13 آذر 1405، تهران): posted message_id=172 guid=https://myanimelist.net/news/75017103?_location=rss category=فصل جدید score=50 breaking=False latency_min=8.1
+- 2026-12-04T04:35:56Z UTC (13 آذر 1405، تهران): posted message_id=173 guid=https://myanimelist.net/news/75010033?_location=rss category=فصل جدید score=50 breaking=False latency_min=2541.8

@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 21112,
+    "duplicates_total": 21194,
     "hold_total": 95,
-    "posts_today": 2,
+    "posts_today": 3,
     "posts_today_date": "2026-12-04",
-    "posts_total": 164,
-    "rejected_total": 4366
+    "posts_total": 165,
+    "rejected_total": 4382
   },
-  "last_fetch_utc": "2026-12-04T04:26:02Z",
-  "last_publish_utc": "2026-12-04T03:43:01Z",
+  "last_fetch_utc": "2026-12-04T04:35:53Z",
+  "last_publish_utc": "2026-12-04T04:35:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -179,7 +179,8 @@
     "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": 169,
     "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": 170,
     "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": 171,
-    "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00": 172
+    "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00": 172,
+    "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91": 173
   },
   "posted_message_ids": [
     6,
@@ -345,24 +346,11 @@
     169,
     170,
     171,
-    172
+    172,
+    173
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'hinagiku no jinsei' announces additional staff, 2027 delays",
-      "words": [
-        "'hinagiku",
-        "2027",
-        "additional",
-        "announces",
-        "delays",
-        "jinsei'",
-        "no",
-        "staff,"
-      ],
-      "posted_utc": "2026-11-27T04:47:16Z"
-    },
     {
       "title_norm": "additional cast for 'shuiro no kamen' announced",
       "words": [
@@ -1714,6 +1702,17 @@
         "staff,"
       ],
       "posted_utc": "2026-12-04T03:43:01Z"
+    },
+    {
+      "title_norm": "'gensou suikoden' unveils supporting cast",
+      "words": [
+        "'gensou",
+        "cast",
+        "suikoden'",
+        "supporting",
+        "unveils"
+      ],
+      "posted_utc": "2026-12-04T04:35:56Z"
     }
   ],
   "seen_at": {
@@ -2187,7 +2186,9 @@
     "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00": "2026-12-04T03:42:57Z",
     "d8abc00d84e8f97ead7034933246fb46d25e26eceeb9df1358bb5eb09bde3775": "2026-12-04T04:00:55Z",
     "c1875a47e42e14de90f818c87fe46b00a414f443c3da80f5c7ee1285f748c847": "2026-12-04T04:26:01Z",
-    "1d27bcbd5b0306b5013d74d55472192690f52ae303f4873aaac69b5f3952d389": "2026-12-04T04:26:01Z"
+    "1d27bcbd5b0306b5013d74d55472192690f52ae303f4873aaac69b5f3952d389": "2026-12-04T04:26:01Z",
+    "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91": "2026-12-04T04:35:52Z",
+    "5d1ac42040e632032f7aad0f890c2a238eae9fd42e77a7d7604f17a0c4e29395": "2026-12-04T04:35:52Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2353,6 +2354,7 @@
     "598188ba49328e87f4b5be36af32a7316fc29cb47e497d4dfd41fa6755d17f94",
     "5a01584e76b7f213e1db4472e418a9c43fc110a1fdef9de344a8127ddbf5930e",
     "5a529042a3a3aad529d5157135805871b3c0d303a183e94ba6cc528686424f90",
+    "5d1ac42040e632032f7aad0f890c2a238eae9fd42e77a7d7604f17a0c4e29395",
     "5d1f0e59a777b35c85938873bfdc1be3cf7485e2d0bca454730921ee5fd0f118",
     "5d2bef217e451b99415ea1f29744a95d408b49725f010032dd1d0ad326496e8e",
     "5d49ff92f644e290774c24819fb2202c5fbe92c4c1fb91ed575d0c2c49a42bb5",
@@ -2414,6 +2416,7 @@
     "79c21e807991a675372de66acb472d5b495945a138165feb701fa6a657efb1dd",
     "7a1940e6c7c64485c8a2a8d7f1aa7fea1fb0752e8c5f3f8bb2a520f45168ae13",
     "7a2361b24db1fe34f532175d50e7e35739aa7f59d7ddba1b909bc815f090b208",
+    "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91",
     "7bb5702f82cd19f7de3bcd36dd339520f9d917a460602b74e90bf82da44d944b",
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b",
     "7c24bca63d41ba9fc0ca79709a52f33970b7366ec86e2e1d2cf3b1114f1586a4",
@@ -2778,6 +2781,10 @@
     "one piece|trailer|10394": {
       "message_id": 158,
       "posted_utc": "2026-12-02T15:46:30Z"
+    },
+    "mushoku tensei|casting|10394": {
+      "message_id": 173,
+      "posted_utc": "2026-12-04T04:35:56Z"
     }
   },
   "template_usage_7d": {
@@ -2945,7 +2952,8 @@
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
-      "2026-12-04T03:43:01Z"
+      "2026-12-04T03:43:01Z",
+      "2026-12-04T04:35:56Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3111,7 +3119,8 @@
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
-      "2026-12-04T03:43:01Z"
+      "2026-12-04T03:43:01Z",
+      "2026-12-04T04:35:56Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3277,7 +3286,8 @@
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
-      "2026-12-04T03:43:01Z"
+      "2026-12-04T03:43:01Z",
+      "2026-12-04T04:35:56Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3443,7 +3453,8 @@
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
-      "2026-12-04T03:43:01Z"
+      "2026-12-04T03:43:01Z",
+      "2026-12-04T04:35:56Z"
     ]
   },
   "version": 2
