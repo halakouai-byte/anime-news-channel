@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 20389,
+    "duplicates_total": 20468,
     "hold_total": 94,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-12-04",
-    "posts_total": 162,
-    "rejected_total": 4222
+    "posts_total": 163,
+    "rejected_total": 4238
   },
-  "last_fetch_utc": "2026-12-04T00:37:41Z",
-  "last_publish_utc": "2026-12-03T20:00:59Z",
+  "last_fetch_utc": "2026-12-04T01:19:13Z",
+  "last_publish_utc": "2026-12-04T01:19:16Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -177,7 +177,8 @@
     "d3252f412a0015de138015bc055c95f75cbe4070cd39d405ec92073a6ce4d9f7": 167,
     "275a60f9c431f3a5f25dcec7ee54f3f86dc40a43f95ab64f8ed772a93432d0d2": 168,
     "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": 169,
-    "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": 170
+    "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": 170,
+    "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": 171
   },
   "posted_message_ids": [
     6,
@@ -341,7 +342,8 @@
     167,
     168,
     169,
-    170
+    170,
+    171
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1699,6 +1701,20 @@
         "wedding's"
       ],
       "posted_utc": "2026-12-03T20:00:59Z"
+    },
+    {
+      "title_norm": "webtoon 'doom breaker' gets anime adaptation in 2027",
+      "words": [
+        "'doom",
+        "2027",
+        "adaptation",
+        "anime",
+        "breaker'",
+        "gets",
+        "in",
+        "webtoon"
+      ],
+      "posted_utc": "2026-12-04T01:19:16Z"
     }
   ],
   "seen_at": {
@@ -2164,7 +2180,9 @@
     "bc28bb80e59f9f95620a34e1c2a7450118adfef577e3bc66b425a7604acaa6f3": "2026-12-03T23:54:54Z",
     "3870899713425852152f8ac48d36227c62cb7320763866f8186e43d6360d7098": "2026-12-04T00:06:58Z",
     "c3f7e0e39276bc8f429bec4fac2f84183cb2d4d63fbf701347fbeb1c8d4ae229": "2026-12-04T00:14:51Z",
-    "9a4ed1becb03d2341229f097ceeb15ab35aa3a14b8ac88bc19a8da757680cbf1": "2026-12-04T00:37:41Z"
+    "9a4ed1becb03d2341229f097ceeb15ab35aa3a14b8ac88bc19a8da757680cbf1": "2026-12-04T00:37:41Z",
+    "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": "2026-12-04T01:19:13Z",
+    "62beda66cf8f5e114bc605f4f6782ab27c0608ac0c9cddea681d6e3113c4034c": "2026-12-04T01:19:13Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2343,6 +2361,7 @@
     "612aad7fa463ef2c15647c548aa504bc86d10dec992249705ebaebc4dcf5186d",
     "6148b7e319973aae07941a14765045e6b6c2a8cc09c2167f5d76f18701e725d7",
     "619d1017f31c801737833541eb85f7159c27db7d1a3b59e676680fc4298b6ae4",
+    "62beda66cf8f5e114bc605f4f6782ab27c0608ac0c9cddea681d6e3113c4034c",
     "642eb171431b950b5ee7c26b9649e402148ccf33a803b5351120bf5d87f895f9",
     "64f929ec3eefbe64146b4af8fff1acc824194ead7c239de748fdc22f7226d077",
     "659466f9ab04d82fa96858dc1bbb47012515a14ebcb0b32112bf8e6cfbf8503c",
@@ -2523,6 +2542,7 @@
     "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8",
     "c787674791e3243040eacf353aa505fe1a7e4d3b55275c37fa6d1d68f69fd057",
     "c8bff113fba8a0586c558121b8ed6af8e2d0c21cc56c376d9db54f7be267aa3c",
+    "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d",
     "c9a8642db8878f7bcbb373c78aca900bc79ccb554e1b8b24e6744670039ad075",
     "ca2bdd6c3f06083a4c7744eaf8026169853d7d4c9b6f911219b67ebfb7e1fd83",
     "cb36ae53f87989b0a51432aafaf02b971914f5c97b7e5c2041c804f0a236f20e",
@@ -2912,7 +2932,8 @@
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
-      "2026-12-03T20:00:59Z"
+      "2026-12-03T20:00:59Z",
+      "2026-12-04T01:19:16Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3076,7 +3097,8 @@
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
-      "2026-12-03T20:00:59Z"
+      "2026-12-03T20:00:59Z",
+      "2026-12-04T01:19:16Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3240,7 +3262,8 @@
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
-      "2026-12-03T20:00:59Z"
+      "2026-12-03T20:00:59Z",
+      "2026-12-04T01:19:16Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3404,7 +3427,8 @@
       "2026-12-03T16:20:59Z",
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
-      "2026-12-03T20:00:59Z"
+      "2026-12-03T20:00:59Z",
+      "2026-12-04T01:19:16Z"
     ]
   },
   "version": 2
