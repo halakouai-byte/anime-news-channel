@@ -162,3 +162,4 @@
 - 2026-12-04T06:02:56Z UTC (13 آذر 1405، تهران): posted message_id=175 guid=https://myanimelist.net/news/75017387?_location=rss category=مانگا و اقتباس score=55 breaking=False latency_min=10.9
 - 2026-12-04T08:16:02Z UTC (13 آذر 1405، تهران): posted message_id=176 guid=https://animecorner.me/horimiya-celebrates-15th-anniversary-with-new-illustrations-pop-up-shops-in-japan/ category=رویداد score=40 breaking=False latency_min=2.3
 - 2026-12-04T08:51:00Z UTC (13 آذر 1405، تهران): posted message_id=177 guid=https://animecorner.me/steel-ball-run-jojos-bizarre-adventure-4th-stage-trailer-revealed-returns-june-25-2027-with-new-weekly-episodes/ category=تریلر score=50 breaking=False latency_min=5.0
+- 2026-12-04T09:25:55Z UTC (13 آذر 1405، تهران): posted message_id=178 guid=https://animecorner.me/blue-box-final-manga-volume-released-alongside-special-trailer-featuring-anime-voice-cast/ category=فصل جدید score=50 breaking=False latency_min=4.7

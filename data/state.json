@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 21800,
+    "duplicates_total": 21890,
     "hold_total": 96,
-    "posts_today": 7,
+    "posts_today": 8,
     "posts_today_date": "2026-12-04",
-    "posts_total": 169,
-    "rejected_total": 4494
+    "posts_total": 170,
+    "rejected_total": 4510
   },
-  "last_fetch_utc": "2026-12-04T08:50:57Z",
-  "last_publish_utc": "2026-12-04T08:51:00Z",
+  "last_fetch_utc": "2026-12-04T09:25:52Z",
+  "last_publish_utc": "2026-12-04T09:25:55Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -184,7 +184,8 @@
     "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8": 174,
     "be3d79399ac4127a64560fca879cf8f766a96828fa6c13485c9bec01f5b938d5": 175,
     "2784b9781a8abb65018f74af2a16c01088de92aa5cd27f8486381c626b64d289": 176,
-    "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": 177
+    "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": 177,
+    "1d64c562e89b801aa8cc63713feab7ddcab8d92ed55d5f8070f253dee31e1d56": 178
   },
   "posted_message_ids": [
     6,
@@ -355,31 +356,11 @@
     174,
     175,
     176,
-    177
+    177,
+    178
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'neko to ryuu 2nd season' reveals additional cast, opening theme, first promo, winter 2027 premiere",
-      "words": [
-        "'neko",
-        "2027",
-        "2nd",
-        "additional",
-        "cast,",
-        "first",
-        "opening",
-        "premiere",
-        "promo,",
-        "reveals",
-        "ryuu",
-        "season'",
-        "theme,",
-        "to",
-        "winter"
-      ],
-      "posted_utc": "2026-11-27T09:37:17Z"
-    },
     {
       "title_norm": "creepy nuts announce new album and sakamoto days season 2 opening theme",
       "words": [
@@ -1778,6 +1759,25 @@
         "with"
       ],
       "posted_utc": "2026-12-04T08:51:00Z"
+    },
+    {
+      "title_norm": "blue box final manga volume released alongside special trailer featuring anime voice cast",
+      "words": [
+        "alongside",
+        "anime",
+        "blue",
+        "box",
+        "cast",
+        "featuring",
+        "final",
+        "manga",
+        "released",
+        "special",
+        "trailer",
+        "voice",
+        "volume"
+      ],
+      "posted_utc": "2026-12-04T09:25:55Z"
     }
   ],
   "seen_at": {
@@ -2264,7 +2264,8 @@
     "93f00115532be542914d3c2949c2bdb4eb64c4d15dc5cc1701547a89c13d4b89": "2026-12-04T06:55:52Z",
     "2784b9781a8abb65018f74af2a16c01088de92aa5cd27f8486381c626b64d289": "2026-12-04T08:15:57Z",
     "9ab481de83dfa4870db01a7d6716f3a0c5ee4e8efdd0759be3c69779a12ae19a": "2026-12-04T08:50:56Z",
-    "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": "2026-12-04T08:50:56Z"
+    "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": "2026-12-04T08:50:56Z",
+    "1d64c562e89b801aa8cc63713feab7ddcab8d92ed55d5f8070f253dee31e1d56": "2026-12-04T09:25:52Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2314,6 +2315,7 @@
     "1cef25c5986cf8f02dc078fdaf7b860d91fe997564373eb52ece3c8e7e052101",
     "1d27bcbd5b0306b5013d74d55472192690f52ae303f4873aaac69b5f3952d389",
     "1d5c4fa39ba05b8a85b6c45ac310a3d473907d7f127ab2e9683ec0777249e7ef",
+    "1d64c562e89b801aa8cc63713feab7ddcab8d92ed55d5f8070f253dee31e1d56",
     "1df9d864e2134cfb4345661c123a738825b6dca3f254edbbf7a80e962bdcd6fe",
     "1f42d873ac9b3881a70f91f5d3964f3cff63971a2f6e9316a47a4e8b5f945ecf",
     "200c2c17a8776db4a2dcb4b3d151d76c7f8b494db2c1aa5c2d4482adf9eea43b",
@@ -3044,7 +3046,8 @@
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
       "2026-12-04T08:16:02Z",
-      "2026-12-04T08:51:00Z"
+      "2026-12-04T08:51:00Z",
+      "2026-12-04T09:25:55Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3215,7 +3218,8 @@
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
       "2026-12-04T08:16:02Z",
-      "2026-12-04T08:51:00Z"
+      "2026-12-04T08:51:00Z",
+      "2026-12-04T09:25:55Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3386,7 +3390,8 @@
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
       "2026-12-04T08:16:02Z",
-      "2026-12-04T08:51:00Z"
+      "2026-12-04T08:51:00Z",
+      "2026-12-04T09:25:55Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3557,7 +3562,8 @@
       "2026-12-04T05:05:52Z",
       "2026-12-04T06:02:56Z",
       "2026-12-04T08:16:02Z",
-      "2026-12-04T08:51:00Z"
+      "2026-12-04T08:51:00Z",
+      "2026-12-04T09:25:55Z"
     ]
   },
   "version": 2
