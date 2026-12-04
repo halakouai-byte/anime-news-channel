@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 22520,
+    "duplicates_total": 22611,
     "hold_total": 96,
-    "posts_today": 10,
+    "posts_today": 11,
     "posts_today_date": "2026-12-04",
-    "posts_total": 172,
-    "rejected_total": 4622
+    "posts_total": 173,
+    "rejected_total": 4638
   },
-  "last_fetch_utc": "2026-12-04T12:16:52Z",
-  "last_publish_utc": "2026-12-04T11:23:01Z",
+  "last_fetch_utc": "2026-12-04T12:25:53Z",
+  "last_publish_utc": "2026-12-04T12:25:57Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -187,7 +187,8 @@
     "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": 177,
     "1d64c562e89b801aa8cc63713feab7ddcab8d92ed55d5f8070f253dee31e1d56": 178,
     "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303": 179,
-    "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": 180
+    "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": 180,
+    "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd": 181
   },
   "posted_message_ids": [
     6,
@@ -361,7 +362,8 @@
     177,
     178,
     179,
-    180
+    180,
+    181
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1782,6 +1784,27 @@
         "tv"
       ],
       "posted_utc": "2026-12-04T11:23:01Z"
+    },
+    {
+      "title_norm": "witch on the holy night movie shares new post-release trailer featuring original game's ending theme",
+      "words": [
+        "ending",
+        "featuring",
+        "game's",
+        "holy",
+        "movie",
+        "new",
+        "night",
+        "on",
+        "original",
+        "post-release",
+        "shares",
+        "the",
+        "theme",
+        "trailer",
+        "witch"
+      ],
+      "posted_utc": "2026-12-04T12:25:57Z"
     }
   ],
   "seen_at": {
@@ -2277,7 +2300,9 @@
     "6189c08db0ae4653751bcdff202c4bd949ad7ace30d1bf8b081e8ebe9047ba49": "2026-12-04T11:20:51Z",
     "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": "2026-12-04T11:22:55Z",
     "fb48db8fe01078f1281b466ffcc7072d92d5ad87eb81616742e2372c32364716": "2026-12-04T11:58:52Z",
-    "70d9d44154cefa46eae64c85f65f5c37d58de795136c93ef9bc484485d2cad07": "2026-12-04T11:58:52Z"
+    "70d9d44154cefa46eae64c85f65f5c37d58de795136c93ef9bc484485d2cad07": "2026-12-04T11:58:52Z",
+    "1d2cb930fe42da019be5b2184a342732da4dbd0d7ed02313ac605bf96b071456": "2026-12-04T12:25:52Z",
+    "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd": "2026-12-04T12:25:52Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2306,6 +2331,7 @@
     "10f45aaeda9786487c7797e9279fae883e409c40add4f84be115dc3e5756dc21",
     "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb",
     "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944",
+    "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd",
     "1363becc96a7ee82036dc9792d9ed703f2918e0e8c4698add3c00dfb1d0b9361",
     "14c5b862c1cfef45e7a0e962664f161c7ea07271fc8baa55bd1bbf9b8a162382",
     "156348982ae9f94fd8717e2f78b886382fd4cec3afda1ab466962064d87137d3",
@@ -2326,6 +2352,7 @@
     "1cecc9e016300fe9189ec6fccc5a3adba460a78ceb22b3ba5fd0a79c01b5f7a5",
     "1cef25c5986cf8f02dc078fdaf7b860d91fe997564373eb52ece3c8e7e052101",
     "1d27bcbd5b0306b5013d74d55472192690f52ae303f4873aaac69b5f3952d389",
+    "1d2cb930fe42da019be5b2184a342732da4dbd0d7ed02313ac605bf96b071456",
     "1d5c4fa39ba05b8a85b6c45ac310a3d473907d7f127ab2e9683ec0777249e7ef",
     "1d64c562e89b801aa8cc63713feab7ddcab8d92ed55d5f8070f253dee31e1d56",
     "1df9d864e2134cfb4345661c123a738825b6dca3f254edbbf7a80e962bdcd6fe",
@@ -3069,7 +3096,8 @@
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
-      "2026-12-04T11:23:01Z"
+      "2026-12-04T11:23:01Z",
+      "2026-12-04T12:25:57Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3243,7 +3271,8 @@
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
-      "2026-12-04T11:23:01Z"
+      "2026-12-04T11:23:01Z",
+      "2026-12-04T12:25:57Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3417,7 +3446,8 @@
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
-      "2026-12-04T11:23:01Z"
+      "2026-12-04T11:23:01Z",
+      "2026-12-04T12:25:57Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3591,7 +3621,8 @@
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
-      "2026-12-04T11:23:01Z"
+      "2026-12-04T11:23:01Z",
+      "2026-12-04T12:25:57Z"
     ]
   },
   "version": 2
