@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 21278,
-    "hold_total": 95,
-    "posts_today": 3,
+    "duplicates_total": 21360,
+    "hold_total": 96,
+    "posts_today": 4,
     "posts_today_date": "2026-12-04",
-    "posts_total": 165,
-    "rejected_total": 4398
+    "posts_total": 166,
+    "rejected_total": 4414
   },
-  "last_fetch_utc": "2026-12-04T05:03:02Z",
-  "last_publish_utc": "2026-12-04T04:35:56Z",
+  "last_fetch_utc": "2026-12-04T05:05:50Z",
+  "last_publish_utc": "2026-12-04T05:05:52Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -180,7 +180,8 @@
     "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": 170,
     "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": 171,
     "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00": 172,
-    "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91": 173
+    "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91": 173,
+    "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8": 174
   },
   "posted_message_ids": [
     6,
@@ -347,7 +348,8 @@
     170,
     171,
     172,
-    173
+    173,
+    174
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1713,6 +1715,22 @@
         "unveils"
       ],
       "posted_utc": "2026-12-04T04:35:56Z"
+    },
+    {
+      "title_norm": "akane-banashi season 2 anime debuts on netflix worldwide on january 10",
+      "words": [
+        "10",
+        "2",
+        "akane-banashi",
+        "anime",
+        "debuts",
+        "january",
+        "netflix",
+        "on",
+        "season",
+        "worldwide"
+      ],
+      "posted_utc": "2026-12-04T05:05:52Z"
     }
   ],
   "seen_at": {
@@ -2188,7 +2206,12 @@
     "c1875a47e42e14de90f818c87fe46b00a414f443c3da80f5c7ee1285f748c847": "2026-12-04T04:26:01Z",
     "1d27bcbd5b0306b5013d74d55472192690f52ae303f4873aaac69b5f3952d389": "2026-12-04T04:26:01Z",
     "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91": "2026-12-04T04:35:52Z",
-    "5d1ac42040e632032f7aad0f890c2a238eae9fd42e77a7d7604f17a0c4e29395": "2026-12-04T04:35:52Z"
+    "5d1ac42040e632032f7aad0f890c2a238eae9fd42e77a7d7604f17a0c4e29395": "2026-12-04T04:35:52Z",
+    "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8": "2026-12-04T05:05:49Z",
+    "cc39473644bec3bc1bb7500725a3dbb0f0977c298ee5b49de176da1680c4b5a9": "2026-12-04T05:05:49Z",
+    "ba7d7f24da87e11c9d3a9219d08c1e4d9ffd6091356c5227f1783f05de4af919": "2026-12-04T05:05:49Z",
+    "09c0c74641d0fee0176b050ab6f285ec0bb24b9ae7a45ab2f1f21ea974712661": "2026-12-04T05:05:49Z",
+    "eadf69851e1f12effb1a3003b17645f233ffd3ce1d2e40850b18ea16b6a186ab": "2026-12-04T05:05:49Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2202,6 +2225,7 @@
     "08ccc91151335f25baf4a1ec636e80ee3e63b387758a8fc0c379a602808a3a92",
     "08feaa449c8e58d80893e793628574892c1a825bdfdb9e940bf979040639633e",
     "09328e96bc3bd05e4772826b0503542425ee0810171664c5a5ab78f15f03f6e6",
+    "09c0c74641d0fee0176b050ab6f285ec0bb24b9ae7a45ab2f1f21ea974712661",
     "0a270000483bab68a04815dd2e2efa62225dd1e5ac87cf4622a0dde97fefdb8b",
     "0a7c98d8d45a4b88366aa8e431287c5bb23941e936afec6bdd2dd55262a69520",
     "0b5642a1469854d7b99109c6b204e842ff310c21d8a6b79ae2346369946ded6e",
@@ -2209,6 +2233,7 @@
     "0bc30a47b713e30fb41716367218d03dcf671214797ecf5f9bb66276b6f7a344",
     "0c17143dbeb1ae8f735e3689c6b3e0b16bddfc2e1ef589ee863835dbb72486bf",
     "0cffcbab5eed1831217690a638a2d2f9c847124961500f2209443a6b64644653",
+    "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8",
     "0dc4c18630eb8594105198a26406160ad7c2e3f1914fb3b0159514495f33b3d1",
     "0e50b7047253f8901a7629c1d742ee9d4aff9cce5f4eb4ed2fc580a6ee038a0b",
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59",
@@ -2524,6 +2549,7 @@
     "b823dd97e4251230ee2f39ed6e7afb363b5ae6dd4221e3afcbb32a7310257c3f",
     "b96a0d8bc96c49c6d641ca0059ab2ff1360f52e574e70b46cdc72635ce714eb7",
     "ba72c94009913e0276e4b2de75e979ba8a8d6c014b986b152a717579fc6f9cf4",
+    "ba7d7f24da87e11c9d3a9219d08c1e4d9ffd6091356c5227f1783f05de4af919",
     "ba8477e1fdbe847f63234171e496d6aa4fcfcec3fab96988504649e895f78985",
     "ba88e04a4c4f6b9b562f128f568ecf52f9f1fe36740807d63e494c2d29cc219a",
     "bb10cd2d41a34ca8db9c94dc988c2b84af33abb7d02e1895b8f96a2a76d17d3a",
@@ -2560,6 +2586,7 @@
     "cb36ae53f87989b0a51432aafaf02b971914f5c97b7e5c2041c804f0a236f20e",
     "cb9e0b6df25f607b3c549e4b7be427cdb78e334422e10d71dcb2d9db3945416c",
     "cc1c3e500795e12e078bebf091ce33bc1de3faf4a9a77094642d172928fe44e8",
+    "cc39473644bec3bc1bb7500725a3dbb0f0977c298ee5b49de176da1680c4b5a9",
     "cc72b106851a485772057e8fce87604eca0dc521aadd6e5df8c3698a5a02fe26",
     "cceb8cf49cd9d95778f15b06e7ff2bbf4a788e9d922da8729afdb0380dc73405",
     "cd7bd357f69b875122f0a42218c5e9633a911b56912afded310f153af55fcbc9",
@@ -2620,6 +2647,7 @@
     "ea17ea35b8459b92ec49c8d19979ca586653617635513cf4805cf54d14b3dfd8",
     "ea63d84e962072c152c6c61a28d853f1f088acdb6d46673429f0f847a93cc96a",
     "eab11866221596bcc3d51f2b02803cd6c8c3187bcb818b92fd1295b908e8ce60",
+    "eadf69851e1f12effb1a3003b17645f233ffd3ce1d2e40850b18ea16b6a186ab",
     "eb276ddbd04f199b6486708a8be036980489245f0b51c6f07b58b4efdf0c81d6",
     "eb75ebe4c4fef35762907b06fc826d6d43eb8fb147afbcf464feda10e07cce48",
     "ec6a21c380bbdc1526844f854c271f40f9fffc759b36766d005994482cfb2e17",
@@ -2953,7 +2981,8 @@
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
-      "2026-12-04T04:35:56Z"
+      "2026-12-04T04:35:56Z",
+      "2026-12-04T05:05:52Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3120,7 +3149,8 @@
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
-      "2026-12-04T04:35:56Z"
+      "2026-12-04T04:35:56Z",
+      "2026-12-04T05:05:52Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3287,7 +3317,8 @@
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
-      "2026-12-04T04:35:56Z"
+      "2026-12-04T04:35:56Z",
+      "2026-12-04T05:05:52Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3454,7 +3485,8 @@
       "2026-12-03T20:00:59Z",
       "2026-12-04T01:19:16Z",
       "2026-12-04T03:43:01Z",
-      "2026-12-04T04:35:56Z"
+      "2026-12-04T04:35:56Z",
+      "2026-12-04T05:05:52Z"
     ]
   },
   "version": 2
