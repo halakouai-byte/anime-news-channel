@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 20790,
+    "duplicates_total": 20870,
     "hold_total": 94,
-    "posts_today": 1,
+    "posts_today": 2,
     "posts_today_date": "2026-12-04",
-    "posts_total": 163,
-    "rejected_total": 4302
+    "posts_total": 164,
+    "rejected_total": 4318
   },
-  "last_fetch_utc": "2026-12-04T03:15:50Z",
-  "last_publish_utc": "2026-12-04T01:19:16Z",
+  "last_fetch_utc": "2026-12-04T03:42:57Z",
+  "last_publish_utc": "2026-12-04T03:43:01Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -178,7 +178,8 @@
     "275a60f9c431f3a5f25dcec7ee54f3f86dc40a43f95ab64f8ed772a93432d0d2": 168,
     "ec6d96c8c09d2de8334e62effb478754417427f9f8a2619ff12f89576dcc09bc": 169,
     "9c6ba03485f9fef54cba18e529bf6bd5f34dc08cfd1614285047eb482ef3663c": 170,
-    "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": 171
+    "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": 171,
+    "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00": 172
   },
   "posted_message_ids": [
     6,
@@ -343,7 +344,8 @@
     168,
     169,
     170,
-    171
+    171,
+    172
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1699,6 +1701,19 @@
         "webtoon"
       ],
       "posted_utc": "2026-12-04T01:19:16Z"
+    },
+    {
+      "title_norm": "'senren*banka' reveals production staff, spring 2027 debut",
+      "words": [
+        "'senren*banka'",
+        "2027",
+        "debut",
+        "production",
+        "reveals",
+        "spring",
+        "staff,"
+      ],
+      "posted_utc": "2026-12-04T03:43:01Z"
     }
   ],
   "seen_at": {
@@ -2168,7 +2183,8 @@
     "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": "2026-12-04T01:19:13Z",
     "62beda66cf8f5e114bc605f4f6782ab27c0608ac0c9cddea681d6e3113c4034c": "2026-12-04T01:19:13Z",
     "ec6a21c380bbdc1526844f854c271f40f9fffc759b36766d005994482cfb2e17": "2026-12-04T02:04:54Z",
-    "90884e591519ea0db16cce9bacd5d07f616a819a32ff5db3ca175564665bb809": "2026-12-04T03:15:50Z"
+    "90884e591519ea0db16cce9bacd5d07f616a819a32ff5db3ca175564665bb809": "2026-12-04T03:15:50Z",
+    "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00": "2026-12-04T03:42:57Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2369,6 +2385,7 @@
     "6e1ab1df6b2f6f47e8181799c6e52012e387a284303ac09ee1f322fa1c0ddf29",
     "6eafe05bd996ad08145854db156f386aa5c4d607fb89a40aa8e1205a66dfa734",
     "6ef7acd8050e0fc9ff0905965d4c2d29fa513d4e2e72ffac557c60e88297ca94",
+    "6f086132107970dd7d9aa8da81f0cd9ea5e0c5b8be7493c4eea7ba7815682c00",
     "7024642466f8833475cd501cbff4a8b5dbdacdf5669b7fbb9cd8f611630ffe8f",
     "7095fda634cebd163c32a577b88bd88a3ea783eed168c67b394584c93ed25470",
     "70a839e86a4b1ecbd46e3f196196416b13e35f40674b75fb55d4e9b0cdbc81ff",
@@ -2921,7 +2938,8 @@
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
-      "2026-12-04T01:19:16Z"
+      "2026-12-04T01:19:16Z",
+      "2026-12-04T03:43:01Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3086,7 +3104,8 @@
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
-      "2026-12-04T01:19:16Z"
+      "2026-12-04T01:19:16Z",
+      "2026-12-04T03:43:01Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3251,7 +3270,8 @@
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
-      "2026-12-04T01:19:16Z"
+      "2026-12-04T01:19:16Z",
+      "2026-12-04T03:43:01Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3416,7 +3436,8 @@
       "2026-12-03T16:41:00Z",
       "2026-12-03T19:01:02Z",
       "2026-12-03T20:00:59Z",
-      "2026-12-04T01:19:16Z"
+      "2026-12-04T01:19:16Z",
+      "2026-12-04T03:43:01Z"
     ]
   },
   "version": 2
