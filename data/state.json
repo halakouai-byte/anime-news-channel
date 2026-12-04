@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 23162,
+    "duplicates_total": 23253,
     "hold_total": 99,
-    "posts_today": 11,
+    "posts_today": 12,
     "posts_today_date": "2026-12-04",
-    "posts_total": 173,
-    "rejected_total": 4734
+    "posts_total": 174,
+    "rejected_total": 4750
   },
-  "last_fetch_utc": "2026-12-04T14:46:53Z",
-  "last_publish_utc": "2026-12-04T12:25:57Z",
+  "last_fetch_utc": "2026-12-04T15:00:56Z",
+  "last_publish_utc": "2026-12-04T15:00:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -188,7 +188,8 @@
     "1d64c562e89b801aa8cc63713feab7ddcab8d92ed55d5f8070f253dee31e1d56": 178,
     "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303": 179,
     "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": 180,
-    "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd": 181
+    "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd": 181,
+    "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": 182
   },
   "posted_message_ids": [
     6,
@@ -363,40 +364,11 @@
     178,
     179,
     180,
-    181
+    181,
+    182
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "mega heatran and mega tatsugiri announced for pokemon champions",
-      "words": [
-        "and",
-        "announced",
-        "champions",
-        "for",
-        "heatran",
-        "mega",
-        "pokemon",
-        "tatsugiri"
-      ],
-      "posted_utc": "2026-11-27T15:00:57Z"
-    },
-    {
-      "title_norm": "masaaki yuasa's daisy's life anime film reveals clip, 2027 delay",
-      "words": [
-        "2027",
-        "anime",
-        "clip,",
-        "daisy's",
-        "delay",
-        "film",
-        "life",
-        "masaaki",
-        "reveals",
-        "yuasa's"
-      ],
-      "posted_utc": "2026-11-27T15:15:59Z"
-    },
     {
       "title_norm": "new live-action hana-kimi series unveils more cast, new trailer",
       "words": [
@@ -1805,6 +1777,26 @@
         "witch"
       ],
       "posted_utc": "2026-12-04T12:25:57Z"
+    },
+    {
+      "title_norm": "the apothecary diaries season 3 reveals anime music video for opening theme by yorushika",
+      "words": [
+        "3",
+        "anime",
+        "apothecary",
+        "by",
+        "diaries",
+        "for",
+        "music",
+        "opening",
+        "reveals",
+        "season",
+        "the",
+        "theme",
+        "video",
+        "yorushika"
+      ],
+      "posted_utc": "2026-12-04T15:00:58Z"
     }
   ],
   "seen_at": {
@@ -2308,7 +2300,8 @@
     "1b97b506737a3fb1dba499afffe04080538afe2e70d7c92f48969a346f984aa3": "2026-12-04T14:20:52Z",
     "a342a5eb33b67a2911815467880cf1cafd95aa8b68ef4bfb84617de945d5aebf": "2026-12-04T14:20:53Z",
     "78492ca55486c5eccecc2eb53eccb226c41038ce0a21236dc040f8dc952559e6": "2026-12-04T14:20:53Z",
-    "f340ba6a3f9b8659304eb58538f5444d8515551b40285485eaca0bb69ede3236": "2026-12-04T14:46:53Z"
+    "f340ba6a3f9b8659304eb58538f5444d8515551b40285485eaca0bb69ede3236": "2026-12-04T14:46:53Z",
+    "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": "2026-12-04T15:00:55Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2678,6 +2671,7 @@
     "bf2c6b21ad39f60264e4379044a81876161b23d02d6aa58e1629864d8ce0f570",
     "bf7c568c0c4935d6372543eccba15760e6c3cfe7ac3784beb5e5ba982ad144df",
     "c0ad3704b46d73c4a38cc379de60d6b9f8907cae22d575a94b6aad09410d4eb0",
+    "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63",
     "c0f3c8fb69f1ae767bedc536b5a420bd94070f1d9059d5bd44ca17d542a0c18b",
     "c1345af2f2aa0540b94142a36414cb11fed3a23467f739268dff474f72e69429",
     "c1875a47e42e14de90f818c87fe46b00a414f443c3da80f5c7ee1285f748c847",
@@ -2933,6 +2927,10 @@
     "mushoku tensei|casting|10394": {
       "message_id": 173,
       "posted_utc": "2026-12-04T04:35:56Z"
+    },
+    "apothecary diaries|announcement|10395": {
+      "message_id": 182,
+      "posted_utc": "2026-12-04T15:00:58Z"
     }
   },
   "template_usage_7d": {
@@ -3109,7 +3107,8 @@
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
-      "2026-12-04T12:25:57Z"
+      "2026-12-04T12:25:57Z",
+      "2026-12-04T15:00:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3284,7 +3283,8 @@
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
-      "2026-12-04T12:25:57Z"
+      "2026-12-04T12:25:57Z",
+      "2026-12-04T15:00:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3459,7 +3459,8 @@
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
-      "2026-12-04T12:25:57Z"
+      "2026-12-04T12:25:57Z",
+      "2026-12-04T15:00:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3634,7 +3635,8 @@
       "2026-12-04T09:25:55Z",
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
-      "2026-12-04T12:25:57Z"
+      "2026-12-04T12:25:57Z",
+      "2026-12-04T15:00:58Z"
     ]
   },
   "version": 2

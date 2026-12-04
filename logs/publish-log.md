@@ -166,3 +166,4 @@
 - 2026-12-04T10:59:54Z UTC (13 آذر 1405، تهران): posted message_id=179 guid=https://www.animenewsnetwork.com/cms/.244471 category=تریلر score=55 breaking=False latency_min=36.5
 - 2026-12-04T11:23:01Z UTC (13 آذر 1405، تهران): posted message_id=180 guid=https://myanimelist.net/news/75017986?_location=rss category=فصل جدید score=45 breaking=False latency_min=6.1
 - 2026-12-04T12:25:57Z UTC (13 آذر 1405، تهران): posted message_id=181 guid=https://animecorner.me/witch-on-the-holy-night-movie-shares-new-post-release-trailer-featuring-original-games-ending-theme/ category=تریلر score=50 breaking=False latency_min=1.3
+- 2026-12-04T15:00:58Z UTC (13 آذر 1405، تهران): posted message_id=182 guid=https://animecorner.me/the-apothecary-diaries-season-3-reveals-anime-music-video-for-opening-theme-by-yorushika/ category=فصل جدید score=75 breaking=False latency_min=5.1
