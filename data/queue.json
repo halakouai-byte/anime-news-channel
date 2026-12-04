@@ -10621,6 +10621,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-03T23:54:54Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244435",
+      "hash": "3870899713425852152f8ac48d36227c62cb7320763866f8186e43d6360d7098",
+      "story_key": null,
+      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
+      "link": "https://animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
+      "summary": "Gō Kurosaki directs series at Sublimation; video game adaptation also announced",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "category": "فصل جدید",
+      "category_score": 2,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 60,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-04T00:06:58Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
