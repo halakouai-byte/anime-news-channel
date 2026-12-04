@@ -10643,6 +10643,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-04T00:06:58Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51937",
+      "hash": "c3f7e0e39276bc8f429bec4fac2f84183cb2d4d63fbf701347fbeb1c8d4ae229",
+      "story_key": null,
+      "title": "Dark Gathering Season 2 Reveals New Cast Member and Fourth Horror Visual",
+      "link": "https://animetv-jp.net/dark-gathering-season-2-reveals-new-cast-member-and-fourth-horror-visual",
+      "summary": "The TV anime Dark Gathering Season 2, scheduled to air in 2027, has revealed its fourth horror visual and announced a new cast member. Koji Yusa joins the cast as Kyusaku Tamamura, a dealer in cursed objects. He will make his debut in the upcoming second season. The new visual is set at F Park, […] L’article Dark Gathering Season 2 Reveals New Cast Member and Fourth Horror Visual est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-04T00:13:01+00:00",
+      "category": "فصل جدید",
+      "category_score": 8,
+      "category_source": "keyword",
+      "event_type": "casting",
+      "franchise_en": null,
+      "priority_score": 45,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-04T00:14:51Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
