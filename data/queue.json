@@ -9116,7 +9116,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-02T11:08:55Z"
     },
@@ -11217,6 +11217,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-04T10:02:54Z"
+    },
+    {
+      "guid": "https://animecorner.me/seraph-of-the-end-manga-ends-after-14-years-final-volume-to-release-in-february-2027/",
+      "hash": "806a0122a8d8e8dbe462b0b588130329b9bf1f83ae89f51b51288b113629701a",
+      "story_key": null,
+      "title": "Seraph of the End Manga Ends After 14 Years, Final Volume to Release in February 2027",
+      "link": "https://animecorner.me/seraph-of-the-end-manga-ends-after-14-years-final-volume-to-release-in-february-2027",
+      "summary": "Seraph of the End: Vampire Reign manga has officially ended its approximately 14-year serialization today on December 4, 2026.",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-04T10:17:16+00:00",
+      "category": "مانگا و اقتباس",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-04T10:20:49Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
