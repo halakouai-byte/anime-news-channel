@@ -8583,7 +8583,7 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "R6-hold",
       "created_utc": "2026-12-01T16:49:00Z"
     },
