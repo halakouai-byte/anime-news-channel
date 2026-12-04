@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 22247,
+    "duplicates_total": 22338,
     "hold_total": 96,
-    "posts_today": 9,
+    "posts_today": 10,
     "posts_today_date": "2026-12-04",
-    "posts_total": 171,
-    "rejected_total": 4574
+    "posts_total": 172,
+    "rejected_total": 4590
   },
-  "last_fetch_utc": "2026-12-04T11:20:51Z",
-  "last_publish_utc": "2026-12-04T10:59:54Z",
+  "last_fetch_utc": "2026-12-04T11:22:56Z",
+  "last_publish_utc": "2026-12-04T11:23:01Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -186,7 +186,8 @@
     "2784b9781a8abb65018f74af2a16c01088de92aa5cd27f8486381c626b64d289": 176,
     "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb": 177,
     "1d64c562e89b801aa8cc63713feab7ddcab8d92ed55d5f8070f253dee31e1d56": 178,
-    "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303": 179
+    "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303": 179,
+    "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": 180
   },
   "posted_message_ids": [
     6,
@@ -359,24 +360,11 @@
     176,
     177,
     178,
-    179
+    179,
+    180
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'kaze wo tsugumono' reveals additional staff, second promo",
-      "words": [
-        "'kaze",
-        "additional",
-        "promo",
-        "reveals",
-        "second",
-        "staff,",
-        "tsugumono'",
-        "wo"
-      ],
-      "posted_utc": "2026-11-27T11:27:04Z"
-    },
     {
       "title_norm": "mega heatran and mega tatsugiri announced for pokemon champions",
       "words": [
@@ -1781,6 +1769,19 @@
         "steel"
       ],
       "posted_utc": "2026-12-04T10:59:54Z"
+    },
+    {
+      "title_norm": "'sotsugyou album no kanojo-tachi' gets tv anime",
+      "words": [
+        "'sotsugyou",
+        "album",
+        "anime",
+        "gets",
+        "kanojo-tachi'",
+        "no",
+        "tv"
+      ],
+      "posted_utc": "2026-12-04T11:23:01Z"
     }
   ],
   "seen_at": {
@@ -2273,7 +2274,8 @@
     "806a0122a8d8e8dbe462b0b588130329b9bf1f83ae89f51b51288b113629701a": "2026-12-04T10:20:49Z",
     "4c083cc1d76cee6fc8af94f1cf1dbb4a05fc3f2ac2204cdc0e6041c9b0ee8f02": "2026-12-04T10:59:51Z",
     "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303": "2026-12-04T10:59:51Z",
-    "6189c08db0ae4653751bcdff202c4bd949ad7ace30d1bf8b081e8ebe9047ba49": "2026-12-04T11:20:51Z"
+    "6189c08db0ae4653751bcdff202c4bd949ad7ace30d1bf8b081e8ebe9047ba49": "2026-12-04T11:20:51Z",
+    "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": "2026-12-04T11:22:55Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2703,6 +2705,7 @@
     "dcd348950cc89579323d5b492ea848e872e765db062b73c255dff3fb39febaff",
     "dd6353239c004194c06179c1068ac33f486b3787f58937bcdcf15cd72be050ed",
     "ddf8955470a2b0910cea7a982b99e050fcdb156792e0a0f6b7dc41ec551ace37",
+    "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072",
     "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4",
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb",
     "df37a01fb80f08e780865657ec9c56b03f77e2b79b105c4332f872dbfea66436",
@@ -3061,7 +3064,8 @@
       "2026-12-04T08:16:02Z",
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
-      "2026-12-04T10:59:54Z"
+      "2026-12-04T10:59:54Z",
+      "2026-12-04T11:23:01Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3234,7 +3238,8 @@
       "2026-12-04T08:16:02Z",
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
-      "2026-12-04T10:59:54Z"
+      "2026-12-04T10:59:54Z",
+      "2026-12-04T11:23:01Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3407,7 +3412,8 @@
       "2026-12-04T08:16:02Z",
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
-      "2026-12-04T10:59:54Z"
+      "2026-12-04T10:59:54Z",
+      "2026-12-04T11:23:01Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3580,7 +3586,8 @@
       "2026-12-04T08:16:02Z",
       "2026-12-04T08:51:00Z",
       "2026-12-04T09:25:55Z",
-      "2026-12-04T10:59:54Z"
+      "2026-12-04T10:59:54Z",
+      "2026-12-04T11:23:01Z"
     ]
   },
   "version": 2
