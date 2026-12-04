@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 23612,
+    "duplicates_total": 23700,
     "hold_total": 100,
-    "posts_today": 12,
+    "posts_today": 13,
     "posts_today_date": "2026-12-04",
-    "posts_total": 174,
-    "rejected_total": 4814
+    "posts_total": 175,
+    "rejected_total": 4830
   },
-  "last_fetch_utc": "2026-12-04T17:00:54Z",
-  "last_publish_utc": "2026-12-04T15:00:58Z",
+  "last_fetch_utc": "2026-12-04T18:00:55Z",
+  "last_publish_utc": "2026-12-04T18:00:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -189,7 +189,8 @@
     "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303": 179,
     "ddfa0cfe2dce9f2be262ab5364c3f143f86cf3ad9cb253d7038cffe79ef23072": 180,
     "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd": 181,
-    "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": 182
+    "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": 182,
+    "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4": 183
   },
   "posted_message_ids": [
     6,
@@ -365,7 +366,8 @@
     179,
     180,
     181,
-    182
+    182,
+    183
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1797,6 +1799,25 @@
         "yorushika"
       ],
       "posted_utc": "2026-12-04T15:00:58Z"
+    },
+    {
+      "title_norm": "demon slayer gets marugame udon collaboration with new ufotable illustrations and character-inspired menu",
+      "words": [
+        "and",
+        "character-inspired",
+        "collaboration",
+        "demon",
+        "gets",
+        "illustrations",
+        "marugame",
+        "menu",
+        "new",
+        "slayer",
+        "udon",
+        "ufotable",
+        "with"
+      ],
+      "posted_utc": "2026-12-04T18:00:58Z"
     }
   ],
   "seen_at": {
@@ -2302,7 +2323,8 @@
     "78492ca55486c5eccecc2eb53eccb226c41038ce0a21236dc040f8dc952559e6": "2026-12-04T14:20:53Z",
     "f340ba6a3f9b8659304eb58538f5444d8515551b40285485eaca0bb69ede3236": "2026-12-04T14:46:53Z",
     "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": "2026-12-04T15:00:55Z",
-    "680fc312c4a7a07dc49ed808444476cf3492a39c47bd32210e241dfa39b919bb": "2026-12-04T16:16:56Z"
+    "680fc312c4a7a07dc49ed808444476cf3492a39c47bd32210e241dfa39b919bb": "2026-12-04T16:16:56Z",
+    "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4": "2026-12-04T18:00:55Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2551,6 +2573,7 @@
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b",
     "7c24bca63d41ba9fc0ca79709a52f33970b7366ec86e2e1d2cf3b1114f1586a4",
     "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405",
+    "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4",
     "7e3c8e6795b5b2890380bfc3a41536e26ed98a9c022fed2617a77eeebae5abbd",
     "7edc305f410b1ab708b0d4d4fed30a15cfd356b360daa4be75d6c7144684b4b2",
     "7f816b2886fedbe974587fb540371ad372b974bbfd807531ebf60b2d98fc07a3",
@@ -2933,6 +2956,10 @@
     "apothecary diaries|announcement|10395": {
       "message_id": 182,
       "posted_utc": "2026-12-04T15:00:58Z"
+    },
+    "demon slayer|other|10395": {
+      "message_id": 183,
+      "posted_utc": "2026-12-04T18:00:58Z"
     }
   },
   "template_usage_7d": {
@@ -3110,7 +3137,8 @@
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
-      "2026-12-04T15:00:58Z"
+      "2026-12-04T15:00:58Z",
+      "2026-12-04T18:00:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3286,7 +3314,8 @@
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
-      "2026-12-04T15:00:58Z"
+      "2026-12-04T15:00:58Z",
+      "2026-12-04T18:00:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3462,7 +3491,8 @@
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
-      "2026-12-04T15:00:58Z"
+      "2026-12-04T15:00:58Z",
+      "2026-12-04T18:00:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3638,7 +3668,8 @@
       "2026-12-04T10:59:54Z",
       "2026-12-04T11:23:01Z",
       "2026-12-04T12:25:57Z",
-      "2026-12-04T15:00:58Z"
+      "2026-12-04T15:00:58Z",
+      "2026-12-04T18:00:58Z"
     ]
   },
   "version": 2
