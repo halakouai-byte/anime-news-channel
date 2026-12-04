@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 20709,
+    "duplicates_total": 20790,
     "hold_total": 94,
     "posts_today": 1,
     "posts_today_date": "2026-12-04",
     "posts_total": 163,
-    "rejected_total": 4286
+    "rejected_total": 4302
   },
-  "last_fetch_utc": "2026-12-04T03:02:55Z",
+  "last_fetch_utc": "2026-12-04T03:15:50Z",
   "last_publish_utc": "2026-12-04T01:19:16Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -347,22 +347,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'ask and you will receive' boys-love manga gets live-action series",
-      "words": [
-        "'ask",
-        "and",
-        "boys-love",
-        "gets",
-        "live-action",
-        "manga",
-        "receive'",
-        "series",
-        "will",
-        "you"
-      ],
-      "posted_utc": "2026-11-27T03:06:01Z"
-    },
     {
       "title_norm": "'hinagiku no jinsei' announces additional staff, 2027 delays",
       "words": [
@@ -2183,7 +2167,8 @@
     "9a4ed1becb03d2341229f097ceeb15ab35aa3a14b8ac88bc19a8da757680cbf1": "2026-12-04T00:37:41Z",
     "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d": "2026-12-04T01:19:13Z",
     "62beda66cf8f5e114bc605f4f6782ab27c0608ac0c9cddea681d6e3113c4034c": "2026-12-04T01:19:13Z",
-    "ec6a21c380bbdc1526844f854c271f40f9fffc759b36766d005994482cfb2e17": "2026-12-04T02:04:54Z"
+    "ec6a21c380bbdc1526844f854c271f40f9fffc759b36766d005994482cfb2e17": "2026-12-04T02:04:54Z",
+    "90884e591519ea0db16cce9bacd5d07f616a819a32ff5db3ca175564665bb809": "2026-12-04T03:15:50Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2442,6 +2427,7 @@
     "8fbd41f6a6d5122fc4657a111535aa6004c5e67e0ae6954c76272435e584d7b9",
     "90353bb3221fb3211db4ad3f6acb4f89f4aa381eb663f142d5597758e33c9604",
     "903ce4e7a9f74d4438700d103c87a4769b4689dc5a5312fe3833150b389f12bf",
+    "90884e591519ea0db16cce9bacd5d07f616a819a32ff5db3ca175564665bb809",
     "90cdeb0bdb919e1782102906ac46acbc8890eddb47cb9ad8d9110000dfa2560b",
     "90f581868af7d0aeb0ba6fe5992290a99574865abdbeb2937238f9971055c5f4",
     "9132de952c176c6ad2160a4c2011740eb9f6f083445abdc0564445055fdb41b2",
