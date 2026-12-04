@@ -11396,8 +11396,8 @@
       "franchise_en": null,
       "priority_score": 60,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T12:25:52Z"
     },
     {
@@ -11424,6 +11424,28 @@
       "message_id": 181,
       "posted_utc": "2026-12-04T12:25:57Z",
       "caption": "WITCH ON THE HOLY NIGHT برمی‌گردد؛ انیمه تازه\n\nخبر امروز دنیای انیمه از جادوگر شب مقدس می‌آید؛ انیمه تازه این اثر تایید شد.\n\nجادوگر شب مقدس از آن آثاری است که هر خبر تازه‌اش در دنیای انیمه بازتاب دارد؛ این اعلام هم از همان جنس خبرهاست و نشان می‌دهد عوامل ساخت هنوز برای این اثر برنامه دارند. تریلر تازه جادوگر شب مقدس هم منتشر شده است؛ چند صحنه کوتاه که فضای فصل تازه را لو می‌دهد، بی‌آنکه قصه را خراب کند و نشان می‌دهد عوامل ساخت چه لحنی برای ادامه راه انتخاب کرده‌اند.\n\nچرا مهم است؟ چون تایید انیمه تازه یعنی دنیای جادوگر شب مقدس بزرگ‌تر می‌شود و بخشی که مدت‌ها درباره‌اش حرف زده می‌شد، حالا واقعا ساخته می‌شود.\n\nمنبع: Anime Corner\nhttps://animecorner.me/witch-on-the-holy-night-movie-shares-new-post-release-trailer-featuring-original-games-ending-theme\n\n#انیمه #WitchOnTheHolyNight #تریلر"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244468",
+      "hash": "b00913b53d2f308fe4011843e233d95e251fc89fac09997d5e00657c3e38d07a",
+      "story_key": null,
+      "title": "He Does a Body Good Anime's Video Reveals Theme Song, December 11 Debut",
+      "link": "https://animenewsnetwork.com/news/2026-12-04/he-does-a-body-good-anime-video-reveals-theme-song-december-11-debut/.244468",
+      "summary": "OceanVeil to also begin streaming anime on December 11",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-04T13:15:00+00:00",
+      "category": "فصل جدید",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 60,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-04T13:17:50Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
