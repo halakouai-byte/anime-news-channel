@@ -9507,7 +9507,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-02T21:02:57Z"
     },
@@ -11676,6 +11676,28 @@
       "message_id": 184,
       "posted_utc": "2026-12-04T19:43:08Z",
       "caption": "Hana-Kimi خبرساز شد: معرفی صداپیشه‌های تازه\n\nدنیای انیمه یک خبر تازه دارد؛ هانا کیمی با معرفی صداپیشه‌های تازه برگشته است.\n\nهانا کیمی از آن آثاری است که هر خبر تازه‌اش در دنیای انیمه بازتاب دارد؛ این اعلام هم از همان جنس خبرهاست و نشان می‌دهد عوامل ساخت هنوز برای این اثر برنامه دارند. در این اعلام، نام صداپیشه‌های تازه هم آمده است؛ انتخاب این صداها نشان می‌دهد عوامل ساخت برای این بخش از اثر برنامه جدی دارند و هر صدا برای شخصیتی انتخاب شده که طرفداران مدت‌هاست منتظر شنیدنش هستند.\n\nچرا مهم است؟ چون معرفی صداپیشه‌های تازه، صدای شخصیت‌های هانا کیمی را مشخص می‌کند و همان صداهایی است که در فصل تازه خواهید شنید.\n\nمنبع: Anime News Network\nhttps://animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347\n\n#انیمه #HanaKimi #فصل_جدید"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244466",
+      "hash": "fc315352ec01d2010ebcc5f4788886427b8ae5cc5822ddff2cac4043f40ba17c",
+      "story_key": null,
+      "title": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
+      "link": "https://animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
+      "summary": "Other winners included: A Man's Man , Formula for Romance , Savior of Divine Blood , Yumi's Cells",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-04T20:15:00+00:00",
+      "category": "رویداد",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "award",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-04T21:01:00Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
