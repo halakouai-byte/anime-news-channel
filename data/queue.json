@@ -11698,6 +11698,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T21:01:00Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244467",
+      "hash": "54ef67d8d58c00c83369979afeed5f15e8bb5bc6b55c05e6ee2648f0b353f2bd",
+      "story_key": null,
+      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
+      "link": "https://animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
+      "summary": "Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-04T22:15:00+00:00",
+      "category": "مانگا و اقتباس",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "adaptation",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-04T22:19:50Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
