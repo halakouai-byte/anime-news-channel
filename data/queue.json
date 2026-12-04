@@ -10734,6 +10734,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T01:19:13Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244449",
+      "hash": "ec6a21c380bbdc1526844f854c271f40f9fffc759b36766d005994482cfb2e17",
+      "story_key": null,
+      "title": "Izumi Takemoto's Kuru Hi mo Neko Meewaku Manga Gets TV Anime Next Spring",
+      "link": "https://animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449",
+      "summary": "Apocalypse Hotel designer's manga about college student & sentient cats from future",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-04T01:26:10+00:00",
+      "category": "فصل جدید",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 60,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-04T02:04:54Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
