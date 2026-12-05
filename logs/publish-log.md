@@ -170,3 +170,4 @@
 - 2026-12-04T18:00:58Z UTC (13 آذر 1405، تهران): posted message_id=183 guid=https://animecorner.me/demon-slayer-gets-marugame-udon-collaboration-with-new-ufotable-illustrations-and-character-inspired-menu/ category=استودیو score=60 breaking=False latency_min=2.0
 - 2026-12-04T19:43:08Z UTC (13 آذر 1405، تهران): posted message_id=184 guid=https://www.animenewsnetwork.com/cms/.244347 category=فصل جدید score=45 breaking=False latency_min=88.1
 - 2026-12-04T23:46:02Z UTC (14 آذر 1405، تهران): posted message_id=185 guid=https://animecorner.me/hidive-acquires-wit-studios-original-sci-fi-anime-lona-to-exclusively-stream-in-spring-2027/ category=استودیو score=40 breaking=False latency_min=1.0
+- 2026-12-05T01:07:05Z UTC (14 آذر 1405، تهران): posted message_id=186 guid=https://animetv-jp.net/?p=51960 category=مانگا و اقتباس score=45 breaking=False latency_min=2.2
