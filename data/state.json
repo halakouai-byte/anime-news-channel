@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 25542,
+    "duplicates_total": 25628,
     "hold_total": 103,
-    "posts_today": 6,
+    "posts_today": 8,
     "posts_today_date": "2026-12-05",
-    "posts_total": 182,
-    "rejected_total": 5174
+    "posts_total": 184,
+    "rejected_total": 5189
   },
-  "last_fetch_utc": "2026-12-05T06:23:56Z",
-  "last_publish_utc": "2026-12-05T02:34:01Z",
+  "last_fetch_utc": "2026-12-05T07:18:54Z",
+  "last_publish_utc": "2026-12-05T07:34:00Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -197,7 +197,9 @@
     "98fe8c9b3f5b24cd684fc7e531e2afaf5b3000801294f34cae29ae11c6dfcc2b": 187,
     "7ab4813ca9a5631a6979ec78a45ddbb5d6958d0ba955c9f0d41141edc08d5f1a": 188,
     "d7722ae733ab9aef12d18bc44612883ea6e0f1150b1d8f59dfc4c55c3bd09de0": 189,
-    "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": 190
+    "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": 190,
+    "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89": 191,
+    "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": 192
   },
   "posted_message_ids": [
     6,
@@ -381,7 +383,9 @@
     187,
     188,
     189,
-    190
+    190,
+    191,
+    192
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1946,6 +1950,50 @@
         "tv"
       ],
       "posted_utc": "2026-12-05T02:34:01Z"
+    },
+    {
+      "title_norm": "manga mavericks licenses mata yuki's food on the frontier, ohtori's master soushen the spirit medium manga",
+      "words": [
+        "food",
+        "frontier,",
+        "licenses",
+        "manga",
+        "master",
+        "mata",
+        "mavericks",
+        "medium",
+        "ohtori's",
+        "on",
+        "soushen",
+        "spirit",
+        "the",
+        "yuki's"
+      ],
+      "posted_utc": "2026-12-05T07:18:56Z"
+    },
+    {
+      "title_norm": "hidive to stream wit studio's original tv anime lona, the dangers in my heart season 3 anime in spring 2027",
+      "words": [
+        "2027",
+        "3",
+        "anime",
+        "dangers",
+        "heart",
+        "hidive",
+        "in",
+        "lona,",
+        "my",
+        "original",
+        "season",
+        "spring",
+        "stream",
+        "studio's",
+        "the",
+        "to",
+        "tv",
+        "wit"
+      ],
+      "posted_utc": "2026-12-05T07:34:00Z"
     }
   ],
   "seen_at": {
@@ -2474,7 +2522,9 @@
     "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": "2026-12-05T01:22:29Z",
     "bab61b493bf75274bd8812584c0bb2b51f44e43f2ad435186a02add30344befe": "2026-12-05T02:18:52Z",
     "dff4873a2ddff2acc1556e9b701cb5617dbcf4e225c40eb1b6a97ff87c80f6d9": "2026-12-05T02:18:52Z",
-    "ac950a4d4cc5a2a0f24564a2e4e19959bf650dec03cd9ebb1892e280f8e3e1ab": "2026-12-05T05:45:56Z"
+    "ac950a4d4cc5a2a0f24564a2e4e19959bf650dec03cd9ebb1892e280f8e3e1ab": "2026-12-05T05:45:56Z",
+    "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89": "2026-12-05T07:18:53Z",
+    "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": "2026-12-05T07:18:53Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2732,6 +2782,7 @@
     "7bb5702f82cd19f7de3bcd36dd339520f9d917a460602b74e90bf82da44d944b",
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b",
     "7c24bca63d41ba9fc0ca79709a52f33970b7366ec86e2e1d2cf3b1114f1586a4",
+    "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89",
     "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405",
     "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4",
     "7e3c8e6795b5b2890380bfc3a41536e26ed98a9c022fed2617a77eeebae5abbd",
@@ -2833,6 +2884,7 @@
     "b00913b53d2f308fe4011843e233d95e251fc89fac09997d5e00657c3e38d07a",
     "b013b4b1cbdf85c879af6e514aec401e5f93a5293d36fc99df5f53f4e43b52b9",
     "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39",
+    "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d",
     "b0e67916f62ad734274ad058d3eab6bd9f228b956f85051e68e003d06a039782",
     "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704",
     "b1c7f09db8597817d2cb8e1511c35eac1818e521c0a6912b58886b0e0513e6fc",
@@ -3317,7 +3369,9 @@
       "2026-12-05T01:22:32Z",
       "2026-12-05T01:37:34Z",
       "2026-12-05T02:18:56Z",
-      "2026-12-05T02:34:01Z"
+      "2026-12-05T02:34:01Z",
+      "2026-12-05T07:18:56Z",
+      "2026-12-05T07:34:00Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3501,7 +3555,9 @@
       "2026-12-05T01:22:32Z",
       "2026-12-05T01:37:34Z",
       "2026-12-05T02:18:56Z",
-      "2026-12-05T02:34:01Z"
+      "2026-12-05T02:34:01Z",
+      "2026-12-05T07:18:56Z",
+      "2026-12-05T07:34:00Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3685,7 +3741,9 @@
       "2026-12-05T01:22:32Z",
       "2026-12-05T01:37:34Z",
       "2026-12-05T02:18:56Z",
-      "2026-12-05T02:34:01Z"
+      "2026-12-05T02:34:01Z",
+      "2026-12-05T07:18:56Z",
+      "2026-12-05T07:34:00Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3869,7 +3927,9 @@
       "2026-12-05T01:22:32Z",
       "2026-12-05T01:37:34Z",
       "2026-12-05T02:18:56Z",
-      "2026-12-05T02:34:01Z"
+      "2026-12-05T02:34:01Z",
+      "2026-12-05T07:18:56Z",
+      "2026-12-05T07:34:00Z"
     ]
   },
   "version": 2
