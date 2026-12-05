@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 26061,
+    "duplicates_total": 26145,
     "hold_total": 105,
     "posts_today": 9,
     "posts_today_date": "2026-12-05",
     "posts_total": 185,
-    "rejected_total": 5266
+    "rejected_total": 5282
   },
-  "last_fetch_utc": "2026-12-05T10:16:54Z",
+  "last_fetch_utc": "2026-12-05T11:00:54Z",
   "last_publish_utc": "2026-12-05T09:52:52Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -391,64 +391,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'kidou senshi gundam seed freedom zero' reveals production staff, theme song, main trailer",
-      "words": [
-        "'kidou",
-        "freedom",
-        "gundam",
-        "main",
-        "production",
-        "reveals",
-        "seed",
-        "senshi",
-        "song,",
-        "staff,",
-        "theme",
-        "trailer",
-        "zero'"
-      ],
-      "posted_utc": "2026-11-28T10:21:57Z"
-    },
-    {
-      "title_norm": "the eminence in shadow: lost echoes film reveals trailer, visual, may 2027 debut, new cast member",
-      "words": [
-        "2027",
-        "cast",
-        "debut,",
-        "echoes",
-        "eminence",
-        "film",
-        "in",
-        "lost",
-        "may",
-        "member",
-        "new",
-        "reveals",
-        "shadow:",
-        "the",
-        "trailer,",
-        "visual,"
-      ],
-      "posted_utc": "2026-11-28T10:36:58Z"
-    },
-    {
-      "title_norm": "'noa is my senior, and my friend' tv anime reveals teaser video",
-      "words": [
-        "'noa",
-        "and",
-        "anime",
-        "friend'",
-        "is",
-        "my",
-        "reveals",
-        "senior,",
-        "teaser",
-        "tv",
-        "video"
-      ],
-      "posted_utc": "2026-11-28T10:51:59Z"
-    },
     {
       "title_norm": "wit studio's original tv anime lona reveals 7 more cast members, confirms april 2027 debut",
       "words": [

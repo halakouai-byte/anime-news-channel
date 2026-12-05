@@ -10141,7 +10141,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-03T11:33:03Z"
     },
@@ -10163,7 +10163,7 @@
       "franchise_en": null,
       "priority_score": 40,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-03T11:33:03Z"
     },
