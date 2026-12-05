@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 24583,
+    "duplicates_total": 24672,
     "hold_total": 101,
     "posts_today": 1,
     "posts_today_date": "2026-12-05",
     "posts_total": 177,
-    "rejected_total": 4999
+    "rejected_total": 5016
   },
-  "last_fetch_utc": "2026-12-04T23:45:55Z",
+  "last_fetch_utc": "2026-12-05T00:31:02Z",
   "last_publish_utc": "2026-12-04T23:46:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -375,20 +375,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "new live-action hana-kimi series unveils more cast, new trailer",
-      "words": [
-        "cast,",
-        "hana-kimi",
-        "live-action",
-        "more",
-        "new",
-        "series",
-        "trailer",
-        "unveils"
-      ],
-      "posted_utc": "2026-11-28T00:30:55Z"
-    },
     {
       "title_norm": "the eminence in shadow: lost echoes reveals main visual and trailer, hidive confirms 2027 release and ongoing production",
       "words": [
