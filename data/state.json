@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 25716,
-    "hold_total": 103,
+    "duplicates_total": 25803,
+    "hold_total": 104,
     "posts_today": 8,
     "posts_today_date": "2026-12-05",
     "posts_total": 184,
-    "rejected_total": 5204
+    "rejected_total": 5219
   },
-  "last_fetch_utc": "2026-12-05T08:16:50Z",
+  "last_fetch_utc": "2026-12-05T09:18:56Z",
   "last_publish_utc": "2026-12-05T07:34:00Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -389,47 +389,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "the eminence in shadow: lost echoes reveals main visual and trailer, hidive confirms 2027 release and ongoing production",
-      "words": [
-        "2027",
-        "and",
-        "confirms",
-        "echoes",
-        "eminence",
-        "hidive",
-        "in",
-        "lost",
-        "main",
-        "ongoing",
-        "production",
-        "release",
-        "reveals",
-        "shadow:",
-        "the",
-        "trailer,",
-        "visual"
-      ],
-      "posted_utc": "2026-11-28T09:00:52Z"
-    },
-    {
-      "title_norm": "webtoon-based live-action series portraits of delusion sets january 6 premiere on disney+",
-      "words": [
-        "6",
-        "delusion",
-        "disney+",
-        "january",
-        "live-action",
-        "of",
-        "on",
-        "portraits",
-        "premiere",
-        "series",
-        "sets",
-        "webtoon-based"
-      ],
-      "posted_utc": "2026-11-28T09:15:54Z"
-    },
     {
       "title_norm": "gundam seed freedom zero anime's trailer unveils theme songs",
       "words": [
@@ -2524,7 +2483,9 @@
     "dff4873a2ddff2acc1556e9b701cb5617dbcf4e225c40eb1b6a97ff87c80f6d9": "2026-12-05T02:18:52Z",
     "ac950a4d4cc5a2a0f24564a2e4e19959bf650dec03cd9ebb1892e280f8e3e1ab": "2026-12-05T05:45:56Z",
     "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89": "2026-12-05T07:18:53Z",
-    "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": "2026-12-05T07:18:53Z"
+    "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": "2026-12-05T07:18:53Z",
+    "29f4054c6065a21c58676a80c03748b904d5473d1c5738b86f8121634e97b964": "2026-12-05T09:18:55Z",
+    "34d28fdb0ad2662796af8cbc16e4b9f4f2483326120d514a55e4ed44a1daf480": "2026-12-05T09:18:55Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2602,6 +2563,7 @@
     "28939b15ff18f6eaac54f92651af58a2ca94929213d352b7ad98ce2ee1544245",
     "28f1fb579e929b7bfe5511b691338256a530c7fdd95c2ecda31e7ace5f626c23",
     "29c2eee791c1b5c960bfa299c9cfbd5a36d02f07a46991577e08400b4fd16669",
+    "29f4054c6065a21c58676a80c03748b904d5473d1c5738b86f8121634e97b964",
     "2a18a0129359d1c5f5b2bfb84f600caefbc67224754a1cb7af15d72904cbcd5a",
     "2a1ed6b19f4ab25db9462ec334b30ef826e1e4553abd6f4cf0702fa9eaf58c6c",
     "2a4c93b0102b0a9312ad0b725e60c1f7aa0d447472df60aa785d0c2a738fc4c6",
@@ -2628,6 +2590,7 @@
     "32d4e7117c68898cdd37430110bfc37d9caf4c58187f1bce3ede821bac0a8316",
     "33f35bb813ad8de3b0b252e9678f6b3a634f18bde20da2d99cea9efa956d4084",
     "347f0359d5751939684d96a974d13fff3a89e87d625c330513b6aebfb67d8e61",
+    "34d28fdb0ad2662796af8cbc16e4b9f4f2483326120d514a55e4ed44a1daf480",
     "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303",
     "356a0d9f5b6564c258202890b0143484d47b4db522398012c7b84f5a9078adcf",
     "3577035393b31f439f2e5405df170e4fe2bbb13e5a435a7d6daaf5a506592a47",
