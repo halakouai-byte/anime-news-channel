@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 25628,
+    "duplicates_total": 25716,
     "hold_total": 103,
     "posts_today": 8,
     "posts_today_date": "2026-12-05",
     "posts_total": 184,
-    "rejected_total": 5189
+    "rejected_total": 5204
   },
-  "last_fetch_utc": "2026-12-05T07:18:54Z",
+  "last_fetch_utc": "2026-12-05T08:16:50Z",
   "last_publish_utc": "2026-12-05T07:34:00Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
