@@ -10072,7 +10072,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-03T10:26:28Z"
     },
@@ -12253,6 +12253,28 @@
       "message_id": 193,
       "posted_utc": "2026-12-05T09:52:52Z",
       "caption": "Tougen Anki: Nikko Kegon no Taki-hen خبرساز شد: معرفی صداپیشه‌های تازه\n\nاز ژاپن خبر رسید: توگن آنکی؛ قوس آبشار نیکو کگن در مسیر تازه‌ای افتاده و معرفی صداپیشه‌های تازه آن اعلام شد.\n\nبا این اعلام، توگن آنکی؛ قوس آبشار نیکو کگن یک بار دیگر در مرکز توجه طرفداران قرار گرفت؛ خبری که از امروز در تقویم دنیای انیمه ثبت شده و ادامه‌اش را باید در روزهای آینده دنبال کرد. این فصل تازه، ادامه همان قصه‌ای است که طرفداران توگن آنکی؛ قوس آبشار نیکو کگن از پیش دنبال می‌کردند؛ قصه‌ای که با این اعلام، یک فصل دیگر به راه خود ادامه می‌دهد و شخصیت‌های آشنا دوباره برمی‌گردند.\n\nچرا مهم است؟ چون معرفی صداپیشه‌های تازه، صدای شخصیت‌های توگن آنکی؛ قوس آبشار نیکو کگن را مشخص می‌کند و همان صداهایی است که در فصل تازه خواهید شنید.\n\nمنبع: MyAnimeList News\nhttps://myanimelist.net/news/75021462\n\n#انیمه #TougenAnki #فصل_جدید"
+    },
+    {
+      "guid": "https://animecorner.me/umamusume-character-inspiration-win-variation-dies-at-18/",
+      "hash": "6046cd63c5da15152f93f217928ccc7992cf47f9d2028cf7fe4805372eefacb5",
+      "story_key": null,
+      "title": "Umamusume Character Inspiration Win Variation Dies at 18",
+      "link": "https://animecorner.me/umamusume-character-inspiration-win-variation-dies-at-18",
+      "summary": "Win Variation, the retired racehorse who inspired a character in Uma Musume: Pretty Derby,…",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-05T10:12:27+00:00",
+      "category": "رویداد",
+      "category_score": 0,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "R6-hold",
+      "created_utc": "2026-12-05T10:15:53Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
