@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 25107,
-    "hold_total": 102,
-    "posts_today": 4,
+    "duplicates_total": 25195,
+    "hold_total": 103,
+    "posts_today": 6,
     "posts_today_date": "2026-12-05",
-    "posts_total": 180,
-    "rejected_total": 5099
+    "posts_total": 182,
+    "rejected_total": 5114
   },
-  "last_fetch_utc": "2026-12-05T01:22:29Z",
-  "last_publish_utc": "2026-12-05T01:37:34Z",
+  "last_fetch_utc": "2026-12-05T02:18:53Z",
+  "last_publish_utc": "2026-12-05T02:34:01Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -195,7 +195,9 @@
     "0b74ad8c0eb4144ef205294ec61064f34362d7409254a7cf7ce3d0e07bbd6253": 185,
     "84debeab1251088748bae2cf8f68190d8f64469e002b7b1bc03a44be936ae5a1": 186,
     "98fe8c9b3f5b24cd684fc7e531e2afaf5b3000801294f34cae29ae11c6dfcc2b": 187,
-    "7ab4813ca9a5631a6979ec78a45ddbb5d6958d0ba955c9f0d41141edc08d5f1a": 188
+    "7ab4813ca9a5631a6979ec78a45ddbb5d6958d0ba955c9f0d41141edc08d5f1a": 188,
+    "d7722ae733ab9aef12d18bc44612883ea6e0f1150b1d8f59dfc4c55c3bd09de0": 189,
+    "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": 190
   },
   "posted_message_ids": [
     6,
@@ -377,7 +379,9 @@
     185,
     186,
     187,
-    188
+    188,
+    189,
+    190
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1908,6 +1912,40 @@
         "x"
       ],
       "posted_utc": "2026-12-05T01:37:34Z"
+    },
+    {
+      "title_norm": "detective conan: the two great detectives anime film releases first trailer",
+      "words": [
+        "anime",
+        "conan:",
+        "detective",
+        "detectives",
+        "film",
+        "first",
+        "great",
+        "releases",
+        "the",
+        "trailer",
+        "two"
+      ],
+      "posted_utc": "2026-12-05T02:18:56Z"
+    },
+    {
+      "title_norm": "esper mami gets new tv anime by madhouse for 50th anniversary",
+      "words": [
+        "50th",
+        "anime",
+        "anniversary",
+        "by",
+        "esper",
+        "for",
+        "gets",
+        "madhouse",
+        "mami",
+        "new",
+        "tv"
+      ],
+      "posted_utc": "2026-12-05T02:34:01Z"
     }
   ],
   "seen_at": {
@@ -2433,7 +2471,9 @@
     "ced83ddda2be939865a09ce0a9d210c416fc9090713ffd588ed4f563d3b38d07": "2026-12-05T01:22:29Z",
     "d7722ae733ab9aef12d18bc44612883ea6e0f1150b1d8f59dfc4c55c3bd09de0": "2026-12-05T01:22:29Z",
     "7193e01c6ebbc6d98d96c659e4674579aabf3a21ea390bf67f9dbb330ce7aab7": "2026-12-05T01:22:29Z",
-    "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": "2026-12-05T01:22:29Z"
+    "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": "2026-12-05T01:22:29Z",
+    "bab61b493bf75274bd8812584c0bb2b51f44e43f2ad435186a02add30344befe": "2026-12-05T02:18:52Z",
+    "dff4873a2ddff2acc1556e9b701cb5617dbcf4e225c40eb1b6a97ff87c80f6d9": "2026-12-05T02:18:52Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2809,6 +2849,7 @@
     "ba7d7f24da87e11c9d3a9219d08c1e4d9ffd6091356c5227f1783f05de4af919",
     "ba8477e1fdbe847f63234171e496d6aa4fcfcec3fab96988504649e895f78985",
     "ba88e04a4c4f6b9b562f128f568ecf52f9f1fe36740807d63e494c2d29cc219a",
+    "bab61b493bf75274bd8812584c0bb2b51f44e43f2ad435186a02add30344befe",
     "bb10cd2d41a34ca8db9c94dc988c2b84af33abb7d02e1895b8f96a2a76d17d3a",
     "bc06815f9f919967b99a18291ab6e714b864486f0a8d4386826ed7276957e4dd",
     "bc28bb80e59f9f95620a34e1c2a7450118adfef577e3bc66b425a7604acaa6f3",
@@ -2896,6 +2937,7 @@
     "dec34ffe9a821bef8a8c6e65cf20d4145a8cf968288256602991b14c539e69d4",
     "df341aabaf6210652c0d32b0e42cbb599be355013678d3b3e20358b703a8c6eb",
     "df37a01fb80f08e780865657ec9c56b03f77e2b79b105c4332f872dbfea66436",
+    "dff4873a2ddff2acc1556e9b701cb5617dbcf4e225c40eb1b6a97ff87c80f6d9",
     "e05099ec7b2ae0e05cf398bb3fb8a7f35faf353f9587ec1e0ef989205f0aa2f2",
     "e11893dc6d6b756c62edf33aef01594889157db6cf14f052d22e4e0f098478d6",
     "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891",
@@ -3271,7 +3313,9 @@
       "2026-12-04T23:46:02Z",
       "2026-12-05T01:07:05Z",
       "2026-12-05T01:22:32Z",
-      "2026-12-05T01:37:34Z"
+      "2026-12-05T01:37:34Z",
+      "2026-12-05T02:18:56Z",
+      "2026-12-05T02:34:01Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3453,7 +3497,9 @@
       "2026-12-04T23:46:02Z",
       "2026-12-05T01:07:05Z",
       "2026-12-05T01:22:32Z",
-      "2026-12-05T01:37:34Z"
+      "2026-12-05T01:37:34Z",
+      "2026-12-05T02:18:56Z",
+      "2026-12-05T02:34:01Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3635,7 +3681,9 @@
       "2026-12-04T23:46:02Z",
       "2026-12-05T01:07:05Z",
       "2026-12-05T01:22:32Z",
-      "2026-12-05T01:37:34Z"
+      "2026-12-05T01:37:34Z",
+      "2026-12-05T02:18:56Z",
+      "2026-12-05T02:34:01Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3817,7 +3865,9 @@
       "2026-12-04T23:46:02Z",
       "2026-12-05T01:07:05Z",
       "2026-12-05T01:22:32Z",
-      "2026-12-05T01:37:34Z"
+      "2026-12-05T01:37:34Z",
+      "2026-12-05T02:18:56Z",
+      "2026-12-05T02:34:01Z"
     ]
   },
   "version": 2

@@ -173,3 +173,5 @@
 - 2026-12-05T01:07:05Z UTC (14 آذر 1405، تهران): posted message_id=186 guid=https://animetv-jp.net/?p=51960 category=مانگا و اقتباس score=45 breaking=False latency_min=2.2
 - 2026-12-05T01:22:32Z UTC (14 آذر 1405، تهران): posted message_id=187 guid=https://animetv-jp.net/?p=51983 category=فیلم score=55 breaking=False latency_min=5.9
 - 2026-12-05T01:37:34Z UTC (14 آذر 1405، تهران): posted message_id=188 guid=https://animetv-jp.net/?p=51972 category=فصل جدید score=50 breaking=False latency_min=22.1
+- 2026-12-05T02:18:56Z UTC (14 آذر 1405، تهران): posted message_id=189 guid=https://animetv-jp.net/?p=51966 category=فیلم score=50 breaking=False latency_min=64.6
+- 2026-12-05T02:34:01Z UTC (14 آذر 1405، تهران): posted message_id=190 guid=https://animetv-jp.net/?p=51957 category=مانگا و اقتباس score=40 breaking=False latency_min=80.5
