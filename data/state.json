@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 26963,
+    "duplicates_total": 27036,
     "hold_total": 105,
-    "posts_today": 15,
+    "posts_today": 16,
     "posts_today_date": "2026-12-05",
-    "posts_total": 191,
-    "rejected_total": 5442
+    "posts_total": 192,
+    "rejected_total": 5458
   },
-  "last_fetch_utc": "2026-12-05T17:32:53Z",
-  "last_publish_utc": "2026-12-05T12:59:25Z",
+  "last_fetch_utc": "2026-12-05T18:32:51Z",
+  "last_publish_utc": "2026-12-05T18:32:54Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -206,7 +206,8 @@
     "4b249e4bc289ddf87c819de8df0a018971e683e295eaea5f27b8d86dbeb8c14c": 196,
     "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": 197,
     "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": 198,
-    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": 199
+    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": 199,
+    "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": 200
   },
   "posted_message_ids": [
     6,
@@ -399,7 +400,8 @@
     196,
     197,
     198,
-    199
+    199,
+    200
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1936,6 +1938,20 @@
         "waning"
       ],
       "posted_utc": "2026-12-05T12:59:25Z"
+    },
+    {
+      "title_norm": "'murciélago' unveils supporting cast, main promo, opening theme",
+      "words": [
+        "'murciélago'",
+        "cast,",
+        "main",
+        "opening",
+        "promo,",
+        "supporting",
+        "theme",
+        "unveils"
+      ],
+      "posted_utc": "2026-12-05T18:32:54Z"
     }
   ],
   "seen_at": {
@@ -2482,7 +2498,8 @@
     "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": "2026-12-05T12:43:50Z",
     "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": "2026-12-05T12:59:21Z",
     "0c35637f693e383241737c0bb941250c714bf68336ed2b29a3fcc8dbe4745e62": "2026-12-05T13:14:51Z",
-    "6902682c32c4b2308edf47373afe50fd1aa651803a5eeb3a242f39816bc3af06": "2026-12-05T17:32:52Z"
+    "6902682c32c4b2308edf47373afe50fd1aa651803a5eeb3a242f39816bc3af06": "2026-12-05T17:32:52Z",
+    "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": "2026-12-05T18:32:50Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2808,6 +2825,7 @@
     "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb",
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914",
     "97abd302f462de3216b394522b2f2d2cae00375499fb2e31b6a279ffb7883fdc",
+    "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4",
     "98fe8c9b3f5b24cd684fc7e531e2afaf5b3000801294f34cae29ae11c6dfcc2b",
     "994ae438be75d1ad5581baa9fc7a905a195689efb807ce51b23bf8b855b1fdf7",
     "9a215cb7cc6970adbf787da2166b8d5164ef7ad471b593fe0da50306ece6a8a0",
@@ -3356,7 +3374,8 @@
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
-      "2026-12-05T12:59:25Z"
+      "2026-12-05T12:59:25Z",
+      "2026-12-05T18:32:54Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3549,7 +3568,8 @@
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
-      "2026-12-05T12:59:25Z"
+      "2026-12-05T12:59:25Z",
+      "2026-12-05T18:32:54Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3742,7 +3762,8 @@
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
-      "2026-12-05T12:59:25Z"
+      "2026-12-05T12:59:25Z",
+      "2026-12-05T18:32:54Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3935,7 +3956,8 @@
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
-      "2026-12-05T12:59:25Z"
+      "2026-12-05T12:59:25Z",
+      "2026-12-05T18:32:54Z"
     ]
   },
   "version": 2
