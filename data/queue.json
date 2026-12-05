@@ -11811,6 +11811,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-05T00:35:50Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=51948",
+      "hash": "c641096831fa6ead2a5997f13795f4c2a2ad62d06a49d8f3107b28697f93fbe0",
+      "story_key": null,
+      "title": "Manga Artist Jiro Tsunoda, Creator of Karate Baka Ichidai, Passes Away at 90",
+      "link": "https://animetv-jp.net/manga-artist-jiro-tsunoda-creator-of-karate-baka-ichidai-passes-away-at-90",
+      "summary": "He leaves behind a long legacy in the manga industry. Our thoughts are with his family, friends, and fans. Manga artist Jiro Tsunoda passed away on December 2, 2026, at the age of 90 due to laryngeal cancer. His younger brother, musician Hiro Tsunoda, announced the news on his official Facebook page. Details about his […] L’article Manga Artist Jiro Tsunoda, Creator of Karate Baka Ichidai, Passes Away at 90 est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-05T01:02:02+00:00",
+      "category": "مانگا و اقتباس",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 55,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "R6-hold",
+      "created_utc": "2026-12-05T01:02:56Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
