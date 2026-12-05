@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 24496,
+    "duplicates_total": 24583,
     "hold_total": 101,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-12-05",
-    "posts_total": 176,
-    "rejected_total": 4982
+    "posts_total": 177,
+    "rejected_total": 4999
   },
-  "last_fetch_utc": "2026-12-04T23:15:55Z",
-  "last_publish_utc": "2026-12-04T19:43:08Z",
+  "last_fetch_utc": "2026-12-04T23:45:55Z",
+  "last_publish_utc": "2026-12-04T23:46:02Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -191,7 +191,8 @@
     "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd": 181,
     "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": 182,
     "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4": 183,
-    "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704": 184
+    "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704": 184,
+    "0b74ad8c0eb4144ef205294ec61064f34362d7409254a7cf7ce3d0e07bbd6253": 185
   },
   "posted_message_ids": [
     6,
@@ -369,7 +370,8 @@
     181,
     182,
     183,
-    184
+    184,
+    185
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1833,6 +1835,26 @@
         "series"
       ],
       "posted_utc": "2026-12-04T19:43:08Z"
+    },
+    {
+      "title_norm": "hidive acquires wit studio's original sci-fi anime lona to exclusively stream in spring 2027",
+      "words": [
+        "2027",
+        "acquires",
+        "anime",
+        "exclusively",
+        "hidive",
+        "in",
+        "lona",
+        "original",
+        "sci-fi",
+        "spring",
+        "stream",
+        "studio's",
+        "to",
+        "wit"
+      ],
+      "posted_utc": "2026-12-04T23:46:02Z"
     }
   ],
   "seen_at": {
@@ -2344,7 +2366,9 @@
     "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704": "2026-12-04T19:43:01Z",
     "fc315352ec01d2010ebcc5f4788886427b8ae5cc5822ddff2cac4043f40ba17c": "2026-12-04T21:01:00Z",
     "54ef67d8d58c00c83369979afeed5f15e8bb5bc6b55c05e6ee2648f0b353f2bd": "2026-12-04T22:19:50Z",
-    "994ae438be75d1ad5581baa9fc7a905a195689efb807ce51b23bf8b855b1fdf7": "2026-12-04T23:15:55Z"
+    "994ae438be75d1ad5581baa9fc7a905a195689efb807ce51b23bf8b855b1fdf7": "2026-12-04T23:15:55Z",
+    "0b74ad8c0eb4144ef205294ec61064f34362d7409254a7cf7ce3d0e07bbd6253": "2026-12-04T23:45:55Z",
+    "4368bef58f255371b4b041363b0056985110c0728bfd465aea2e2bc1a2ecd27f": "2026-12-04T23:45:55Z"
   },
   "seen_guids": [
     "016b9f86739ddb18bf84e5feb152d17d5a14e47fce23f163461c7439848a33de",
@@ -2362,6 +2386,7 @@
     "0a270000483bab68a04815dd2e2efa62225dd1e5ac87cf4622a0dde97fefdb8b",
     "0a7c98d8d45a4b88366aa8e431287c5bb23941e936afec6bdd2dd55262a69520",
     "0b5642a1469854d7b99109c6b204e842ff310c21d8a6b79ae2346369946ded6e",
+    "0b74ad8c0eb4144ef205294ec61064f34362d7409254a7cf7ce3d0e07bbd6253",
     "0b91bb1c46256e8ff3115ce44f09960b59d401da4066dbfd4512ae0ec825c53e",
     "0bc30a47b713e30fb41716367218d03dcf671214797ecf5f9bb66276b6f7a344",
     "0c17143dbeb1ae8f735e3689c6b3e0b16bddfc2e1ef589ee863835dbb72486bf",
@@ -2481,6 +2506,7 @@
     "42d41affbf32eb800324c97536188d81e28e5b279809a64b0237d38a501cf42c",
     "430a1946112f87cfa029c8ce7ca181401322a2041f6b96c02f85dd7cf3470d31",
     "434fc5a541586fc125746d1d11286b47c7c7ff542aa3a481097c5f9613cd73e1",
+    "4368bef58f255371b4b041363b0056985110c0728bfd465aea2e2bc1a2ecd27f",
     "4369df0051cbddbf3beffabe62a5ded45308db8571d7f7ee5e7285ebfdb2737e",
     "43a0bae4b1fbe749aae31090c697900e678fc4345c7235f531c9c6a4768e4f78",
     "448e306c1afefb15cf7b12cd00b95a381aceb7876aa4e65fd4be1a93f9424838",
@@ -3164,7 +3190,8 @@
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
-      "2026-12-04T19:43:08Z"
+      "2026-12-04T19:43:08Z",
+      "2026-12-04T23:46:02Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3342,7 +3369,8 @@
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
-      "2026-12-04T19:43:08Z"
+      "2026-12-04T19:43:08Z",
+      "2026-12-04T23:46:02Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3520,7 +3548,8 @@
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
-      "2026-12-04T19:43:08Z"
+      "2026-12-04T19:43:08Z",
+      "2026-12-04T23:46:02Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3698,7 +3727,8 @@
       "2026-12-04T12:25:57Z",
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
-      "2026-12-04T19:43:08Z"
+      "2026-12-04T19:43:08Z",
+      "2026-12-04T23:46:02Z"
     ]
   },
   "version": 2
