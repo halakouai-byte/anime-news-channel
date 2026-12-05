@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 26145,
+    "duplicates_total": 26229,
     "hold_total": 105,
-    "posts_today": 9,
+    "posts_today": 11,
     "posts_today_date": "2026-12-05",
-    "posts_total": 185,
-    "rejected_total": 5282
+    "posts_total": 187,
+    "rejected_total": 5298
   },
-  "last_fetch_utc": "2026-12-05T11:00:54Z",
-  "last_publish_utc": "2026-12-05T09:52:52Z",
+  "last_fetch_utc": "2026-12-05T11:22:53Z",
+  "last_publish_utc": "2026-12-05T11:37:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -200,7 +200,9 @@
     "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": 190,
     "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89": 191,
     "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": 192,
-    "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261": 193
+    "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261": 193,
+    "089059d8cf2c4faf799c8eb16a95b750319fad57c83398bdbe09405abb2281c6": 194,
+    "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594": 195
   },
   "posted_message_ids": [
     6,
@@ -387,41 +389,12 @@
     190,
     191,
     192,
-    193
+    193,
+    194,
+    195
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "wit studio's original tv anime lona reveals 7 more cast members, confirms april 2027 debut",
-      "words": [
-        "2027",
-        "7",
-        "anime",
-        "april",
-        "cast",
-        "confirms",
-        "debut",
-        "lona",
-        "members,",
-        "more",
-        "original",
-        "reveals",
-        "studio's",
-        "tv",
-        "wit"
-      ],
-      "posted_utc": "2026-11-28T11:07:01Z"
-    },
-    {
-      "title_norm": "'lona' announces additional cast",
-      "words": [
-        "'lona'",
-        "additional",
-        "announces",
-        "cast"
-      ],
-      "posted_utc": "2026-11-28T11:22:41Z"
-    },
     {
       "title_norm": "naver webtoon's cuts make app wins google play's best app of the year award for 2026 in s. korea",
       "words": [
@@ -1898,6 +1871,47 @@
         "taki-hen'"
       ],
       "posted_utc": "2026-12-05T09:52:52Z"
+    },
+    {
+      "title_norm": "mercedes and the waning moon tv anime reveals 3rd promo video, theme song artists",
+      "words": [
+        "3rd",
+        "and",
+        "anime",
+        "artists",
+        "mercedes",
+        "moon",
+        "promo",
+        "reveals",
+        "song",
+        "the",
+        "theme",
+        "tv",
+        "video,",
+        "waning"
+      ],
+      "posted_utc": "2026-12-05T11:22:55Z"
+    },
+    {
+      "title_norm": "'akazukin, tabi no tochuu de shitai to deau.' reveals additional cast, theme songs, second promo",
+      "words": [
+        "'akazukin,",
+        "additional",
+        "cast,",
+        "de",
+        "deau.'",
+        "no",
+        "promo",
+        "reveals",
+        "second",
+        "shitai",
+        "songs,",
+        "tabi",
+        "theme",
+        "to",
+        "tochuu"
+      ],
+      "posted_utc": "2026-12-05T11:37:58Z"
     }
   ],
   "seen_at": {
@@ -2432,7 +2446,9 @@
     "29f4054c6065a21c58676a80c03748b904d5473d1c5738b86f8121634e97b964": "2026-12-05T09:18:55Z",
     "34d28fdb0ad2662796af8cbc16e4b9f4f2483326120d514a55e4ed44a1daf480": "2026-12-05T09:18:55Z",
     "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261": "2026-12-05T09:52:50Z",
-    "6046cd63c5da15152f93f217928ccc7992cf47f9d2028cf7fe4805372eefacb5": "2026-12-05T10:15:53Z"
+    "6046cd63c5da15152f93f217928ccc7992cf47f9d2028cf7fe4805372eefacb5": "2026-12-05T10:15:53Z",
+    "089059d8cf2c4faf799c8eb16a95b750319fad57c83398bdbe09405abb2281c6": "2026-12-05T11:22:52Z",
+    "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594": "2026-12-05T11:22:52Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2444,6 +2460,7 @@
     "062c52480e7c70a6243db17bbc2e693c7fa331228f57937554e368b9441e5af8",
     "08041d964efa144ed9aca6fca3bf9732c19cfd15af0b1324e83cf07c858e14af",
     "086f86061afa8de6eaba43207f4bb0c739a2e4a41f28c80c4f9f23f259e18056",
+    "089059d8cf2c4faf799c8eb16a95b750319fad57c83398bdbe09405abb2281c6",
     "08ccc91151335f25baf4a1ec636e80ee3e63b387758a8fc0c379a602808a3a92",
     "08feaa449c8e58d80893e793628574892c1a825bdfdb9e940bf979040639633e",
     "09328e96bc3bd05e4772826b0503542425ee0810171664c5a5ab78f15f03f6e6",
@@ -2959,6 +2976,7 @@
     "fb48db8fe01078f1281b466ffcc7072d92d5ad87eb81616742e2372c32364716",
     "fb6a8153e8c338e1126f23890ce59bbb1c3354d868eff15549c4b742e657e3c3",
     "fb846f034f2109256d544de002c9255f27960a0b35551516751d7728b74b5106",
+    "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594",
     "fc315352ec01d2010ebcc5f4788886427b8ae5cc5822ddff2cac4043f40ba17c",
     "fc603049f06795e18f39862edfbcda751e05d9f3adaaafd41c1894c71a45753b",
     "fccf594defd5a35a203333c61381a9b6f8582df3c66eed775e604f10103c7b61",
@@ -3288,7 +3306,9 @@
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
       "2026-12-05T07:34:00Z",
-      "2026-12-05T09:52:52Z"
+      "2026-12-05T09:52:52Z",
+      "2026-12-05T11:22:55Z",
+      "2026-12-05T11:37:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3475,7 +3495,9 @@
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
       "2026-12-05T07:34:00Z",
-      "2026-12-05T09:52:52Z"
+      "2026-12-05T09:52:52Z",
+      "2026-12-05T11:22:55Z",
+      "2026-12-05T11:37:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3662,7 +3684,9 @@
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
       "2026-12-05T07:34:00Z",
-      "2026-12-05T09:52:52Z"
+      "2026-12-05T09:52:52Z",
+      "2026-12-05T11:22:55Z",
+      "2026-12-05T11:37:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3849,7 +3873,9 @@
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
       "2026-12-05T07:34:00Z",
-      "2026-12-05T09:52:52Z"
+      "2026-12-05T09:52:52Z",
+      "2026-12-05T11:22:55Z",
+      "2026-12-05T11:37:58Z"
     ]
   },
   "version": 2
