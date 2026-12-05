@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 27183,
+    "duplicates_total": 27255,
     "hold_total": 105,
-    "posts_today": 16,
+    "posts_today": 17,
     "posts_today_date": "2026-12-05",
-    "posts_total": 192,
-    "rejected_total": 5490
+    "posts_total": 193,
+    "rejected_total": 5506
   },
-  "last_fetch_utc": "2026-12-05T19:10:56Z",
-  "last_publish_utc": "2026-12-05T18:32:54Z",
+  "last_fetch_utc": "2026-12-05T19:35:59Z",
+  "last_publish_utc": "2026-12-05T19:36:01Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -207,7 +207,8 @@
     "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": 197,
     "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": 198,
     "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": 199,
-    "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": 200
+    "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": 200,
+    "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc": 201
   },
   "posted_message_ids": [
     6,
@@ -401,7 +402,8 @@
     197,
     198,
     199,
-    200
+    200,
+    201
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1952,6 +1954,29 @@
         "unveils"
       ],
       "posted_utc": "2026-12-05T18:32:54Z"
+    },
+    {
+      "title_norm": "black clover season 2 brings back “black catcher” by vicke blanka in episode 10, releases special video",
+      "words": [
+        "10,",
+        "2",
+        "back",
+        "black",
+        "blanka",
+        "brings",
+        "by",
+        "catcher”",
+        "clover",
+        "episode",
+        "in",
+        "releases",
+        "season",
+        "special",
+        "vicke",
+        "video",
+        "“black"
+      ],
+      "posted_utc": "2026-12-05T19:36:01Z"
     }
   ],
   "seen_at": {
@@ -2501,7 +2526,8 @@
     "6902682c32c4b2308edf47373afe50fd1aa651803a5eeb3a242f39816bc3af06": "2026-12-05T17:32:52Z",
     "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": "2026-12-05T18:32:50Z",
     "c33a9b4d2264d014205bd633352851d3f96978eea77d72c5809b9e80232642ed": "2026-12-05T19:05:54Z",
-    "33141cc79715c42006954feb2f4311b85ae2c33ee136a0c6bd38c6137e9a2d1d": "2026-12-05T19:10:54Z"
+    "33141cc79715c42006954feb2f4311b85ae2c33ee136a0c6bd38c6137e9a2d1d": "2026-12-05T19:10:54Z",
+    "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc": "2026-12-05T19:35:58Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2570,6 +2596,7 @@
     "2272ddc535385047ec781c1d77903c324618480554b96854c5bf2bd52e24cb42",
     "22736f269cfdc67d0968d252d5951fef2059450eda350a1029858155e640a6d4",
     "22d5a32e9ac8945cbe1434c677990401e5111386ac73b64cde4a71d1068ee8e4",
+    "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc",
     "23cc23ba266b2dfc10fc7acb4a5712558408f06e3c8e974b1716e9622e8cb06e",
     "252a32a4f67ea2ffcb309881842041da848cee606aa23291bbbfc2d516b44443",
     "26464c75f88c40d81a4105732ec2ecb283e1e62f2ad5b9982e6854ed03a5f448",
@@ -3184,6 +3211,10 @@
     "anki tougen|casting|10396": {
       "message_id": 193,
       "posted_utc": "2026-12-05T09:52:52Z"
+    },
+    "black clover|announcement|10396": {
+      "message_id": 201,
+      "posted_utc": "2026-12-05T19:36:01Z"
     }
   },
   "template_usage_7d": {
@@ -3379,7 +3410,8 @@
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
-      "2026-12-05T18:32:54Z"
+      "2026-12-05T18:32:54Z",
+      "2026-12-05T19:36:01Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3573,7 +3605,8 @@
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
-      "2026-12-05T18:32:54Z"
+      "2026-12-05T18:32:54Z",
+      "2026-12-05T19:36:01Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3767,7 +3800,8 @@
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
-      "2026-12-05T18:32:54Z"
+      "2026-12-05T18:32:54Z",
+      "2026-12-05T19:36:01Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3961,7 +3995,8 @@
       "2026-12-05T12:28:22Z",
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
-      "2026-12-05T18:32:54Z"
+      "2026-12-05T18:32:54Z",
+      "2026-12-05T19:36:01Z"
     ]
   },
   "version": 2

@@ -185,3 +185,4 @@
 - 2026-12-05T12:43:54Z UTC (14 آذر 1405، تهران): posted message_id=198 guid=https://animetv-jp.net/?p=52031 category=فیلم score=50 breaking=False latency_min=1.9
 - 2026-12-05T12:59:25Z UTC (14 آذر 1405، تهران): posted message_id=199 guid=https://animecorner.me/mercedes-and-the-waning-moon-reveals-new-trailer-theme-songs/ category=تریلر score=50 breaking=False latency_min=11.8
 - 2026-12-05T18:32:54Z UTC (14 آذر 1405، تهران): posted message_id=200 guid=https://myanimelist.net/news/75022603?_location=rss category=فصل جدید score=50 breaking=False latency_min=2.9
+- 2026-12-05T19:36:01Z UTC (14 آذر 1405، تهران): posted message_id=201 guid=https://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video/ category=فصل جدید score=75 breaking=False latency_min=3.7
