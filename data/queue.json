@@ -11789,6 +11789,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-04T23:45:55Z"
+    },
+    {
+      "guid": "https://animecorner.me/the-worlds-finest-assassin-and-i-got-a-cheat-skill-in-another-world-reveal-season-2-collaboration-visual/",
+      "hash": "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
+      "story_key": null,
+      "title": "The World's Finest Assassin and I Got a Cheat Skill in Another World Reveal Season 2 Collaboration Visual",
+      "link": "https://animecorner.me/the-worlds-finest-assassin-and-i-got-a-cheat-skill-in-another-world-reveal-season-2-collaboration-visual",
+      "summary": "The World’s Finest Assassin and I Got a Cheat Skill in Another World announced a collaboration project ahead of their second seasons.",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-05T00:34:05+00:00",
+      "category": "فصل جدید",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 55,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-05T00:35:50Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
