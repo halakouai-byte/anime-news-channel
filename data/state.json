@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 26311,
+    "duplicates_total": 26475,
     "hold_total": 105,
-    "posts_today": 11,
+    "posts_today": 13,
     "posts_today_date": "2026-12-05",
-    "posts_total": 187,
-    "rejected_total": 5314
+    "posts_total": 189,
+    "rejected_total": 5346
   },
-  "last_fetch_utc": "2026-12-05T12:10:52Z",
-  "last_publish_utc": "2026-12-05T11:37:58Z",
+  "last_fetch_utc": "2026-12-05T12:28:19Z",
+  "last_publish_utc": "2026-12-05T12:28:22Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -202,7 +202,9 @@
     "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": 192,
     "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261": 193,
     "089059d8cf2c4faf799c8eb16a95b750319fad57c83398bdbe09405abb2281c6": 194,
-    "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594": 195
+    "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594": 195,
+    "4b249e4bc289ddf87c819de8df0a018971e683e295eaea5f27b8d86dbeb8c14c": 196,
+    "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": 197
   },
   "posted_message_ids": [
     6,
@@ -391,7 +393,9 @@
     192,
     193,
     194,
-    195
+    195,
+    196,
+    197
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1912,6 +1916,43 @@
         "tochuu"
       ],
       "posted_utc": "2026-12-05T11:37:58Z"
+    },
+    {
+      "title_norm": "steel ball run jojo’s bizarre adventure anime sets june 2027 release for 4th–6th stage",
+      "words": [
+        "2027",
+        "4th–6th",
+        "adventure",
+        "anime",
+        "ball",
+        "bizarre",
+        "for",
+        "jojo’s",
+        "june",
+        "release",
+        "run",
+        "sets",
+        "stage",
+        "steel"
+      ],
+      "posted_utc": "2026-12-05T12:12:53Z"
+    },
+    {
+      "title_norm": "wit studio’s original anime lona announced for spring 2027 on hidive",
+      "words": [
+        "2027",
+        "anime",
+        "announced",
+        "for",
+        "hidive",
+        "lona",
+        "on",
+        "original",
+        "spring",
+        "studio’s",
+        "wit"
+      ],
+      "posted_utc": "2026-12-05T12:28:22Z"
     }
   ],
   "seen_at": {
@@ -2450,7 +2491,11 @@
     "089059d8cf2c4faf799c8eb16a95b750319fad57c83398bdbe09405abb2281c6": "2026-12-05T11:22:52Z",
     "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594": "2026-12-05T11:22:52Z",
     "d3d9115bcf19bafee3abb2d7010a364cc281e080af441c8ca15c90137edb3472": "2026-12-05T12:10:51Z",
-    "410541760a56d64605c5efdaa0a3f8c926c69f262353f02ad4d99cdaa3f26e75": "2026-12-05T12:10:51Z"
+    "410541760a56d64605c5efdaa0a3f8c926c69f262353f02ad4d99cdaa3f26e75": "2026-12-05T12:10:51Z",
+    "4b249e4bc289ddf87c819de8df0a018971e683e295eaea5f27b8d86dbeb8c14c": "2026-12-05T12:12:49Z",
+    "b0d3c96812d05c0480199fc1ad36e294823aa67b2385e4a5c7799c6204729510": "2026-12-05T12:12:49Z",
+    "7c0528621d89844f2d227dbec75f1aa107805fc9f33a9d7b8b7661c590262a68": "2026-12-05T12:28:19Z",
+    "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": "2026-12-05T12:28:19Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2606,6 +2651,7 @@
     "493e5592d215ac502582597cf5959e5b8b6670a868126f461d22f23cae161c42",
     "4994f21b86f912a7460522007bf6b17b172116df6dab1a03be3e97f6009de9c7",
     "4af97ee3cb380b1e90ea0d6dd72cb3aaefe4d25a76d9a3fbc4a393e458be7cf9",
+    "4b249e4bc289ddf87c819de8df0a018971e683e295eaea5f27b8d86dbeb8c14c",
     "4bac8641a5383fca1c794fa06d85d1859d7420c44876ac51c2484ccec9464be3",
     "4bd6fba917ecdca5a7cb30acd8e9299cf7b257cac8c6afdf942dcb6fc3a99a68",
     "4be13a386ffd24dc0491524e2366e934fedd47f7529f267b74c534184272d442",
@@ -2696,6 +2742,7 @@
     "7668898df350a382ed72d0086998e3885d67379deb2695a2200bfc3515f10cc6",
     "767320ef09a3633dc2775eed6dc59465724724d7b24c97007bd495260aadfc4e",
     "7674e1bfdece2274464246d9504c33daf21f1ea5244838e2f9ff5f80e18313bf",
+    "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d",
     "76cb173e490d128eac26f9df9c1661381f2bdc471aebf5752be875df09d15942",
     "7711f0c84fce7a23475194a117ab6f05f37bd5ff59ff03bf7750e13707e49b93",
     "7750e7a1930cd6063397a1c87921284679ab04dc816ea567c52b04b7250b6e69",
@@ -2713,6 +2760,7 @@
     "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91",
     "7bb5702f82cd19f7de3bcd36dd339520f9d917a460602b74e90bf82da44d944b",
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b",
+    "7c0528621d89844f2d227dbec75f1aa107805fc9f33a9d7b8b7661c590262a68",
     "7c24bca63d41ba9fc0ca79709a52f33970b7366ec86e2e1d2cf3b1114f1586a4",
     "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89",
     "7c8af0efcc5c80e1448f207ac00d2e675157320a3b5e5346d6988279c2cd7405",
@@ -2817,6 +2865,7 @@
     "b013b4b1cbdf85c879af6e514aec401e5f93a5293d36fc99df5f53f4e43b52b9",
     "b0212bbb17bc7bd74226abde0d853982045105ce28f54031096fcdc726a0cf39",
     "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d",
+    "b0d3c96812d05c0480199fc1ad36e294823aa67b2385e4a5c7799c6204729510",
     "b0e67916f62ad734274ad058d3eab6bd9f228b956f85051e68e003d06a039782",
     "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704",
     "b1c7f09db8597817d2cb8e1511c35eac1818e521c0a6912b58886b0e0513e6fc",
@@ -3312,7 +3361,9 @@
       "2026-12-05T07:34:00Z",
       "2026-12-05T09:52:52Z",
       "2026-12-05T11:22:55Z",
-      "2026-12-05T11:37:58Z"
+      "2026-12-05T11:37:58Z",
+      "2026-12-05T12:12:53Z",
+      "2026-12-05T12:28:22Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3501,7 +3552,9 @@
       "2026-12-05T07:34:00Z",
       "2026-12-05T09:52:52Z",
       "2026-12-05T11:22:55Z",
-      "2026-12-05T11:37:58Z"
+      "2026-12-05T11:37:58Z",
+      "2026-12-05T12:12:53Z",
+      "2026-12-05T12:28:22Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3690,7 +3743,9 @@
       "2026-12-05T07:34:00Z",
       "2026-12-05T09:52:52Z",
       "2026-12-05T11:22:55Z",
-      "2026-12-05T11:37:58Z"
+      "2026-12-05T11:37:58Z",
+      "2026-12-05T12:12:53Z",
+      "2026-12-05T12:28:22Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3879,7 +3934,9 @@
       "2026-12-05T07:34:00Z",
       "2026-12-05T09:52:52Z",
       "2026-12-05T11:22:55Z",
-      "2026-12-05T11:37:58Z"
+      "2026-12-05T11:37:58Z",
+      "2026-12-05T12:12:53Z",
+      "2026-12-05T12:28:22Z"
     ]
   },
   "version": 2
