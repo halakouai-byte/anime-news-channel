@@ -182,3 +182,5 @@
 - 2026-12-05T11:37:58Z UTC (14 آذر 1405، تهران): posted message_id=195 guid=https://myanimelist.net/news/75021593?_location=rss category=فصل جدید score=50 breaking=False latency_min=18.0
 - 2026-12-05T12:12:53Z UTC (14 آذر 1405، تهران): posted message_id=196 guid=https://animetv-jp.net/?p=52002 category=تریلر score=50 breaking=False latency_min=1.2
 - 2026-12-05T12:28:22Z UTC (14 آذر 1405، تهران): posted message_id=197 guid=https://animetv-jp.net/?p=52026 category=استودیو score=55 breaking=False latency_min=0.2
+- 2026-12-05T12:43:54Z UTC (14 آذر 1405، تهران): posted message_id=198 guid=https://animetv-jp.net/?p=52031 category=فیلم score=50 breaking=False latency_min=1.9
+- 2026-12-05T12:59:25Z UTC (14 آذر 1405، تهران): posted message_id=199 guid=https://animecorner.me/mercedes-and-the-waning-moon-reveals-new-trailer-theme-songs/ category=تریلر score=50 breaking=False latency_min=11.8

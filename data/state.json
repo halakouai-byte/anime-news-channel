@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 26475,
+    "duplicates_total": 26641,
     "hold_total": 105,
-    "posts_today": 13,
+    "posts_today": 15,
     "posts_today_date": "2026-12-05",
-    "posts_total": 189,
-    "rejected_total": 5346
+    "posts_total": 191,
+    "rejected_total": 5378
   },
-  "last_fetch_utc": "2026-12-05T12:28:19Z",
-  "last_publish_utc": "2026-12-05T12:28:22Z",
+  "last_fetch_utc": "2026-12-05T12:59:21Z",
+  "last_publish_utc": "2026-12-05T12:59:25Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -204,7 +204,9 @@
     "089059d8cf2c4faf799c8eb16a95b750319fad57c83398bdbe09405abb2281c6": 194,
     "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594": 195,
     "4b249e4bc289ddf87c819de8df0a018971e683e295eaea5f27b8d86dbeb8c14c": 196,
-    "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": 197
+    "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": 197,
+    "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": 198,
+    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": 199
   },
   "posted_message_ids": [
     6,
@@ -395,7 +397,9 @@
     194,
     195,
     196,
-    197
+    197,
+    198,
+    199
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1953,6 +1957,41 @@
         "wit"
       ],
       "posted_utc": "2026-12-05T12:28:22Z"
+    },
+    {
+      "title_norm": "witch on the holy night anime film releases new trailer featuring supercell song",
+      "words": [
+        "anime",
+        "featuring",
+        "film",
+        "holy",
+        "new",
+        "night",
+        "on",
+        "releases",
+        "song",
+        "supercell",
+        "the",
+        "trailer",
+        "witch"
+      ],
+      "posted_utc": "2026-12-05T12:43:54Z"
+    },
+    {
+      "title_norm": "mercedes and the waning moon reveals new trailer, theme songs",
+      "words": [
+        "and",
+        "mercedes",
+        "moon",
+        "new",
+        "reveals",
+        "songs",
+        "the",
+        "theme",
+        "trailer,",
+        "waning"
+      ],
+      "posted_utc": "2026-12-05T12:59:25Z"
     }
   ],
   "seen_at": {
@@ -2495,7 +2534,9 @@
     "4b249e4bc289ddf87c819de8df0a018971e683e295eaea5f27b8d86dbeb8c14c": "2026-12-05T12:12:49Z",
     "b0d3c96812d05c0480199fc1ad36e294823aa67b2385e4a5c7799c6204729510": "2026-12-05T12:12:49Z",
     "7c0528621d89844f2d227dbec75f1aa107805fc9f33a9d7b8b7661c590262a68": "2026-12-05T12:28:19Z",
-    "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": "2026-12-05T12:28:19Z"
+    "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": "2026-12-05T12:28:19Z",
+    "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": "2026-12-05T12:43:50Z",
+    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": "2026-12-05T12:59:21Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2521,6 +2562,7 @@
     "0c17143dbeb1ae8f735e3689c6b3e0b16bddfc2e1ef589ee863835dbb72486bf",
     "0cffcbab5eed1831217690a638a2d2f9c847124961500f2209443a6b64644653",
     "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8",
+    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da",
     "0dc4c18630eb8594105198a26406160ad7c2e3f1914fb3b0159514495f33b3d1",
     "0e50b7047253f8901a7629c1d742ee9d4aff9cce5f4eb4ed2fc580a6ee038a0b",
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59",
@@ -2663,6 +2705,7 @@
     "4dc2b8a24b9562d3db57a40438e09f16d007dd20f5820288f5c52c277b1a511f",
     "504f7ca1bf1f183ecc46607dbf9378f66a0e955b9fc0b43f245a9c65e8d374bc",
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
+    "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47",
     "514f077d9540c321a2f71fa285541d7270bbeff6615c193595cd86465d43bd6e",
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168",
     "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8",
@@ -3363,7 +3406,9 @@
       "2026-12-05T11:22:55Z",
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
-      "2026-12-05T12:28:22Z"
+      "2026-12-05T12:28:22Z",
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3554,7 +3599,9 @@
       "2026-12-05T11:22:55Z",
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
-      "2026-12-05T12:28:22Z"
+      "2026-12-05T12:28:22Z",
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3745,7 +3792,9 @@
       "2026-12-05T11:22:55Z",
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
-      "2026-12-05T12:28:22Z"
+      "2026-12-05T12:28:22Z",
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3936,7 +3985,9 @@
       "2026-12-05T11:22:55Z",
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
-      "2026-12-05T12:28:22Z"
+      "2026-12-05T12:28:22Z",
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ]
   },
   "version": 2
