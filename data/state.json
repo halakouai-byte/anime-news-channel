@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 26890,
+    "duplicates_total": 26963,
     "hold_total": 105,
     "posts_today": 15,
     "posts_today_date": "2026-12-05",
     "posts_total": 191,
-    "rejected_total": 5426
+    "rejected_total": 5442
   },
-  "last_fetch_utc": "2026-12-05T14:04:55Z",
+  "last_fetch_utc": "2026-12-05T17:32:53Z",
   "last_publish_utc": "2026-12-05T12:59:25Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -403,38 +403,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'free fire daybreak' unveils main cast, fourth promo",
-      "words": [
-        "'free",
-        "cast,",
-        "daybreak'",
-        "fire",
-        "fourth",
-        "main",
-        "promo",
-        "unveils"
-      ],
-      "posted_utc": "2026-11-28T15:17:16Z"
-    },
-    {
-      "title_norm": "sty's the sorcery emperor's aide breaks the second catastrophe novels get manga adaptation",
-      "words": [
-        "adaptation",
-        "aide",
-        "breaks",
-        "catastrophe",
-        "emperor's",
-        "get",
-        "manga",
-        "novels",
-        "second",
-        "sorcery",
-        "sty's",
-        "the"
-      ],
-      "posted_utc": "2026-11-28T16:32:54Z"
-    },
     {
       "title_norm": "'yozakura-san chi no daisakusen 2nd season part 2' reveals supporting cast pair, character promo",
       "words": [
@@ -2513,7 +2481,8 @@
     "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": "2026-12-05T12:28:19Z",
     "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": "2026-12-05T12:43:50Z",
     "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": "2026-12-05T12:59:21Z",
-    "0c35637f693e383241737c0bb941250c714bf68336ed2b29a3fcc8dbe4745e62": "2026-12-05T13:14:51Z"
+    "0c35637f693e383241737c0bb941250c714bf68336ed2b29a3fcc8dbe4745e62": "2026-12-05T13:14:51Z",
+    "6902682c32c4b2308edf47373afe50fd1aa651803a5eeb3a242f39816bc3af06": "2026-12-05T17:32:52Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2736,6 +2705,7 @@
     "68c57ddeb41cc9d3cbf47ecf0ec2755654ef644879ef81b235ea2b3fcf576343",
     "68cc24e35bff654a05cd0825a9129fe996a5ef31f62a86e68811b559309077e0",
     "68e1c6dc5827ae5e3302f6b1d77feda7a14e64422085af3c32f41a391d28b9da",
+    "6902682c32c4b2308edf47373afe50fd1aa651803a5eeb3a242f39816bc3af06",
     "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261",
     "6b0c5343b43f9aeba4fc0b75661b689bebc8e18d4f18cd984851ad532bd5b765",
     "6b7a81660ff430840aeafe164ba1a86eba6effb0a6f6cfc8d3d3caa2741e8bfd",
