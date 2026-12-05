@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 26558,
+    "duplicates_total": 26724,
     "hold_total": 105,
-    "posts_today": 14,
+    "posts_today": 15,
     "posts_today_date": "2026-12-05",
-    "posts_total": 190,
-    "rejected_total": 5362
+    "posts_total": 191,
+    "rejected_total": 5394
   },
-  "last_fetch_utc": "2026-12-05T12:43:50Z",
-  "last_publish_utc": "2026-12-05T12:43:54Z",
+  "last_fetch_utc": "2026-12-05T13:14:52Z",
+  "last_publish_utc": "2026-12-05T12:59:25Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -205,7 +205,8 @@
     "fbdaa180120ad2a6042623c669ac26eae1794120d58bf983c75cce89025bb594": 195,
     "4b249e4bc289ddf87c819de8df0a018971e683e295eaea5f27b8d86dbeb8c14c": 196,
     "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": 197,
-    "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": 198
+    "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": 198,
+    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": 199
   },
   "posted_message_ids": [
     6,
@@ -397,7 +398,8 @@
     195,
     196,
     197,
-    198
+    198,
+    199
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1974,6 +1976,22 @@
         "witch"
       ],
       "posted_utc": "2026-12-05T12:43:54Z"
+    },
+    {
+      "title_norm": "mercedes and the waning moon reveals new trailer, theme songs",
+      "words": [
+        "and",
+        "mercedes",
+        "moon",
+        "new",
+        "reveals",
+        "songs",
+        "the",
+        "theme",
+        "trailer,",
+        "waning"
+      ],
+      "posted_utc": "2026-12-05T12:59:25Z"
     }
   ],
   "seen_at": {
@@ -2517,7 +2535,9 @@
     "b0d3c96812d05c0480199fc1ad36e294823aa67b2385e4a5c7799c6204729510": "2026-12-05T12:12:49Z",
     "7c0528621d89844f2d227dbec75f1aa107805fc9f33a9d7b8b7661c590262a68": "2026-12-05T12:28:19Z",
     "7696b535c85be5e9b0e24c9f7e844d315a4aafdea8c431284e8864d6d71a528d": "2026-12-05T12:28:19Z",
-    "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": "2026-12-05T12:43:50Z"
+    "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": "2026-12-05T12:43:50Z",
+    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": "2026-12-05T12:59:21Z",
+    "0c35637f693e383241737c0bb941250c714bf68336ed2b29a3fcc8dbe4745e62": "2026-12-05T13:14:51Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2541,8 +2561,10 @@
     "0b91bb1c46256e8ff3115ce44f09960b59d401da4066dbfd4512ae0ec825c53e",
     "0bc30a47b713e30fb41716367218d03dcf671214797ecf5f9bb66276b6f7a344",
     "0c17143dbeb1ae8f735e3689c6b3e0b16bddfc2e1ef589ee863835dbb72486bf",
+    "0c35637f693e383241737c0bb941250c714bf68336ed2b29a3fcc8dbe4745e62",
     "0cffcbab5eed1831217690a638a2d2f9c847124961500f2209443a6b64644653",
     "0d3447104f1170be510dbc8725d8a6bdc778fbfa5c734f2de2e562f5a5909cd8",
+    "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da",
     "0dc4c18630eb8594105198a26406160ad7c2e3f1914fb3b0159514495f33b3d1",
     "0e50b7047253f8901a7629c1d742ee9d4aff9cce5f4eb4ed2fc580a6ee038a0b",
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59",
@@ -3387,7 +3409,8 @@
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
-      "2026-12-05T12:43:54Z"
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3579,7 +3602,8 @@
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
-      "2026-12-05T12:43:54Z"
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3771,7 +3795,8 @@
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
-      "2026-12-05T12:43:54Z"
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3963,7 +3988,8 @@
       "2026-12-05T11:37:58Z",
       "2026-12-05T12:12:53Z",
       "2026-12-05T12:28:22Z",
-      "2026-12-05T12:43:54Z"
+      "2026-12-05T12:43:54Z",
+      "2026-12-05T12:59:25Z"
     ]
   },
   "version": 2
