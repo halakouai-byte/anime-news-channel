@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 24935,
+    "duplicates_total": 25107,
     "hold_total": 102,
-    "posts_today": 1,
+    "posts_today": 4,
     "posts_today_date": "2026-12-05",
-    "posts_total": 177,
-    "rejected_total": 5067
+    "posts_total": 180,
+    "rejected_total": 5099
   },
-  "last_fetch_utc": "2026-12-05T01:04:51Z",
-  "last_publish_utc": "2026-12-04T23:46:02Z",
+  "last_fetch_utc": "2026-12-05T01:22:29Z",
+  "last_publish_utc": "2026-12-05T01:37:34Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -192,7 +192,10 @@
     "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63": 182,
     "7d6bbd9827af82cc33656670865ad89981f7be535d1449bfaa022c84846adcd4": 183,
     "b19df72f91de8b37bb2ded37d4a12acc3ba39cae1f0b71cd0496f05077aa0704": 184,
-    "0b74ad8c0eb4144ef205294ec61064f34362d7409254a7cf7ce3d0e07bbd6253": 185
+    "0b74ad8c0eb4144ef205294ec61064f34362d7409254a7cf7ce3d0e07bbd6253": 185,
+    "84debeab1251088748bae2cf8f68190d8f64469e002b7b1bc03a44be936ae5a1": 186,
+    "98fe8c9b3f5b24cd684fc7e531e2afaf5b3000801294f34cae29ae11c6dfcc2b": 187,
+    "7ab4813ca9a5631a6979ec78a45ddbb5d6958d0ba955c9f0d41141edc08d5f1a": 188
   },
   "posted_message_ids": [
     6,
@@ -371,7 +374,10 @@
     182,
     183,
     184,
-    185
+    185,
+    186,
+    187,
+    188
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1841,6 +1847,67 @@
         "wit"
       ],
       "posted_utc": "2026-12-04T23:46:02Z"
+    },
+    {
+      "title_norm": "blue box manga ends as live-action film announced for winter 2027",
+      "words": [
+        "2027",
+        "announced",
+        "as",
+        "blue",
+        "box",
+        "ends",
+        "film",
+        "for",
+        "live-action",
+        "manga",
+        "winter"
+      ],
+      "posted_utc": "2026-12-05T01:07:05Z"
+    },
+    {
+      "title_norm": "mobile suit gundam seed freedom zero reveals insert song by nami tamaki and takanori nishikawa",
+      "words": [
+        "and",
+        "by",
+        "freedom",
+        "gundam",
+        "insert",
+        "mobile",
+        "nami",
+        "nishikawa",
+        "reveals",
+        "seed",
+        "song",
+        "suit",
+        "takanori",
+        "tamaki",
+        "zero"
+      ],
+      "posted_utc": "2026-12-05T01:22:32Z"
+    },
+    {
+      "title_norm": "mera x death: the strange love between me and the reaper anime reveals second trailer and opening theme song",
+      "words": [
+        "and",
+        "anime",
+        "between",
+        "death:",
+        "love",
+        "me",
+        "mera",
+        "opening",
+        "reaper",
+        "reveals",
+        "second",
+        "song",
+        "strange",
+        "the",
+        "theme",
+        "trailer",
+        "x"
+      ],
+      "posted_utc": "2026-12-05T01:37:34Z"
     }
   ],
   "seen_at": {
@@ -2358,7 +2425,15 @@
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa": "2026-12-05T00:35:50Z",
     "c641096831fa6ead2a5997f13795f4c2a2ad62d06a49d8f3107b28697f93fbe0": "2026-12-05T01:02:56Z",
     "d3b0fa8b77d16e6311c9c0226a12edd0784d75e38280f74f6ec4d567c1b8e88c": "2026-12-05T01:04:51Z",
-    "4276525608177f74719579fdc4c9fa0f56e60a0d5377d650db79928f361ad7b9": "2026-12-05T01:04:51Z"
+    "4276525608177f74719579fdc4c9fa0f56e60a0d5377d650db79928f361ad7b9": "2026-12-05T01:04:51Z",
+    "84debeab1251088748bae2cf8f68190d8f64469e002b7b1bc03a44be936ae5a1": "2026-12-05T01:06:59Z",
+    "98fe8c9b3f5b24cd684fc7e531e2afaf5b3000801294f34cae29ae11c6dfcc2b": "2026-12-05T01:22:29Z",
+    "35ff04ab00fd80aac65906abbf4394fa418795ec8dbb8d3d4c57acb1ba54318f": "2026-12-05T01:22:29Z",
+    "7ab4813ca9a5631a6979ec78a45ddbb5d6958d0ba955c9f0d41141edc08d5f1a": "2026-12-05T01:22:29Z",
+    "ced83ddda2be939865a09ce0a9d210c416fc9090713ffd588ed4f563d3b38d07": "2026-12-05T01:22:29Z",
+    "d7722ae733ab9aef12d18bc44612883ea6e0f1150b1d8f59dfc4c55c3bd09de0": "2026-12-05T01:22:29Z",
+    "7193e01c6ebbc6d98d96c659e4674579aabf3a21ea390bf67f9dbb330ce7aab7": "2026-12-05T01:22:29Z",
+    "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": "2026-12-05T01:22:29Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2465,6 +2540,7 @@
     "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303",
     "356a0d9f5b6564c258202890b0143484d47b4db522398012c7b84f5a9078adcf",
     "3577035393b31f439f2e5405df170e4fe2bbb13e5a435a7d6daaf5a506592a47",
+    "35ff04ab00fd80aac65906abbf4394fa418795ec8dbb8d3d4c57acb1ba54318f",
     "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d",
     "3763b9ef5b9a638e3256ffd95f043464f351535224cb446db9dcda3228903d3a",
     "3870899713425852152f8ac48d36227c62cb7320763866f8186e43d6360d7098",
@@ -2522,6 +2598,7 @@
     "50d2724a8f6b223c372b761461aadc75f7b8c6fa4d99162e64636cffcacc32a2",
     "514f077d9540c321a2f71fa285541d7270bbeff6615c193595cd86465d43bd6e",
     "5167cb026edf21b2289b5f7c9d87dbf8839cdd284bc05a35a20824b2e7ca0168",
+    "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8",
     "51d52b2725860f6c35b269f31c97ccc4ef9a8ee75bb20c0531333f93ae3dddc0",
     "522b1723ba494b53ab9b27a9367db48149e97acb48fd25ecfaf1a383e72ca29d",
     "52ce1c83096320e36a9c7b8704378e993cac98cc4b8516486ad4e27e54803da7",
@@ -2586,6 +2663,7 @@
     "7095fda634cebd163c32a577b88bd88a3ea783eed168c67b394584c93ed25470",
     "70a839e86a4b1ecbd46e3f196196416b13e35f40674b75fb55d4e9b0cdbc81ff",
     "70d9d44154cefa46eae64c85f65f5c37d58de795136c93ef9bc484485d2cad07",
+    "7193e01c6ebbc6d98d96c659e4674579aabf3a21ea390bf67f9dbb330ce7aab7",
     "71bafc9b198c1262f3a135f66f912f660dfd61581a781f5a3359ff406bebe935",
     "73402b95b5bff20c61a9b482b5db40ff0956fe157f557d6c2f313df63d4f1eca",
     "74659478413536660f2e962241ec16cdb058710f3fd8e0b32cd28190e2ba0c9d",
@@ -2608,6 +2686,7 @@
     "79c21e807991a675372de66acb472d5b495945a138165feb701fa6a657efb1dd",
     "7a1940e6c7c64485c8a2a8d7f1aa7fea1fb0752e8c5f3f8bb2a520f45168ae13",
     "7a2361b24db1fe34f532175d50e7e35739aa7f59d7ddba1b909bc815f090b208",
+    "7ab4813ca9a5631a6979ec78a45ddbb5d6958d0ba955c9f0d41141edc08d5f1a",
     "7aba1c64cede99e081e825d4da7cf4b3acc3d2b8675d5cbe2e08e6e6c0bd2a91",
     "7bb5702f82cd19f7de3bcd36dd339520f9d917a460602b74e90bf82da44d944b",
     "7bcb4a2f4b05266fa38555a4b899a0d364db6f54de4671cb9e3ddb9f14632d9b",
@@ -2625,6 +2704,7 @@
     "831c5a6f984a3a452830441f20d12e4ddc512fe4a64b09b20bcb338cb565f988",
     "83bef13656dc4b7b017452cc0331f34c52a396ae71499b1d7b3e810e59f5a745",
     "83c98bfed4d560a0c1582b5f5552c42503186f7bb51553f81447e2d247ee83f1",
+    "84debeab1251088748bae2cf8f68190d8f64469e002b7b1bc03a44be936ae5a1",
     "85d9220cc93b70bb39a6347416644b5d7d3557e116903b99cdc07ead9708a070",
     "862747635d9950414bfc2245186005c010d51fef2af7ce5e38ff36a6204cb749",
     "879dc164af68012f0a8e229e4e0ead288214ec5bb36e9c978a280df292d938fd",
@@ -2665,6 +2745,7 @@
     "972474bde75674634d49cf812d61bf77b6505f717d4774c6f6f21778d2accfcb",
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914",
     "97abd302f462de3216b394522b2f2d2cae00375499fb2e31b6a279ffb7883fdc",
+    "98fe8c9b3f5b24cd684fc7e531e2afaf5b3000801294f34cae29ae11c6dfcc2b",
     "994ae438be75d1ad5581baa9fc7a905a195689efb807ce51b23bf8b855b1fdf7",
     "9a215cb7cc6970adbf787da2166b8d5164ef7ad471b593fe0da50306ece6a8a0",
     "9a4ed1becb03d2341229f097ceeb15ab35aa3a14b8ac88bc19a8da757680cbf1",
@@ -2776,6 +2857,7 @@
     "ce482d6c95d713b0378448f18a3f7f03be12a6c733a79f37f4dfa30476077e13",
     "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887",
     "cec56704dbf9033b4ebbc882a2cf6c6dfa7d697e7eae20f95a3b653fdc1811db",
+    "ced83ddda2be939865a09ce0a9d210c416fc9090713ffd588ed4f563d3b38d07",
     "cf14563117ebe2af48206988149ae2f29c818f495e4352b32f31ec74524472a9",
     "cf321e1c32d628cd2178949aed931a561dc3b3b9e4ae1ee7933935d20f8650b9",
     "cf62bd184c7f1dde07959a2341254e8751711e4b00ae94ab5e293dbd57350b35",
@@ -2795,6 +2877,7 @@
     "d3b0fa8b77d16e6311c9c0226a12edd0784d75e38280f74f6ec4d567c1b8e88c",
     "d47262355e1247e2b4aad2742ee98d342db2a62070ace61196feb185c1a9da54",
     "d684441ea7cfc5dd1689d1ff586b9bada54540c049a017b4222db7f7fd3f02a2",
+    "d7722ae733ab9aef12d18bc44612883ea6e0f1150b1d8f59dfc4c55c3bd09de0",
     "d7cffbd8f4db9006c0ce0f24accab434b25cad19114c7978a3959d1822ddd3ed",
     "d8abc00d84e8f97ead7034933246fb46d25e26eceeb9df1358bb5eb09bde3775",
     "d8be569bf2a884a6616fa60d82df147af17bd29419fb5108341c998ef60fb238",
@@ -3185,7 +3268,10 @@
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
       "2026-12-04T19:43:08Z",
-      "2026-12-04T23:46:02Z"
+      "2026-12-04T23:46:02Z",
+      "2026-12-05T01:07:05Z",
+      "2026-12-05T01:22:32Z",
+      "2026-12-05T01:37:34Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3364,7 +3450,10 @@
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
       "2026-12-04T19:43:08Z",
-      "2026-12-04T23:46:02Z"
+      "2026-12-04T23:46:02Z",
+      "2026-12-05T01:07:05Z",
+      "2026-12-05T01:22:32Z",
+      "2026-12-05T01:37:34Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3543,7 +3632,10 @@
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
       "2026-12-04T19:43:08Z",
-      "2026-12-04T23:46:02Z"
+      "2026-12-04T23:46:02Z",
+      "2026-12-05T01:07:05Z",
+      "2026-12-05T01:22:32Z",
+      "2026-12-05T01:37:34Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3722,7 +3814,10 @@
       "2026-12-04T15:00:58Z",
       "2026-12-04T18:00:58Z",
       "2026-12-04T19:43:08Z",
-      "2026-12-04T23:46:02Z"
+      "2026-12-04T23:46:02Z",
+      "2026-12-05T01:07:05Z",
+      "2026-12-05T01:22:32Z",
+      "2026-12-05T01:37:34Z"
     ]
   },
   "version": 2
