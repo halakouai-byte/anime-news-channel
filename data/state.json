@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 25803,
+    "duplicates_total": 25890,
     "hold_total": 104,
-    "posts_today": 8,
+    "posts_today": 9,
     "posts_today_date": "2026-12-05",
-    "posts_total": 184,
-    "rejected_total": 5219
+    "posts_total": 185,
+    "rejected_total": 5234
   },
-  "last_fetch_utc": "2026-12-05T09:18:56Z",
-  "last_publish_utc": "2026-12-05T07:34:00Z",
+  "last_fetch_utc": "2026-12-05T09:52:50Z",
+  "last_publish_utc": "2026-12-05T09:52:52Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -199,7 +199,8 @@
     "d7722ae733ab9aef12d18bc44612883ea6e0f1150b1d8f59dfc4c55c3bd09de0": 189,
     "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8": 190,
     "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89": 191,
-    "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": 192
+    "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": 192,
+    "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261": 193
   },
   "posted_message_ids": [
     6,
@@ -385,25 +386,11 @@
     189,
     190,
     191,
-    192
+    192,
+    193
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "gundam seed freedom zero anime's trailer unveils theme songs",
-      "words": [
-        "anime's",
-        "freedom",
-        "gundam",
-        "seed",
-        "songs",
-        "theme",
-        "trailer",
-        "unveils",
-        "zero"
-      ],
-      "posted_utc": "2026-11-28T10:06:56Z"
-    },
     {
       "title_norm": "'kidou senshi gundam seed freedom zero' reveals production staff, theme song, main trailer",
       "words": [
@@ -1953,6 +1940,22 @@
         "wit"
       ],
       "posted_utc": "2026-12-05T07:34:00Z"
+    },
+    {
+      "title_norm": "'tougen anki: nikko kegon no taki-hen' announces supporting cast pair",
+      "words": [
+        "'tougen",
+        "anki:",
+        "announces",
+        "cast",
+        "kegon",
+        "nikko",
+        "no",
+        "pair",
+        "supporting",
+        "taki-hen'"
+      ],
+      "posted_utc": "2026-12-05T09:52:52Z"
     }
   ],
   "seen_at": {
@@ -2485,7 +2488,8 @@
     "7c4dff8a7916e5eeeec94e1a641246de15ea8af09dd520c6374f8ee1acf2ee89": "2026-12-05T07:18:53Z",
     "b065de5fdd3facfa20cd66a8e55bfe85ec04fb349085af63593b6900b0eb9d9d": "2026-12-05T07:18:53Z",
     "29f4054c6065a21c58676a80c03748b904d5473d1c5738b86f8121634e97b964": "2026-12-05T09:18:55Z",
-    "34d28fdb0ad2662796af8cbc16e4b9f4f2483326120d514a55e4ed44a1daf480": "2026-12-05T09:18:55Z"
+    "34d28fdb0ad2662796af8cbc16e4b9f4f2483326120d514a55e4ed44a1daf480": "2026-12-05T09:18:55Z",
+    "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261": "2026-12-05T09:52:50Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2701,6 +2705,7 @@
     "68c57ddeb41cc9d3cbf47ecf0ec2755654ef644879ef81b235ea2b3fcf576343",
     "68cc24e35bff654a05cd0825a9129fe996a5ef31f62a86e68811b559309077e0",
     "68e1c6dc5827ae5e3302f6b1d77feda7a14e64422085af3c32f41a391d28b9da",
+    "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261",
     "6b0c5343b43f9aeba4fc0b75661b689bebc8e18d4f18cd984851ad532bd5b765",
     "6b7a81660ff430840aeafe164ba1a86eba6effb0a6f6cfc8d3d3caa2741e8bfd",
     "6c0e521e4acb3891946b2c286e335e8af36acd022b1921de57780fdbcc4e106e",
@@ -3147,6 +3152,10 @@
     "demon slayer|other|10395": {
       "message_id": 183,
       "posted_utc": "2026-12-04T18:00:58Z"
+    },
+    "anki tougen|casting|10396": {
+      "message_id": 193,
+      "posted_utc": "2026-12-05T09:52:52Z"
     }
   },
   "template_usage_7d": {
@@ -3334,7 +3343,8 @@
       "2026-12-05T02:18:56Z",
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
-      "2026-12-05T07:34:00Z"
+      "2026-12-05T07:34:00Z",
+      "2026-12-05T09:52:52Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3520,7 +3530,8 @@
       "2026-12-05T02:18:56Z",
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
-      "2026-12-05T07:34:00Z"
+      "2026-12-05T07:34:00Z",
+      "2026-12-05T09:52:52Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3706,7 +3717,8 @@
       "2026-12-05T02:18:56Z",
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
-      "2026-12-05T07:34:00Z"
+      "2026-12-05T07:34:00Z",
+      "2026-12-05T09:52:52Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -3892,7 +3904,8 @@
       "2026-12-05T02:18:56Z",
       "2026-12-05T02:34:01Z",
       "2026-12-05T07:18:56Z",
-      "2026-12-05T07:34:00Z"
+      "2026-12-05T07:34:00Z",
+      "2026-12-05T09:52:52Z"
     ]
   },
   "version": 2
