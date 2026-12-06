@@ -9642,7 +9642,7 @@
       "franchise_en": null,
       "priority_score": 40,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "R6-hold",
       "created_utc": "2026-12-03T03:40:53Z"
     },
@@ -10844,7 +10844,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T04:26:01Z"
     },
@@ -12717,6 +12717,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-06T02:31:55Z"
+    },
+    {
+      "guid": "https://animecorner.me/original-anime-maiden-blood-reveals-first-trailer-key-visual-additional-cast-and-april-2027-premiere/",
+      "hash": "97c164a86c6fee261709479c2e7c10110d26548205305091e97f6d1be50ce470",
+      "story_key": null,
+      "title": "Original Anime Maiden Blood Reveals First Trailer, Key Visual, Additional Cast and April 2027 Premiere",
+      "link": "https://animecorner.me/original-anime-maiden-blood-reveals-first-trailer-key-visual-additional-cast-and-april-2027-premiere",
+      "summary": "Maiden Blood original anime revealed its first full trailer and key visual, along with three new voice cast members and an April 2027 release.",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-06T03:50:56+00:00",
+      "category": "تریلر",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-06T03:55:56Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
