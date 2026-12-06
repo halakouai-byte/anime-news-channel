@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 27826,
+    "duplicates_total": 27893,
     "hold_total": 107,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-12-06",
-    "posts_total": 193,
-    "rejected_total": 5622
+    "posts_total": 194,
+    "rejected_total": 5635
   },
-  "last_fetch_utc": "2026-12-06T03:55:57Z",
-  "last_publish_utc": "2026-12-05T19:36:01Z",
+  "last_fetch_utc": "2026-12-06T04:12:52Z",
+  "last_publish_utc": "2026-12-06T04:12:54Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -208,7 +208,8 @@
     "512e0a9bdcd4f3ef7bdc59b776e995211a65c7b046d9c8d58e309fe52f0ccc47": 198,
     "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": 199,
     "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": 200,
-    "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc": 201
+    "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc": 201,
+    "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0": 202
   },
   "posted_message_ids": [
     6,
@@ -403,7 +404,8 @@
     198,
     199,
     200,
-    201
+    201,
+    202
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1977,6 +1979,22 @@
         "“black"
       ],
       "posted_utc": "2026-12-05T19:36:01Z"
+    },
+    {
+      "title_norm": "'maiden blood' reveals additional cast, first promo for spring 2027",
+      "words": [
+        "'maiden",
+        "2027",
+        "additional",
+        "blood'",
+        "cast,",
+        "first",
+        "for",
+        "promo",
+        "reveals",
+        "spring"
+      ],
+      "posted_utc": "2026-12-06T04:12:54Z"
     }
   ],
   "seen_at": {
@@ -2531,7 +2549,8 @@
     "0b2ec57b776ab4f5e459fc8d6abd54713f0c87ffd788957a67fbb449591bb1c9": "2026-12-06T00:40:51Z",
     "86fc82084ca71351031c5bcbff75550e57b712b1415ba930cd799dded635a56a": "2026-12-06T01:13:00Z",
     "3677ee4dd21d78313ebfd9b77e0383b015d5d3bf0636cadd34af7617d53c5465": "2026-12-06T02:31:55Z",
-    "97c164a86c6fee261709479c2e7c10110d26548205305091e97f6d1be50ce470": "2026-12-06T03:55:56Z"
+    "97c164a86c6fee261709479c2e7c10110d26548205305091e97f6d1be50ce470": "2026-12-06T03:55:56Z",
+    "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0": "2026-12-06T04:12:51Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2638,6 +2657,7 @@
     "30eeff5fdb7e636c172ac6a005b19f098a0fe0c16833f90632bf5698fa49e88b",
     "319b7736de3a3db27afd354a734f108c355b6003e942f6621f0c4e242ecf522c",
     "3296e665e30c2de205e06ed36e12864d933b8e9842be706c90e12374e12bae1b",
+    "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0",
     "32d4e7117c68898cdd37430110bfc37d9caf4c58187f1bce3ede821bac0a8316",
     "33141cc79715c42006954feb2f4311b85ae2c33ee136a0c6bd38c6137e9a2d1d",
     "33f35bb813ad8de3b0b252e9678f6b3a634f18bde20da2d99cea9efa956d4084",
@@ -3419,7 +3439,8 @@
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
-      "2026-12-05T19:36:01Z"
+      "2026-12-05T19:36:01Z",
+      "2026-12-06T04:12:54Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3614,7 +3635,8 @@
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
-      "2026-12-05T19:36:01Z"
+      "2026-12-05T19:36:01Z",
+      "2026-12-06T04:12:54Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3809,7 +3831,8 @@
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
-      "2026-12-05T19:36:01Z"
+      "2026-12-05T19:36:01Z",
+      "2026-12-06T04:12:54Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -4004,7 +4027,8 @@
       "2026-12-05T12:43:54Z",
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
-      "2026-12-05T19:36:01Z"
+      "2026-12-05T19:36:01Z",
+      "2026-12-06T04:12:54Z"
     ]
   },
   "version": 2
