@@ -13010,6 +13010,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-06T10:19:54Z"
+    },
+    {
+      "guid": "https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-reveals-trailer-and-ending-song/",
+      "hash": "0bd34c633c6e79d7f7bd0be37bfef72c709f847fa09b2e9fb803b1f3d8a797ab",
+      "story_key": null,
+      "title": "The Guy She Was Interested In Wasn't a Guy At All Reveals Trailer and Ending Song",
+      "link": "https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-reveals-trailer-and-ending-song",
+      "summary": "The Guy She Was Interested In Wasn’t a Guy At All anime revealed a new trailer and ending theme song by 音羽-otoha-.",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-06T10:23:07+00:00",
+      "category": "تریلر",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-06T10:25:52Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
