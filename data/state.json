@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 28358,
-    "hold_total": 109,
+    "duplicates_total": 28421,
+    "hold_total": 110,
     "posts_today": 2,
     "posts_today_date": "2026-12-06",
     "posts_total": 195,
-    "rejected_total": 5730
+    "rejected_total": 5744
   },
-  "last_fetch_utc": "2026-12-06T09:50:51Z",
+  "last_fetch_utc": "2026-12-06T10:19:55Z",
   "last_publish_utc": "2026-12-06T08:38:51Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -411,21 +411,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'dengeki daisy' reveals additional cast, theme songs, second promo",
-      "words": [
-        "'dengeki",
-        "additional",
-        "cast,",
-        "daisy'",
-        "promo",
-        "reveals",
-        "second",
-        "songs,",
-        "theme"
-      ],
-      "posted_utc": "2026-11-29T09:56:54Z"
-    },
     {
       "title_norm": "'boukyaku battery (tv) 2nd season' reveals additional cast, new staff, teaser promo for spring 2027",
       "words": [
@@ -2562,7 +2547,9 @@
     "a7a760c12fbc2eab5b591684d58c09098505493359b5896b505b187b94ccffe3": "2026-12-06T09:44:51Z",
     "6b2b71e0413a2c84c16b21405a3c05af6c8b9c88a8353793f4bd425dd4f143ba": "2026-12-06T09:44:51Z",
     "16effe89d3caf2263ce4a0a33ef216a271da7d6213361a07fe89c17fdb384df5": "2026-12-06T09:44:51Z",
-    "1e63f08ae95f9386376a97af4f2f85e21525368037f5b6e3fdae53b7047f478a": "2026-12-06T09:50:51Z"
+    "1e63f08ae95f9386376a97af4f2f85e21525368037f5b6e3fdae53b7047f478a": "2026-12-06T09:50:51Z",
+    "a06292cca4b50fbff39851a41d41509e1d0c69c2865d026ea33eeec1b7d9e853": "2026-12-06T10:19:54Z",
+    "116b5c28a7b5c9283747cc2f136eaec7d781660daa7d603fb62fd985f46492d7": "2026-12-06T10:19:54Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2596,6 +2583,7 @@
     "0e50b7047253f8901a7629c1d742ee9d4aff9cce5f4eb4ed2fc580a6ee038a0b",
     "1031de6a59e9289d6dd663528dfd763fcddce2411333bfc2e7a635e50752dd59",
     "10f45aaeda9786487c7797e9279fae883e409c40add4f84be115dc3e5756dc21",
+    "116b5c28a7b5c9283747cc2f136eaec7d781660daa7d603fb62fd985f46492d7",
     "119958cfb13ca6391a5d82df5940c81153796c501e05beff4cb1124d190130fb",
     "12e4b3bfff61b5de9f377b538a1350bad8bbdac1f020421d249df8b3f9699944",
     "1312554494441355792f2bcf06a52c9642cf07ffc460d75a7a88099f5a49cccd",
@@ -2920,6 +2908,7 @@
     "9fcd0bd00e0591ee2ff3fdbf012d7249e819172429dcc34ea1ca14fbb7a0cc14",
     "9fee23ad5f009e1becfcb09973d2da94eaab44efde898d07a882efa524a9be7c",
     "a0124da77253aeb4ba4868a8959365b9a387ef4c5320e849339af6567467aee8",
+    "a06292cca4b50fbff39851a41d41509e1d0c69c2865d026ea33eeec1b7d9e853",
     "a2a43b4d6c104dff96af192215549bbf008dea99d6cf88b8d36e5470029526f5",
     "a3069196137b2e46ca7d0c01d00ed2445111a7096966330c2e27f1a22c0f2175",
     "a32905d4a2fd80e98d6d6cfff5f623a197fecf3ea2390c165b0664820e094aa0",
