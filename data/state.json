@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 29131,
+    "duplicates_total": 29189,
     "hold_total": 112,
     "posts_today": 7,
     "posts_today_date": "2026-12-06",
     "posts_total": 200,
-    "rejected_total": 5898
+    "rejected_total": 5907
   },
-  "last_fetch_utc": "2026-12-06T19:01:24Z",
+  "last_fetch_utc": "2026-12-06T19:45:54Z",
   "last_publish_utc": "2026-12-06T18:45:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -421,44 +421,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "monogatari series: off & monster season wazamonogatari: karen ogre reveals december 31 premiere date",
-      "words": [
-        "&",
-        "31",
-        "date",
-        "december",
-        "karen",
-        "monogatari",
-        "monster",
-        "off",
-        "ogre",
-        "premiere",
-        "reveals",
-        "season",
-        "series:",
-        "wazamonogatari:"
-      ],
-      "posted_utc": "2026-11-29T19:02:58Z"
-    },
-    {
-      "title_norm": "new oishinbo tv anime releases new trailer featuring opening and ending theme songs",
-      "words": [
-        "and",
-        "anime",
-        "ending",
-        "featuring",
-        "new",
-        "oishinbo",
-        "opening",
-        "releases",
-        "songs",
-        "theme",
-        "trailer",
-        "tv"
-      ],
-      "posted_utc": "2026-11-29T19:42:52Z"
-    },
     {
       "title_norm": "welcome to demon school! iruma-kun: irumafia edition anime announces gero’s new song “angura”",
       "words": [
@@ -2638,7 +2600,8 @@
     "0fe164f763184bc9e2fe9f62c90206e73168407dc786e204f591b66761303e17": "2026-12-06T15:26:19Z",
     "d48512c71759fc1cfd1f399c651d36ae4a85a5ab0b6e4071baca33678d16172c": "2026-12-06T15:41:49Z",
     "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": "2026-12-06T16:19:53Z",
-    "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": "2026-12-06T18:45:54Z"
+    "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": "2026-12-06T18:45:54Z",
+    "35aa836a1e9282d59aad03651635449582b7d333035e3fd014adfcef058c38ed": "2026-12-06T19:45:54Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2761,6 +2724,7 @@
     "34e4af2d8b0f5cd18558098139452603335baedf5391685962a8dce833e85303",
     "356a0d9f5b6564c258202890b0143484d47b4db522398012c7b84f5a9078adcf",
     "3577035393b31f439f2e5405df170e4fe2bbb13e5a435a7d6daaf5a506592a47",
+    "35aa836a1e9282d59aad03651635449582b7d333035e3fd014adfcef058c38ed",
     "35ff04ab00fd80aac65906abbf4394fa418795ec8dbb8d3d4c57acb1ba54318f",
     "3625cb88996cff45247cb5839b1638ff16102c1b0c020da9cbb34fafa8f3545d",
     "3677ee4dd21d78313ebfd9b77e0383b015d5d3bf0636cadd34af7617d53c5465",
