@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 28789,
-    "hold_total": 111,
-    "posts_today": 3,
+    "duplicates_total": 28845,
+    "hold_total": 112,
+    "posts_today": 4,
     "posts_today_date": "2026-12-06",
-    "posts_total": 196,
-    "rejected_total": 5828
+    "posts_total": 197,
+    "rejected_total": 5841
   },
-  "last_fetch_utc": "2026-12-06T14:16:00Z",
-  "last_publish_utc": "2026-12-06T11:32:58Z",
+  "last_fetch_utc": "2026-12-06T15:10:53Z",
+  "last_publish_utc": "2026-12-06T15:10:55Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -211,7 +211,8 @@
     "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc": 201,
     "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0": 202,
     "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e": 203,
-    "80cd559c9ee6972e97bdf0d729e72d11ff07da12c2fb02f1ab04201516290587": 204
+    "80cd559c9ee6972e97bdf0d729e72d11ff07da12c2fb02f1ab04201516290587": 204,
+    "e08d9890e2940606fee905e2800775138630fd912e5127cbdf1fb8d54e0bcccb": 205
   },
   "posted_message_ids": [
     6,
@@ -409,7 +410,8 @@
     201,
     202,
     203,
-    204
+    204,
+    205
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1983,6 +1985,23 @@
         "theme,"
       ],
       "posted_utc": "2026-12-06T11:32:58Z"
+    },
+    {
+      "title_norm": "undead unluck season 2 reveals teaser visual, confirms 2028 release date",
+      "words": [
+        "2",
+        "2028",
+        "confirms",
+        "date",
+        "release",
+        "reveals",
+        "season",
+        "teaser",
+        "undead",
+        "unluck",
+        "visual,"
+      ],
+      "posted_utc": "2026-12-06T15:10:55Z"
     }
   ],
   "seen_at": {
@@ -2555,7 +2574,9 @@
     "80cd559c9ee6972e97bdf0d729e72d11ff07da12c2fb02f1ab04201516290587": "2026-12-06T11:32:54Z",
     "52ff457b79713c423a098b3c4a54b09023ea1e0155e5dea1c90f18a2f4eb3380": "2026-12-06T12:22:55Z",
     "c2e139b0e074677f70abf1eea479c49fdbf12992ff661b626837a24f6bd8d97f": "2026-12-06T12:22:55Z",
-    "ee6af5f963948ca36da295ae4a26e9509906b417acfb4fc326f855d0d2274281": "2026-12-06T13:19:58Z"
+    "ee6af5f963948ca36da295ae4a26e9509906b417acfb4fc326f855d0d2274281": "2026-12-06T13:19:58Z",
+    "d5164fde47f0796d8ba3e26d72a1b02fd3cfdee7abdd9f5944594e745f9c9cb7": "2026-12-06T15:10:52Z",
+    "e08d9890e2940606fee905e2800775138630fd912e5127cbdf1fb8d54e0bcccb": "2026-12-06T15:10:52Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -3042,6 +3063,7 @@
     "d3b0fa8b77d16e6311c9c0226a12edd0784d75e38280f74f6ec4d567c1b8e88c",
     "d3d9115bcf19bafee3abb2d7010a364cc281e080af441c8ca15c90137edb3472",
     "d47262355e1247e2b4aad2742ee98d342db2a62070ace61196feb185c1a9da54",
+    "d5164fde47f0796d8ba3e26d72a1b02fd3cfdee7abdd9f5944594e745f9c9cb7",
     "d684441ea7cfc5dd1689d1ff586b9bada54540c049a017b4222db7f7fd3f02a2",
     "d7722ae733ab9aef12d18bc44612883ea6e0f1150b1d8f59dfc4c55c3bd09de0",
     "d7cffbd8f4db9006c0ce0f24accab434b25cad19114c7978a3959d1822ddd3ed",
@@ -3064,6 +3086,7 @@
     "df37a01fb80f08e780865657ec9c56b03f77e2b79b105c4332f872dbfea66436",
     "dff4873a2ddff2acc1556e9b701cb5617dbcf4e225c40eb1b6a97ff87c80f6d9",
     "e05099ec7b2ae0e05cf398bb3fb8a7f35faf353f9587ec1e0ef989205f0aa2f2",
+    "e08d9890e2940606fee905e2800775138630fd912e5127cbdf1fb8d54e0bcccb",
     "e11893dc6d6b756c62edf33aef01594889157db6cf14f052d22e4e0f098478d6",
     "e22706b4196da7799daefc339c2e9bf32b3d38776770ab83c48a87f13d79a891",
     "e3eca932d891803920de35f7792480e085ecd94a9f51d99a169c393c7ec7f932",
@@ -3464,7 +3487,8 @@
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
       "2026-12-06T08:38:51Z",
-      "2026-12-06T11:32:58Z"
+      "2026-12-06T11:32:58Z",
+      "2026-12-06T15:10:55Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3662,7 +3686,8 @@
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
       "2026-12-06T08:38:51Z",
-      "2026-12-06T11:32:58Z"
+      "2026-12-06T11:32:58Z",
+      "2026-12-06T15:10:55Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3860,7 +3885,8 @@
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
       "2026-12-06T08:38:51Z",
-      "2026-12-06T11:32:58Z"
+      "2026-12-06T11:32:58Z",
+      "2026-12-06T15:10:55Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -4058,7 +4084,8 @@
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
       "2026-12-06T08:38:51Z",
-      "2026-12-06T11:32:58Z"
+      "2026-12-06T11:32:58Z",
+      "2026-12-06T15:10:55Z"
     ]
   },
   "version": 2
