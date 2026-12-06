@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 29189,
+    "duplicates_total": 29248,
     "hold_total": 112,
-    "posts_today": 7,
+    "posts_today": 8,
     "posts_today_date": "2026-12-06",
-    "posts_total": 200,
-    "rejected_total": 5907
+    "posts_total": 201,
+    "rejected_total": 5916
   },
-  "last_fetch_utc": "2026-12-06T19:45:54Z",
-  "last_publish_utc": "2026-12-06T18:45:56Z",
+  "last_fetch_utc": "2026-12-06T20:01:03Z",
+  "last_publish_utc": "2026-12-06T20:01:05Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -215,7 +215,8 @@
     "e08d9890e2940606fee905e2800775138630fd912e5127cbdf1fb8d54e0bcccb": 205,
     "0fe164f763184bc9e2fe9f62c90206e73168407dc786e204f591b66761303e17": 206,
     "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": 207,
-    "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": 208
+    "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": 208,
+    "3bf11660ddd5f5a2d7f6f41e149901819b299095f4e57851f7db75ca5ef3eba0": 209
   },
   "posted_message_ids": [
     6,
@@ -417,7 +418,8 @@
     205,
     206,
     207,
-    208
+    208,
+    209
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -2022,6 +2024,27 @@
         "x"
       ],
       "posted_utc": "2026-12-06T18:45:56Z"
+    },
+    {
+      "title_norm": "lord of mysteries season 2: faceless arc reveals new trailer, january 2027 release on crunchyroll",
+      "words": [
+        "2027",
+        "2:",
+        "arc",
+        "crunchyroll",
+        "faceless",
+        "january",
+        "lord",
+        "mysteries",
+        "new",
+        "of",
+        "on",
+        "release",
+        "reveals",
+        "season",
+        "trailer,"
+      ],
+      "posted_utc": "2026-12-06T20:01:05Z"
     }
   ],
   "seen_at": {
@@ -2601,7 +2624,8 @@
     "d48512c71759fc1cfd1f399c651d36ae4a85a5ab0b6e4071baca33678d16172c": "2026-12-06T15:41:49Z",
     "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": "2026-12-06T16:19:53Z",
     "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": "2026-12-06T18:45:54Z",
-    "35aa836a1e9282d59aad03651635449582b7d333035e3fd014adfcef058c38ed": "2026-12-06T19:45:54Z"
+    "35aa836a1e9282d59aad03651635449582b7d333035e3fd014adfcef058c38ed": "2026-12-06T19:45:54Z",
+    "3bf11660ddd5f5a2d7f6f41e149901819b299095f4e57851f7db75ca5ef3eba0": "2026-12-06T20:01:02Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2745,6 +2769,7 @@
     "3ad4a0ad750aab622b206e934263a4683c3ac29f3cf2e021d1701f630321e553",
     "3bb638aaa3c3080d8be38741db1c41a4f9c2c3a79a5653c4a2963656fee2a324",
     "3bcde6cf756aaad2da8a57dc04807b2fbcaf7f91c805765ade9a5f8ae9919fd0",
+    "3bf11660ddd5f5a2d7f6f41e149901819b299095f4e57851f7db75ca5ef3eba0",
     "3c1437beaeb3e29f68da14c92e306dd179c360943470f5e03d08f8c7af169af1",
     "3c78522c371c3c0bdd6e486568896698ed1873f429f2b8ef66cc419260acc9c2",
     "3c86a48acfe34fd3860ca7d0d39d662c013908e90c5cc36d9d43dcdc002f61e4",
@@ -3525,7 +3550,8 @@
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
-      "2026-12-06T18:45:56Z"
+      "2026-12-06T18:45:56Z",
+      "2026-12-06T20:01:05Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3727,7 +3753,8 @@
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
-      "2026-12-06T18:45:56Z"
+      "2026-12-06T18:45:56Z",
+      "2026-12-06T20:01:05Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3929,7 +3956,8 @@
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
-      "2026-12-06T18:45:56Z"
+      "2026-12-06T18:45:56Z",
+      "2026-12-06T20:01:05Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -4131,7 +4159,8 @@
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
-      "2026-12-06T18:45:56Z"
+      "2026-12-06T18:45:56Z",
+      "2026-12-06T20:01:05Z"
     ]
   },
   "version": 2

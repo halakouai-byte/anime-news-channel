@@ -193,3 +193,4 @@
 - 2026-12-06T15:26:22Z UTC (15 آذر 1405، تهران): posted message_id=206 guid=https://animetv-jp.net/?p=52087 category=فصل جدید score=50 breaking=False latency_min=14.7
 - 2026-12-06T16:19:56Z UTC (15 آذر 1405، تهران): posted message_id=207 guid=https://www.animenewsnetwork.com/cms/.244524 category=فصل جدید score=50 breaking=False latency_min=61.7
 - 2026-12-06T18:45:56Z UTC (15 آذر 1405، تهران): posted message_id=208 guid=https://animecorner.me/crunchyroll-to-stream-spy-x-family-season-4-in-2027-reveals-teaser-trailer/ category=تریلر score=80 breaking=True latency_min=3.1
+- 2026-12-06T20:01:05Z UTC (15 آذر 1405، تهران): posted message_id=209 guid=https://animecorner.me/lord-of-mysteries-season-2-faceless-arc-reveals-new-trailer-january-2027-release-on-crunchyroll/ category=تریلر score=50 breaking=False latency_min=2.7
