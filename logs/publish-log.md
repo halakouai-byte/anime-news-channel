@@ -191,3 +191,4 @@
 - 2026-12-06T11:32:58Z UTC (15 آذر 1405، تهران): posted message_id=204 guid=https://myanimelist.net/news/75025679?_location=rss category=فصل جدید score=45 breaking=False latency_min=3.5
 - 2026-12-06T15:10:55Z UTC (15 آذر 1405، تهران): posted message_id=205 guid=https://animecorner.me/undead-unluck-season-2-reveals-teaser-visual-confirms-2028-release-date/ category=فصل جدید score=50 breaking=False latency_min=1.4
 - 2026-12-06T15:26:22Z UTC (15 آذر 1405، تهران): posted message_id=206 guid=https://animetv-jp.net/?p=52087 category=فصل جدید score=50 breaking=False latency_min=14.7
+- 2026-12-06T16:19:56Z UTC (15 آذر 1405، تهران): posted message_id=207 guid=https://www.animenewsnetwork.com/cms/.244524 category=فصل جدید score=50 breaking=False latency_min=61.7
