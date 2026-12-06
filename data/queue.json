@@ -12849,8 +12849,8 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-06T08:38:48Z"
     },
     {
@@ -12896,8 +12896,8 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-06T09:44:51Z"
     },
     {
@@ -12918,8 +12918,8 @@
       "franchise_en": null,
       "priority_score": 55,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-06T09:44:51Z"
     },
     {
@@ -12944,6 +12944,28 @@
       "hold_reason": "",
       "created_utc": "2026-12-06T09:44:51Z",
       "duplicate_of": 199
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=52056",
+      "hash": "1e63f08ae95f9386376a97af4f2f85e21525368037f5b6e3fdae53b7047f478a",
+      "story_key": null,
+      "title": "MURCIÉLAGO TV Anime Reveals Main Trailer Featuring Opening Theme Song by ALI",
+      "link": "https://animetv-jp.net/murcielago-tv-anime-reveals-main-trailer-featuring-opening-theme-song-by-ali",
+      "summary": "The MURCIÉLAGO anime has released a new main trailer and key visual, along with two additional cast members and details about its opening theme song. The anime is scheduled to premiere in Japan on January 9, 2027. ALI performs the opening theme song, titled “LILY (HENDRIX ORGASM)”, while EMNW performs the ending theme song, “CRUSH […] L’article MURCIÉLAGO TV Anime Reveals Main Trailer Featuring Opening Theme Song by ALI est apparu en premier sur AnimeTV チェーン .",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-06T09:50:08+00:00",
+      "category": "تریلر",
+      "category_score": 6,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-06T09:50:51Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
