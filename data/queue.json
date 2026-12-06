@@ -12695,6 +12695,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-06T01:13:00Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244507",
+      "hash": "3677ee4dd21d78313ebfd9b77e0383b015d5d3bf0636cadd34af7617d53c5465",
+      "story_key": null,
+      "title": "That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27",
+      "link": "https://animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507",
+      "summary": "Rimuru no Yūga na Dassō-geki originally slated for 2026",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-06T02:00:00+00:00",
+      "category": "رویداد",
+      "category_score": 1,
+      "category_source": "keyword",
+      "event_type": "date",
+      "franchise_en": null,
+      "priority_score": 60,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-06T02:31:55Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
