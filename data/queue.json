@@ -10731,7 +10731,7 @@
       "franchise_en": null,
       "priority_score": 40,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T01:19:13Z"
     },
@@ -12673,6 +12673,28 @@
       "status": "HOLD",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-06T00:40:51Z"
+    },
+    {
+      "guid": "https://www.animenewsnetwork.com/cms/.244417",
+      "hash": "86fc82084ca71351031c5bcbff75550e57b712b1415ba930cd799dded635a56a",
+      "story_key": null,
+      "title": "Cherry Magic! Manga Creator Yū Toyota to Launch New Series",
+      "link": "https://animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
+      "summary": "40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga launches before January 1",
+      "source": "ANN",
+      "source_name": "Anime News Network",
+      "tier": 1,
+      "pubDate": "2026-12-06T00:48:51+00:00",
+      "category": "مانگا و اقتباس",
+      "category_score": 3,
+      "category_source": "keyword",
+      "event_type": "announcement",
+      "franchise_en": null,
+      "priority_score": 60,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:why_specific",
+      "created_utc": "2026-12-06T01:13:00Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
