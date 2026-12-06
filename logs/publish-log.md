@@ -188,3 +188,4 @@
 - 2026-12-05T19:36:01Z UTC (14 آذر 1405، تهران): posted message_id=201 guid=https://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video/ category=فصل جدید score=75 breaking=False latency_min=3.7
 - 2026-12-06T04:12:54Z UTC (15 آذر 1405، تهران): posted message_id=202 guid=https://myanimelist.net/news/75024872?_location=rss category=فصل جدید score=50 breaking=False latency_min=2.9
 - 2026-12-06T08:38:51Z UTC (15 آذر 1405، تهران): posted message_id=203 guid=https://animetv-jp.net/?p=52041 category=فیلم score=50 breaking=False latency_min=1.9
+- 2026-12-06T11:32:58Z UTC (15 آذر 1405، تهران): posted message_id=204 guid=https://myanimelist.net/news/75025679?_location=rss category=فصل جدید score=45 breaking=False latency_min=3.5

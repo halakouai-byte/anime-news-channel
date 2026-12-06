@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 28549,
+    "duplicates_total": 28610,
     "hold_total": 110,
-    "posts_today": 2,
+    "posts_today": 3,
     "posts_today_date": "2026-12-06",
-    "posts_total": 195,
-    "rejected_total": 5772
+    "posts_total": 196,
+    "rejected_total": 5786
   },
-  "last_fetch_utc": "2026-12-06T10:53:47Z",
-  "last_publish_utc": "2026-12-06T08:38:51Z",
+  "last_fetch_utc": "2026-12-06T11:32:55Z",
+  "last_publish_utc": "2026-12-06T11:32:58Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -210,7 +210,8 @@
     "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": 200,
     "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc": 201,
     "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0": 202,
-    "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e": 203
+    "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e": 203,
+    "80cd559c9ee6972e97bdf0d729e72d11ff07da12c2fb02f1ab04201516290587": 204
   },
   "posted_message_ids": [
     6,
@@ -407,31 +408,11 @@
     200,
     201,
     202,
-    203
+    203,
+    204
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'boukyaku battery (tv) 2nd season' reveals additional cast, new staff, teaser promo for spring 2027",
-      "words": [
-        "'boukyaku",
-        "(tv)",
-        "2027",
-        "2nd",
-        "additional",
-        "battery",
-        "cast,",
-        "for",
-        "new",
-        "promo",
-        "reveals",
-        "season'",
-        "spring",
-        "staff,",
-        "teaser"
-      ],
-      "posted_utc": "2026-11-29T11:36:56Z"
-    },
     {
       "title_norm": "monogatari series: off & monster season wazamonogatari: karen ogre reveals december 31 premiere date",
       "words": [
@@ -1983,6 +1964,25 @@
         "time"
       ],
       "posted_utc": "2026-12-06T08:38:51Z"
+    },
+    {
+      "title_norm": "'kininatteru hito ga otoko ja nakatta' reveals additional staff, ending theme, main promo",
+      "words": [
+        "'kininatteru",
+        "additional",
+        "ending",
+        "ga",
+        "hito",
+        "ja",
+        "main",
+        "nakatta'",
+        "otoko",
+        "promo",
+        "reveals",
+        "staff,",
+        "theme,"
+      ],
+      "posted_utc": "2026-12-06T11:32:58Z"
     }
   ],
   "seen_at": {
@@ -2551,7 +2551,8 @@
     "a06292cca4b50fbff39851a41d41509e1d0c69c2865d026ea33eeec1b7d9e853": "2026-12-06T10:19:54Z",
     "116b5c28a7b5c9283747cc2f136eaec7d781660daa7d603fb62fd985f46492d7": "2026-12-06T10:19:54Z",
     "0bd34c633c6e79d7f7bd0be37bfef72c709f847fa09b2e9fb803b1f3d8a797ab": "2026-12-06T10:25:52Z",
-    "607f1c8d448b4918eebf48df0f6182b9ddd01d8de35ffd010458934fe17825af": "2026-12-06T10:53:47Z"
+    "607f1c8d448b4918eebf48df0f6182b9ddd01d8de35ffd010458934fe17825af": "2026-12-06T10:53:47Z",
+    "80cd559c9ee6972e97bdf0d729e72d11ff07da12c2fb02f1ab04201516290587": "2026-12-06T11:32:54Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2846,6 +2847,7 @@
     "7f920cf9d4b7083c7228a9e11b53cd315da8b705b390ea06897beca885e0edc9",
     "7fd88509d070aab6bbfc92d6eadefa91ed8914be803ae5a73c4f0c53deb097ff",
     "806a0122a8d8e8dbe462b0b588130329b9bf1f83ae89f51b51288b113629701a",
+    "80cd559c9ee6972e97bdf0d729e72d11ff07da12c2fb02f1ab04201516290587",
     "810bc8f763383b1bf116c8b44c504bd217380e9da8f0f605dfbc3602781104c7",
     "81cff89317dcd38b991d7016007b178ab150fdda1c50111671d5cb27076794ef",
     "831c5a6f984a3a452830441f20d12e4ddc512fe4a64b09b20bcb338cb565f988",
@@ -3455,7 +3457,8 @@
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
-      "2026-12-06T08:38:51Z"
+      "2026-12-06T08:38:51Z",
+      "2026-12-06T11:32:58Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3652,7 +3655,8 @@
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
-      "2026-12-06T08:38:51Z"
+      "2026-12-06T08:38:51Z",
+      "2026-12-06T11:32:58Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3849,7 +3853,8 @@
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
-      "2026-12-06T08:38:51Z"
+      "2026-12-06T08:38:51Z",
+      "2026-12-06T11:32:58Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -4046,7 +4051,8 @@
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
       "2026-12-06T04:12:54Z",
-      "2026-12-06T08:38:51Z"
+      "2026-12-06T08:38:51Z",
+      "2026-12-06T11:32:58Z"
     ]
   },
   "version": 2
