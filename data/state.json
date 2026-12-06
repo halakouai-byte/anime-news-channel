@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 29367,
+    "duplicates_total": 29425,
     "hold_total": 112,
     "posts_today": 0,
     "posts_today_date": "2026-12-07",
     "posts_total": 201,
-    "rejected_total": 5934
+    "rejected_total": 5941
   },
-  "last_fetch_utc": "2026-12-06T20:36:04Z",
+  "last_fetch_utc": "2026-12-06T23:42:55Z",
   "last_publish_utc": "2026-12-06T20:01:05Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -423,25 +423,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "welcome to demon school! iruma-kun: irumafia edition anime announces gero’s new song “angura”",
-      "words": [
-        "anime",
-        "announces",
-        "demon",
-        "edition",
-        "gero’s",
-        "iruma-kun:",
-        "irumafia",
-        "new",
-        "school!",
-        "song",
-        "to",
-        "welcome",
-        "“angura”"
-      ],
-      "posted_utc": "2026-11-29T20:46:56Z"
-    },
     {
       "title_norm": "mobile suit gundam seed freedom zero anime releases main trailer and key visual",
       "words": [
@@ -2627,7 +2608,8 @@
     "35aa836a1e9282d59aad03651635449582b7d333035e3fd014adfcef058c38ed": "2026-12-06T19:45:54Z",
     "3bf11660ddd5f5a2d7f6f41e149901819b299095f4e57851f7db75ca5ef3eba0": "2026-12-06T20:01:02Z",
     "e3f8c2068017678ad3c35916c6adce98f95abe55c73f3a301f8bdc413f13eef5": "2026-12-06T20:16:30Z",
-    "bb9de4bf81b4210877b7cb4a837876ee7e5bf954ebb8d42a6e20d0cb65051697": "2026-12-06T20:36:04Z"
+    "bb9de4bf81b4210877b7cb4a837876ee7e5bf954ebb8d42a6e20d0cb65051697": "2026-12-06T20:36:04Z",
+    "52834f4c65571af5090740504b390133e0a3be3af8c999f23a403ddd2593e29a": "2026-12-06T23:42:55Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2818,6 +2800,7 @@
     "51a9fa21fad97a7dc8409bb5d168cf042450f1af89cd8a1b72f4763ae50c39e8",
     "51d52b2725860f6c35b269f31c97ccc4ef9a8ee75bb20c0531333f93ae3dddc0",
     "522b1723ba494b53ab9b27a9367db48149e97acb48fd25ecfaf1a383e72ca29d",
+    "52834f4c65571af5090740504b390133e0a3be3af8c999f23a403ddd2593e29a",
     "52ce1c83096320e36a9c7b8704378e993cac98cc4b8516486ad4e27e54803da7",
     "52ff457b79713c423a098b3c4a54b09023ea1e0155e5dea1c90f18a2f4eb3380",
     "53539e5a11586374c586eb42dd0642b25e586ef69c50cfd7a38b50fd594f5790",

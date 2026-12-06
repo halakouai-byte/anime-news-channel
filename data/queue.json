@@ -11717,7 +11717,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T22:19:50Z"
     },
@@ -11739,7 +11739,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-04T23:15:55Z"
     },
@@ -11786,7 +11786,7 @@
       "franchise_en": null,
       "priority_score": 40,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-04T23:45:55Z"
     },
@@ -13380,6 +13380,28 @@
       "status": "HOLD",
       "hold_reason": "gates_failed:why_specific",
       "created_utc": "2026-12-06T20:36:04Z"
+    },
+    {
+      "guid": "https://animetv-jp.net/?p=52091",
+      "hash": "52834f4c65571af5090740504b390133e0a3be3af8c999f23a403ddd2593e29a",
+      "story_key": null,
+      "title": "Maiden Blood Original Anime Reveals April 2027 Premiere, New Trailer and Additional Cast Members",
+      "link": "https://animetv-jp.net/maiden-blood-original-anime-reveals-april-2027-premiere-new-trailer-and-additional-cast-members",
+      "summary": "The original anime Maiden Blood is set to premiere in April 2027. A new visual and trailer have been released, along with the announcement of three additional cast members. New Trailer: Key Visual: ADDITIONAL CAST:Tahya: Hina KinoSabine: Ami KoshimizuDavid: Kenta Miyake CAST:Eva: Iori SaekiEpica: Yukari Anzai STAFF:Original Work: Seiji Kishi×Makoto Uezu×PONY CANYONDirector: Seiji KishiSeries Composition: […] L’article Maiden Blood Original Anime Reveals April 2027 Premiere, New Trailer and Addit",
+      "source": "AnimeTV",
+      "source_name": "AnimeTV",
+      "tier": 1,
+      "pubDate": "2026-12-06T23:40:46+00:00",
+      "category": "تریلر",
+      "category_score": 5,
+      "category_source": "keyword",
+      "event_type": "trailer",
+      "franchise_en": null,
+      "priority_score": 50,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
+      "created_utc": "2026-12-06T23:42:55Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
