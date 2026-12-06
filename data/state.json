@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 28164,
+    "duplicates_total": 28230,
     "hold_total": 109,
-    "posts_today": 1,
+    "posts_today": 2,
     "posts_today_date": "2026-12-06",
-    "posts_total": 194,
-    "rejected_total": 5688
+    "posts_total": 195,
+    "rejected_total": 5702
   },
-  "last_fetch_utc": "2026-12-06T08:17:51Z",
-  "last_publish_utc": "2026-12-06T04:12:54Z",
+  "last_fetch_utc": "2026-12-06T08:38:49Z",
+  "last_publish_utc": "2026-12-06T08:38:51Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -209,7 +209,8 @@
     "0d54966617a8c8fd5851668db5693fdb2516009a6f26bf26850735e6abd371da": 199,
     "983aed701f9be4212f8a7698f34f610a9ee8b66cd4e2c0bdb537182831f001d4": 200,
     "232286d0667c5cfcd18dd62fa9ab801dfc5ffdb6c13a2148c575e60fff8e15bc": 201,
-    "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0": 202
+    "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0": 202,
+    "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e": 203
   },
   "posted_message_ids": [
     6,
@@ -405,7 +406,8 @@
     199,
     200,
     201,
-    202
+    202,
+    203
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -1995,6 +1997,27 @@
         "spring"
       ],
       "posted_utc": "2026-12-06T04:12:54Z"
+    },
+    {
+      "title_norm": "doraemon: nobita’s steam-powered time machine anime film reveals poster and theme song by back number",
+      "words": [
+        "and",
+        "anime",
+        "back",
+        "by",
+        "doraemon:",
+        "film",
+        "machine",
+        "nobita’s",
+        "number",
+        "poster",
+        "reveals",
+        "song",
+        "steam-powered",
+        "theme",
+        "time"
+      ],
+      "posted_utc": "2026-12-06T08:38:51Z"
     }
   ],
   "seen_at": {
@@ -2553,7 +2576,9 @@
     "32ac7fcc8ba08aba177b563848f63c1d2c0a0c05e458407f9b7f05e41eb9c3e0": "2026-12-06T04:12:51Z",
     "087b6a59ca38b3cb5ac1b209e0bf7790cedf3a653c0ecf8f80e344db88dfb3c0": "2026-12-06T05:06:59Z",
     "133ead8d16165c693651c05824f41bc737449ee35253e3b0743cc740c140dca8": "2026-12-06T05:06:59Z",
-    "9f432c4cea02c501acb8a2bc862741052235c83376eb2ed3eb730cee1057388b": "2026-12-06T06:05:51Z"
+    "9f432c4cea02c501acb8a2bc862741052235c83376eb2ed3eb730cee1057388b": "2026-12-06T06:05:51Z",
+    "66c54d56301044b36852448ca7c0160e854b272f09569be5f39e315172f772eb": "2026-12-06T08:38:48Z",
+    "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e": "2026-12-06T08:38:48Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2775,6 +2800,7 @@
     "64f929ec3eefbe64146b4af8fff1acc824194ead7c239de748fdc22f7226d077",
     "659466f9ab04d82fa96858dc1bbb47012515a14ebcb0b32112bf8e6cfbf8503c",
     "65c3a01149fef3d1ebad659f140a7e80c1bab3d95432d528a189a8bc92c2f3e8",
+    "66c54d56301044b36852448ca7c0160e854b272f09569be5f39e315172f772eb",
     "6740671fc64b06eb3d565220757c9d814bf0fa36910f924df81282fa9ada03bd",
     "67623f0e59ade1240a7888f236f71ef673d433dbfc7ad0440ec4e0d10b00eef9",
     "679c11f6714c3ad3b90ee0b2d08a5ae2c7b138f3d59b96f824abfee50fce5ac4",
@@ -2785,6 +2811,7 @@
     "68e1c6dc5827ae5e3302f6b1d77feda7a14e64422085af3c32f41a391d28b9da",
     "6902682c32c4b2308edf47373afe50fd1aa651803a5eeb3a242f39816bc3af06",
     "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261",
+    "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e",
     "6b0c5343b43f9aeba4fc0b75661b689bebc8e18d4f18cd984851ad532bd5b765",
     "6b7a81660ff430840aeafe164ba1a86eba6effb0a6f6cfc8d3d3caa2741e8bfd",
     "6c0e521e4acb3891946b2c286e335e8af36acd022b1921de57780fdbcc4e106e",
@@ -3446,7 +3473,8 @@
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
-      "2026-12-06T04:12:54Z"
+      "2026-12-06T04:12:54Z",
+      "2026-12-06T08:38:51Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3642,7 +3670,8 @@
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
-      "2026-12-06T04:12:54Z"
+      "2026-12-06T04:12:54Z",
+      "2026-12-06T08:38:51Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3838,7 +3867,8 @@
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
-      "2026-12-06T04:12:54Z"
+      "2026-12-06T04:12:54Z",
+      "2026-12-06T08:38:51Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -4034,7 +4064,8 @@
       "2026-12-05T12:59:25Z",
       "2026-12-05T18:32:54Z",
       "2026-12-05T19:36:01Z",
-      "2026-12-06T04:12:54Z"
+      "2026-12-06T04:12:54Z",
+      "2026-12-06T08:38:51Z"
     ]
   },
   "version": 2
