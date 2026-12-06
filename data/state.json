@@ -6,14 +6,14 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 28230,
+    "duplicates_total": 28293,
     "hold_total": 109,
     "posts_today": 2,
     "posts_today_date": "2026-12-06",
     "posts_total": 195,
-    "rejected_total": 5702
+    "rejected_total": 5716
   },
-  "last_fetch_utc": "2026-12-06T08:38:49Z",
+  "last_fetch_utc": "2026-12-06T09:44:51Z",
   "last_publish_utc": "2026-12-06T08:38:51Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
@@ -411,26 +411,6 @@
   ],
   "queue_version": 1,
   "recent_titles": [
-    {
-      "title_norm": "'yozakura-san chi no daisakusen 2nd season part 2' reveals supporting cast pair, character promo",
-      "words": [
-        "'yozakura-san",
-        "2'",
-        "2nd",
-        "cast",
-        "character",
-        "chi",
-        "daisakusen",
-        "no",
-        "pair,",
-        "part",
-        "promo",
-        "reveals",
-        "season",
-        "supporting"
-      ],
-      "posted_utc": "2026-11-29T09:36:57Z"
-    },
     {
       "title_norm": "'dengeki daisy' reveals additional cast, theme songs, second promo",
       "words": [
@@ -2578,7 +2558,10 @@
     "133ead8d16165c693651c05824f41bc737449ee35253e3b0743cc740c140dca8": "2026-12-06T05:06:59Z",
     "9f432c4cea02c501acb8a2bc862741052235c83376eb2ed3eb730cee1057388b": "2026-12-06T06:05:51Z",
     "66c54d56301044b36852448ca7c0160e854b272f09569be5f39e315172f772eb": "2026-12-06T08:38:48Z",
-    "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e": "2026-12-06T08:38:48Z"
+    "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e": "2026-12-06T08:38:48Z",
+    "a7a760c12fbc2eab5b591684d58c09098505493359b5896b505b187b94ccffe3": "2026-12-06T09:44:51Z",
+    "6b2b71e0413a2c84c16b21405a3c05af6c8b9c88a8353793f4bd425dd4f143ba": "2026-12-06T09:44:51Z",
+    "16effe89d3caf2263ce4a0a33ef216a271da7d6213361a07fe89c17fdb384df5": "2026-12-06T09:44:51Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -2621,6 +2604,7 @@
     "156348982ae9f94fd8717e2f78b886382fd4cec3afda1ab466962064d87137d3",
     "157552adaecb39aa437277bc7d2fb002732d3bcad2baab26ab6cebc5d5f1414f",
     "16043adcefa9b61a19cf2c77876104afaa74f95e1ebb327db72b90961d86d2ef",
+    "16effe89d3caf2263ce4a0a33ef216a271da7d6213361a07fe89c17fdb384df5",
     "177e451d9b0c7f0ff06f17a2cdf31a0d802278301d5dcd1dbcb6ee0989d5246e",
     "178608b2a2e86acc22ec65497825bf570a1d219cfa9e211d57bac1fd87a01b2b",
     "17f3a9cff726a2162ecc481c2327c637e95aaea4394743a68687fb6d603fb843",
@@ -2813,6 +2797,7 @@
     "69cfdc084b02e38b433bbd3bee50a2e29e4232dbb9cae583dc479f24320e6261",
     "6a77a2cc5675784d0dd2bc7ad46b433b7061cdef2ab555ad9abf91b189283a4e",
     "6b0c5343b43f9aeba4fc0b75661b689bebc8e18d4f18cd984851ad532bd5b765",
+    "6b2b71e0413a2c84c16b21405a3c05af6c8b9c88a8353793f4bd425dd4f143ba",
     "6b7a81660ff430840aeafe164ba1a86eba6effb0a6f6cfc8d3d3caa2741e8bfd",
     "6c0e521e4acb3891946b2c286e335e8af36acd022b1921de57780fdbcc4e106e",
     "6c1d44ef43dd29bc58fa10ece5b287ad2cedd56b487a5b5ccbc329558ecf54d7",
@@ -2946,6 +2931,7 @@
     "a6124f8fe24d5e2f79c8be5d897afc9a2ee8d5db061fc493b9237946b23d4f0a",
     "a636d30748d55f3292c51d663ad13a91c43be0475455cc22b3bcf5cac730ad94",
     "a6b2f0f8a070ee79587074f72dc265c6c17721234d00313a340f519c88ad0125",
+    "a7a760c12fbc2eab5b591684d58c09098505493359b5896b505b187b94ccffe3",
     "a837eae7bf900bdae752c17c6fd8d9cd56381a830470c266381f701a70e228a9",
     "a87c83d28568ee02bcf1d330cd9baf235eeecfa102720c279393ed79b7d269c6",
     "a8beb4da25bf82638105ba08ff26cbe8631964ffdc2851b7526c6bcba121611d",
