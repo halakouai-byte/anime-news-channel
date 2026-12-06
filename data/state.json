@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 29018,
+    "duplicates_total": 29074,
     "hold_total": 112,
-    "posts_today": 6,
+    "posts_today": 7,
     "posts_today_date": "2026-12-06",
-    "posts_total": 199,
-    "rejected_total": 5879
+    "posts_total": 200,
+    "rejected_total": 5889
   },
-  "last_fetch_utc": "2026-12-06T16:19:53Z",
-  "last_publish_utc": "2026-12-06T16:19:56Z",
+  "last_fetch_utc": "2026-12-06T18:45:54Z",
+  "last_publish_utc": "2026-12-06T18:45:56Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -214,7 +214,8 @@
     "80cd559c9ee6972e97bdf0d729e72d11ff07da12c2fb02f1ab04201516290587": 204,
     "e08d9890e2940606fee905e2800775138630fd912e5127cbdf1fb8d54e0bcccb": 205,
     "0fe164f763184bc9e2fe9f62c90206e73168407dc786e204f591b66761303e17": 206,
-    "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": 207
+    "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": 207,
+    "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": 208
   },
   "posted_message_ids": [
     6,
@@ -415,7 +416,8 @@
     204,
     205,
     206,
-    207
+    207,
+    208
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -2039,6 +2041,25 @@
         "unluck"
       ],
       "posted_utc": "2026-12-06T16:19:56Z"
+    },
+    {
+      "title_norm": "crunchyroll to stream spy x family season 4 in 2027, reveals teaser trailer",
+      "words": [
+        "2027,",
+        "4",
+        "crunchyroll",
+        "family",
+        "in",
+        "reveals",
+        "season",
+        "spy",
+        "stream",
+        "teaser",
+        "to",
+        "trailer",
+        "x"
+      ],
+      "posted_utc": "2026-12-06T18:45:56Z"
     }
   ],
   "seen_at": {
@@ -2616,7 +2637,8 @@
     "e08d9890e2940606fee905e2800775138630fd912e5127cbdf1fb8d54e0bcccb": "2026-12-06T15:10:52Z",
     "0fe164f763184bc9e2fe9f62c90206e73168407dc786e204f591b66761303e17": "2026-12-06T15:26:19Z",
     "d48512c71759fc1cfd1f399c651d36ae4a85a5ab0b6e4071baca33678d16172c": "2026-12-06T15:41:49Z",
-    "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": "2026-12-06T16:19:53Z"
+    "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": "2026-12-06T16:19:53Z",
+    "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": "2026-12-06T18:45:54Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -3043,6 +3065,7 @@
     "bec3fcbb78efdeef4be5fba6b08a936a8cbdaed506a85aa8b9b07913c9f7cb85",
     "bedcaeae956f1b12014f0731795465350b3fc4ebbd94e65c2c41183cd438a9e3",
     "bf2c6b21ad39f60264e4379044a81876161b23d02d6aa58e1629864d8ce0f570",
+    "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce",
     "bf7c568c0c4935d6372543eccba15760e6c3cfe7ac3784beb5e5ba982ad144df",
     "c0ad3704b46d73c4a38cc379de60d6b9f8907cae22d575a94b6aad09410d4eb0",
     "c0c93873636a2d76ed5094870b5d47a58dd57fe8c9fac21c9c35ef9720057c63",
@@ -3331,6 +3354,10 @@
     "black clover|announcement|10396": {
       "message_id": 201,
       "posted_utc": "2026-12-05T19:36:01Z"
+    },
+    "family spy|trailer|10396": {
+      "message_id": 208,
+      "posted_utc": "2026-12-06T18:45:56Z"
     }
   },
   "template_usage_7d": {
@@ -3533,7 +3560,8 @@
       "2026-12-06T11:32:58Z",
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
-      "2026-12-06T16:19:56Z"
+      "2026-12-06T16:19:56Z",
+      "2026-12-06T18:45:56Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3734,7 +3762,8 @@
       "2026-12-06T11:32:58Z",
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
-      "2026-12-06T16:19:56Z"
+      "2026-12-06T16:19:56Z",
+      "2026-12-06T18:45:56Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3935,7 +3964,8 @@
       "2026-12-06T11:32:58Z",
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
-      "2026-12-06T16:19:56Z"
+      "2026-12-06T16:19:56Z",
+      "2026-12-06T18:45:56Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -4136,7 +4166,8 @@
       "2026-12-06T11:32:58Z",
       "2026-12-06T15:10:55Z",
       "2026-12-06T15:26:22Z",
-      "2026-12-06T16:19:56Z"
+      "2026-12-06T16:19:56Z",
+      "2026-12-06T18:45:56Z"
     ]
   },
   "version": 2
