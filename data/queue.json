@@ -9551,7 +9551,7 @@
       "franchise_en": "Gintama",
       "priority_score": 60,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-02T23:10:54Z"
     },
@@ -9573,7 +9573,7 @@
       "franchise_en": null,
       "priority_score": 40,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-03T00:20:54Z"
     },
@@ -10596,7 +10596,7 @@
       "franchise_en": null,
       "priority_score": 55,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-03T23:36:52Z"
     },
@@ -10662,7 +10662,7 @@
       "franchise_en": null,
       "priority_score": 45,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-04T00:14:51Z"
     },
@@ -10684,7 +10684,7 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "STALE",
       "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-04T00:37:41Z"
     },
@@ -12651,6 +12651,28 @@
       "message_id": 201,
       "posted_utc": "2026-12-05T19:36:01Z",
       "caption": "Black Clover؛ فصل ۲\n\nاگر بلک کلاور را دنبال می‌کنید، این خبر مال شماست: فصل ۲ اثر رسما تایید شد.\n\nگزارش کامل این خبر در Anime Corner آمده است؛ جایی که زمان‌بندی و عوامل اصلی اثر هم در آن آمده و لینک آن در انتهای همین پست است تا خودتان هم بخوانید. بلک کلاور از آن آثاری است که هر خبر تازه‌اش در دنیای انیمه بازتاب دارد؛ این اعلام هم از همان جنس خبرهاست و نشان می‌دهد عوامل ساخت هنوز برای این اثر برنامه دارند.\n\nچرا مهم است؟ چون تایید فصل ۲ یعنی قصه بلک کلاور ادامه دارد و بخشی که مدت‌ها درباره‌اش حرف زده می‌شد، حالا واقعا ساخته می‌شود.\n\nمنبع: Anime Corner\nhttps://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video\n\n#انیمه #BlackClover #فصل_جدید"
+    },
+    {
+      "guid": "https://animecorner.me/nao-toyama-celebrates-10-year-singing-career-with-greatest-hits-album/",
+      "hash": "0b2ec57b776ab4f5e459fc8d6abd54713f0c87ffd788957a67fbb449591bb1c9",
+      "story_key": null,
+      "title": "Nao Toyama Celebrates 10-Year Singing Career with Greatest Hits Album",
+      "link": "https://animecorner.me/nao-toyama-celebrates-10-year-singing-career-with-greatest-hits-album",
+      "summary": "Voice actress and singer Nao Toyama will celebrate her 10-year singing career in 2027.…",
+      "source": "AnimeCorner",
+      "source_name": "Anime Corner",
+      "tier": 1,
+      "pubDate": "2026-12-06T00:37:21+00:00",
+      "category": "رویداد",
+      "category_score": 0,
+      "category_source": "keyword",
+      "event_type": "other",
+      "franchise_en": null,
+      "priority_score": 40,
+      "is_breaking": false,
+      "status": "HOLD",
+      "hold_reason": "low-confidence",
+      "created_utc": "2026-12-06T00:40:51Z"
     }
   ],
   "note": "صف انتشار. وضعیت‌ها: QUEUED (آماده انتشار)، HOLD (حساس/اطمینان پایین/شایعه فرنچایز بزرگ — فقط انسان APPROVED یا REJECTED می‌کند)، APPROVED (تایید انسانی، آماده انتشار)، POSTED (منتشر شد)، REJECTED (رد انسانی یا انقضای ۷۲ ساعته HOLD)، EXPIRED (منقضی در صف پس از ۴۸ ساعت).",
