@@ -10640,7 +10640,7 @@
       "franchise_en": null,
       "priority_score": 60,
       "is_breaking": false,
-      "status": "HOLD",
+      "status": "REJECTED",
       "hold_reason": "low-confidence",
       "created_utc": "2026-12-04T00:06:58Z"
     },
@@ -13446,8 +13446,8 @@
       "franchise_en": null,
       "priority_score": 50,
       "is_breaking": false,
-      "status": "QUEUED",
-      "hold_reason": "",
+      "status": "HOLD",
+      "hold_reason": "gates_failed:english_limited,why_specific",
       "created_utc": "2026-12-07T00:02:56Z"
     }
   ],
