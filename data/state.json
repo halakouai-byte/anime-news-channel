@@ -6,15 +6,15 @@
     "queue_size": 51
   },
   "counters": {
-    "duplicates_total": 29425,
+    "duplicates_total": 29481,
     "hold_total": 112,
-    "posts_today": 0,
+    "posts_today": 1,
     "posts_today_date": "2026-12-07",
-    "posts_total": 201,
-    "rejected_total": 5941
+    "posts_total": 202,
+    "rejected_total": 5948
   },
-  "last_fetch_utc": "2026-12-06T23:42:55Z",
-  "last_publish_utc": "2026-12-06T20:01:05Z",
+  "last_fetch_utc": "2026-12-07T00:02:56Z",
+  "last_publish_utc": "2026-12-07T00:02:59Z",
   "posted_hashes": {
     "c2c982d858b807abb5d2cae1247468f33cb58f8abdb3afe4e831fe878ecd26af": 6,
     "97943ca6e83b186889c9feced6015204505428319760f5e90bc990bffa77b914": 7,
@@ -216,7 +216,8 @@
     "0fe164f763184bc9e2fe9f62c90206e73168407dc786e204f591b66761303e17": 206,
     "3993258c3be2638112696f5dbce3a9374c9c9a394f4eafad22438d1f27005ce6": 207,
     "bf7c1587020d5faa1b353a4fae0e8fe1621591d712985d11969960d90643c1ce": 208,
-    "3bf11660ddd5f5a2d7f6f41e149901819b299095f4e57851f7db75ca5ef3eba0": 209
+    "3bf11660ddd5f5a2d7f6f41e149901819b299095f4e57851f7db75ca5ef3eba0": 209,
+    "ceb63a79c086d9e4ba32bba1f2628311f7cae816c50587cc2f99fcbb8296cfb7": 210
   },
   "posted_message_ids": [
     6,
@@ -419,7 +420,8 @@
     206,
     207,
     208,
-    209
+    209,
+    210
   ],
   "queue_version": 1,
   "recent_titles": [
@@ -2026,6 +2028,26 @@
         "trailer,"
       ],
       "posted_utc": "2026-12-06T20:01:05Z"
+    },
+    {
+      "title_norm": "bride of the barrier master anime introduces three shikigami spirits in new character trailer",
+      "words": [
+        "anime",
+        "barrier",
+        "bride",
+        "character",
+        "in",
+        "introduces",
+        "master",
+        "new",
+        "of",
+        "shikigami",
+        "spirits",
+        "the",
+        "three",
+        "trailer"
+      ],
+      "posted_utc": "2026-12-07T00:02:59Z"
     }
   ],
   "seen_at": {
@@ -2609,7 +2631,9 @@
     "3bf11660ddd5f5a2d7f6f41e149901819b299095f4e57851f7db75ca5ef3eba0": "2026-12-06T20:01:02Z",
     "e3f8c2068017678ad3c35916c6adce98f95abe55c73f3a301f8bdc413f13eef5": "2026-12-06T20:16:30Z",
     "bb9de4bf81b4210877b7cb4a837876ee7e5bf954ebb8d42a6e20d0cb65051697": "2026-12-06T20:36:04Z",
-    "52834f4c65571af5090740504b390133e0a3be3af8c999f23a403ddd2593e29a": "2026-12-06T23:42:55Z"
+    "52834f4c65571af5090740504b390133e0a3be3af8c999f23a403ddd2593e29a": "2026-12-06T23:42:55Z",
+    "ceb63a79c086d9e4ba32bba1f2628311f7cae816c50587cc2f99fcbb8296cfb7": "2026-12-07T00:02:55Z",
+    "c788a641cada7139afef382b1ebe931c07b36068638e2acfa0dd90769dd0a871": "2026-12-07T00:02:56Z"
   },
   "seen_guids": [
     "01435808d4ebff67b5004025f25ece39daeb4633a3bd12592383c964005adafa",
@@ -3065,6 +3089,7 @@
     "c6fc9f91d2127dd072ddcc31ee9d89241630f91e27d89353637345b11de730eb",
     "c6fce1da585ddd95b60314105b2b80a446aabddec6d912152c9beb1516dc0ea8",
     "c787674791e3243040eacf353aa505fe1a7e4d3b55275c37fa6d1d68f69fd057",
+    "c788a641cada7139afef382b1ebe931c07b36068638e2acfa0dd90769dd0a871",
     "c8bff113fba8a0586c558121b8ed6af8e2d0c21cc56c376d9db54f7be267aa3c",
     "c9837a65e7baedb7b0724b1d14a149822f0d73186b59569d1337d11115cb550d",
     "c9a8642db8878f7bcbb373c78aca900bc79ccb554e1b8b24e6744670039ad075",
@@ -3082,6 +3107,7 @@
     "ce1c890641c95f6dac534cb17e95236e8a8e08a630da793f96c4e5fea4b5e9b9",
     "ce482d6c95d713b0378448f18a3f7f03be12a6c733a79f37f4dfa30476077e13",
     "ce720f603f94b110b770bc52b94f23acbbdba6a0590fef32ab2abfbb31ff3887",
+    "ceb63a79c086d9e4ba32bba1f2628311f7cae816c50587cc2f99fcbb8296cfb7",
     "cec56704dbf9033b4ebbc882a2cf6c6dfa7d697e7eae20f95a3b653fdc1811db",
     "ced83ddda2be939865a09ce0a9d210c416fc9090713ffd588ed4f563d3b38d07",
     "cf14563117ebe2af48206988149ae2f29c818f495e4352b32f31ec74524472a9",
@@ -3538,7 +3564,8 @@
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
       "2026-12-06T18:45:56Z",
-      "2026-12-06T20:01:05Z"
+      "2026-12-06T20:01:05Z",
+      "2026-12-07T00:02:59Z"
     ],
     "lead": [
       "2026-11-21T17:55:23Z",
@@ -3741,7 +3768,8 @@
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
       "2026-12-06T18:45:56Z",
-      "2026-12-06T20:01:05Z"
+      "2026-12-06T20:01:05Z",
+      "2026-12-07T00:02:59Z"
     ],
     "bodies": [
       "2026-11-21T17:55:23Z",
@@ -3944,7 +3972,8 @@
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
       "2026-12-06T18:45:56Z",
-      "2026-12-06T20:01:05Z"
+      "2026-12-06T20:01:05Z",
+      "2026-12-07T00:02:59Z"
     ],
     "why": [
       "2026-11-21T17:55:23Z",
@@ -4147,7 +4176,8 @@
       "2026-12-06T15:26:22Z",
       "2026-12-06T16:19:56Z",
       "2026-12-06T18:45:56Z",
-      "2026-12-06T20:01:05Z"
+      "2026-12-06T20:01:05Z",
+      "2026-12-07T00:02:59Z"
     ]
   },
   "version": 2
